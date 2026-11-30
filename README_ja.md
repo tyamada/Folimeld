@@ -53,9 +53,9 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | OS | CPU | 配布形式・版 | 公開先 |
 | --- | --- | --- | --- |
 | Windows 11 | x64 / ARM64 | Microsoft Store 1.0.8.0 | [Store版1.0.8.0の対応ソース（Release記載）](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.8.0) |
-| Windows 11 | x64 | Desktop インストーラー / 0.3.7.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.3.7.0-preview.1) |
-| Windows 11 | x64 | ソース＋uv / 0.3.7（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.3.7-preview.1) |
-| Windows 11 | x64 | uv tool install (Wheel) / 0.3.7 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.3.7-preview.1) |
+| Windows 11 | x64 | Desktop インストーラー / 0.4.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.4.0.0-preview.1) |
+| Windows 11 | x64 | ソース＋uv / 0.4.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.4.0-preview.1) |
+| Windows 11 | x64 | uv tool install (Wheel) / 0.4.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.4.0-preview.1) |
 | Windows 11 | arm64 | Desktop インストーラー / 0.3.7.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.3.7.0-preview.1) |
 | Windows 11 | arm64 | ソース＋uv / 0.3.7（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.3.7-preview.1) |
 | Windows 11 | arm64 | uv tool install (Wheel) / 0.3.7 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.3.7-preview.1) |
