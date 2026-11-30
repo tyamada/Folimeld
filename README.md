@@ -56,9 +56,9 @@ Linux 0.3.3 packages, matching source ZIPs, checksums and build records are avai
 | Windows 11 | x64 | Desktop installer / 0.4.0.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.4.0.0-preview.1) |
 | Windows 11 | x64 | Source + uv / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.4.0-preview.1) |
 | Windows 11 | x64 | uv tool install (Wheel) / 0.4.0 preview.1 (prerelease) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.4.0-preview.1) |
-| Windows 11 | arm64 | Desktop installer / 0.3.7.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.3.7.0-preview.1) |
-| Windows 11 | arm64 | Source + uv / 0.3.7 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.3.7-preview.1) |
-| Windows 11 | arm64 | uv tool install (Wheel) / 0.3.7 preview.1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.3.7-preview.1) |
+| Windows 11 | arm64 | Desktop installer / 0.4.0.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.4.0.0-preview.1) |
+| Windows 11 | arm64 | Source + uv / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.4.0-preview.1) |
+| Windows 11 | arm64 | uv tool install (Wheel) / 0.4.0 preview.1 (prerelease) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.4.0-preview.1) |
 | macOS 15 or later | Apple Silicon (arm64) | Homebrew / 0.3.11 (source) | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.3.11) |
 | Ubuntu 24.04.5 | arm64 | strict Snap / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.3.11) |
 | Kali 2026.3 | arm64 | DEB / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.3.11) |
