@@ -4,6 +4,13 @@
 
 ## Unreleased
 
+- Updated and published **0.4.0** Linux ARM64 packages (Ubuntu/Debian DEB, strict Snap, Flatpak, Arch Linux ARM):
+  - **Ubuntu / Debian ARM64 DEB (`linux-deb-arm64-v0.4.0`)**: Built and published `folimeld_0.4.0_arm64.deb` (SHA-256: `4e77cfc05abc969af9791ff00daeee12d73802580399c83b4838a56ef585adf8`) on an Ubuntu 24.04 ARM64 VM; verified `dpkg -i` installation and offscreen startup ([verification record](documentation/linux-arm64-040-verification.txt)).
+  - **Ubuntu 24.04.5 strict Snap ARM64 (`linux-snap-arm64-v0.4.0`)**: Built and published `folimeld_0.4.0_arm64.snap` (SHA-256: `ce9046085e19d5fbd3c2b4d0bb21a3b6231ab9ebf30d6151997b6c2be24d7041`, core24 strict confinement with `network` plug) and verified offscreen binary launch ([verification record](documentation/linux-arm64-040-verification.txt)).
+  - **Flatpak ARM64 (`linux-flatpak-arm64-v0.4.0`)**: Built and published `folimeld_0.4.0_arm64.flatpak` (SHA-256: `42ab25f15887dcbc2df90272a6cce29ae8f74db3d5cccec12cd15b7d50210644`) on Freedesktop 25.08 / Python 3.13 / aarch64; verified all 16 UI locales, 8-page PDF rotation, AES-256 password-encrypted save/reopen, image-to-PDF conversion, and active Sponsors menu inside the Flatpak sandbox ([verification record](documentation/linux-flatpak-arm64-040-verification.txt)).
+  - **Arch Linux ARM aarch64 (`linux-arch-aarch64-v0.4.0`)**: Built and published `folimeld-0.4.0-1-any.pkg.tar.xz` (SHA-256: `4f9b8aea957fcc7770840846fa474625447ac52ce3cd1988e82e03824d3eb837`) on Arch Linux ARM aarch64 (Python 3.14.10 / PyMuPDF 2.2); verified `pacman -U` installation, all 16 UI locales, PDF processing, and active Sponsors menu ([verification record](documentation/linux-arch-aarch64-040-verification.txt)).
+  - Synchronized bilingual READMEs (`README_ja.md` / `README.md`) and GitHub Pages (`docs/ubuntu/`, `docs/debian/`) to 0.4.0.
+
 - Updated and published the **0.4.0** macOS Homebrew package:
   - **macOS Homebrew (`macos-source-v0.4.0`)**: Published `folimeld-0.4.0-source.tar.gz` (SHA-256: `abeab87b77ae1c1484d663f3631a196b121d2fab06a5058be417aa8dd91c1def`) and updated `Formula/folimeld.rb` in `tyamada/homebrew-tap` (`5e876ed`) to 0.4.0. Verified `brew install --build-from-source`, `brew test`, `pip check`, all 16 UI locales, and active Sponsors menu with the `homebrew` distribution label ([verification record](documentation/macos-homebrew-040-verification.txt)). Synchronized bilingual READMEs and GitHub Pages (`docs/macos/`).
 

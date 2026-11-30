@@ -4,6 +4,13 @@
 
 ## 未リリース
 
+- Linux ARM64 向けパッケージ（Ubuntu/Debian DEB・strict Snap・Flatpak・Arch Linux ARM）を **0.4.0** へ更新・公開:
+  - **Ubuntu / Debian ARM64 DEB (`linux-deb-arm64-v0.4.0`)**: Ubuntu 24.04 ARM64 VM 上で `folimeld_0.4.0_arm64.deb`（SHA-256: `4e77cfc05abc969af9791ff00daeee12d73802580399c83b4838a56ef585adf8`）をビルド・公開し、`dpkg -i` 導入とオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-040-verification.txt)）。
+  - **Ubuntu 24.04.5 strict Snap ARM64 (`linux-snap-arm64-v0.4.0`)**: core24 strict confinement（`network` plug を含む）の `folimeld_0.4.0_arm64.snap`（SHA-256: `ce9046085e19d5fbd3c2b4d0bb21a3b6231ab9ebf30d6151997b6c2be24d7041`）をビルド・公開し、展開バイナリのオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-040-verification.txt)）。
+  - **Flatpak ARM64 (`linux-flatpak-arm64-v0.4.0`)**: Freedesktop 25.08 / Python 3.13 / aarch64 上で `folimeld_0.4.0_arm64.flatpak`（SHA-256: `42ab25f15887dcbc2df90272a6cce29ae8f74db3d5cccec12cd15b7d50210644`）をビルド・公開し、サンドボックス内での全 16 言語読込・8 ページ PDF 回転／AES-256 暗号化保存再読込・画像 PDF 化・Sponsors メニュー有効化を確認（[検証記録](documentation/linux-flatpak-arm64-040-verification.txt)）。
+  - **Arch Linux ARM aarch64 (`linux-arch-aarch64-v0.4.0`)**: Arch Linux ARM aarch64（Python 3.14.10 / PyMuPDF 2.2）で `folimeld-0.4.0-1-any.pkg.tar.xz`（SHA-256: `4f9b8aea957fcc7770840846fa474625447ac52ce3cd1988e82e03824d3eb837`）をビルド・公開し、`pacman -U` 導入と全 16 言語読込・PDF 処理・Sponsors メニュー有効化を確認（[検証記録](documentation/linux-arch-aarch64-040-verification.txt)）。
+  - 日英 README（`README_ja.md` / `README.md`）および GitHub Pages（`docs/ubuntu/`・`docs/debian/`）を 0.4.0 へ同期。
+
 - macOS Homebrew パッケージを **0.4.0** へ更新・公開:
   - **macOS Homebrew (`macos-source-v0.4.0`)**: `folimeld-0.4.0-source.tar.gz`（SHA-256: `abeab87b77ae1c1484d663f3631a196b121d2fab06a5058be417aa8dd91c1def`）を公開し、`tyamada/homebrew-tap` の `Formula/folimeld.rb`（`5e876ed`）を 0.4.0 へ更新。`brew install --build-from-source`、`brew test`、`pip check`、および `homebrew` 配布識別子での全 16 言語読込・Sponsors メニュー有効化を検証（[検証記録](documentation/macos-homebrew-040-verification.txt)）。日英 README および GitHub Pages（`docs/macos/`）を同期。
 

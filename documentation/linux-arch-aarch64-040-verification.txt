@@ -1,0 +1,18 @@
+OS: Arch Linux ARM (aarch64, systemd-nspawn on Ubuntu 24.04 ARM64 QEMU/HVF VM)
+Python: 3.14.10
+PyMuPDF: 2.2
+Package: folimeld-0.4.0-1-any.pkg.tar.xz (9.5 MB, SHA-256: 4f9b8aea957fcc7770840846fa474625447ac52ce3cd1988e82e03824d3eb837)
+Source ZIP: Folimeld-source-ef1fea382de332f02a16d56e6a7df401830d9671ae43021a7a5ca388d3ec5423.zip (SHA-256: ef1fea382de332f02a16d56e6a7df401830d9671ae43021a7a5ca388d3ec5423)
+Base commit: 968b912c33dddcd7abc46390036d49464f462dff (version 0.4.0)
+
+Verification:
+- Built via `FOLIMELD_ARCH_VERSION=0.4.0 ./build_arch.sh` inside Arch Linux ARM aarch64
+- Installed via `pacman -U --noconfirm folimeld-0.4.0-1-any.pkg.tar.xz` with official Arch Linux ARM repo dependencies (python, pyside6, python-pymupdf, python-pillow, python-cryptography, hicolor-icon-theme)
+- Verified as regular user `alarm` (`QT_QPA_PLATFORM=offscreen`):
+  - ARCH_VERSION: 0.4.0
+  - ARCH_PYTHON: 3.14.10
+  - ARCH_MUPDF: 2.2
+  - ARCH_LOCALES: 16 ['de', 'en', 'es', 'fil', 'fr', 'id', 'it', 'ja', 'ko', 'ms', 'ne', 'pt', 'vi', 'zh', 'zh_HK', 'zh_TW']
+  - 8-page PDF creation, rotation, AES-256 password-encrypted save & reopen: PASSED
+  - Image-to-PDF conversion: PASSED
+  - ARCH_SPONSORS: True (SPONSORS_ACTION=True)

@@ -1,0 +1,17 @@
+OS: Ubuntu 24.04 aarch64 (QEMU/HVF) + Flatpak (org.freedesktop.Platform/aarch64/25.08, Python 3.13)
+App ID: io.github.tyamada.Folimeld
+Bundle: folimeld_0.4.0_arm64.flatpak (84 MB, SHA-256: 42ab25f15887dcbc2df90272a6cce29ae8f74db3d5cccec12cd15b7d50210644)
+Source ZIP: Folimeld-source-ef1fea382de332f02a16d56e6a7df401830d9671ae43021a7a5ca388d3ec5423.zip (SHA-256: ef1fea382de332f02a16d56e6a7df401830d9671ae43021a7a5ca388d3ec5423)
+Base commit: 968b912c33dddcd7abc46390036d49464f462dff (version 0.4.0)
+
+Verification:
+- appstreamcli validate --no-net & desktop-file-validate: PASSED
+- Built with FOLIMELD_FLATPAK_VERSION=0.4.0 ./build_flatpak.sh (aarch64 wheels: PySide6_Essentials 6.11.2, shiboken6 6.11.2, PyMuPDF 1.28.2, Pillow 12.3.0, cryptography 50.0.2, cffi 2.1.1, pycparser 3.12)
+- Installed via `flatpak install --user -y folimeld_0.4.0_arm64.flatpak`
+- Verified inside Flatpak sandbox (QT_QPA_PLATFORM=offscreen):
+  - FLATPAK_VERSION: 0.4.0
+  - FLATPAK_MUPDF: 1.28.2
+  - FLATPAK_LOCALES: 16 ['de', 'en', 'es', 'fil', 'fr', 'id', 'it', 'ja', 'ko', 'ms', 'ne', 'pt', 'vi', 'zh', 'zh_HK', 'zh_TW']
+  - 8-page PDF creation, rotation, AES-256 password-encrypted save & reopen: PASSED
+  - Image-to-PDF conversion: PASSED
+  - FLATPAK_SPONSORS: True (SPONSORS_ACTION=True)

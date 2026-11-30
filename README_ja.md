@@ -60,20 +60,20 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | Windows 11 | arm64 | ソース＋uv / 0.4.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.4.0-preview.1) |
 | Windows 11 | arm64 | uv tool install (Wheel) / 0.4.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.4.0-preview.1) |
 | macOS 15以降 | Apple Silicon（arm64） | Homebrew / 0.4.0（ソース配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.4.0) |
-| Ubuntu 24.04.5 | arm64 | strict Snap / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.3.11) |
+| Ubuntu 24.04.5 | arm64 | strict Snap / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.4.0) |
 | Kali 2026.3 | arm64 | DEB / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.3.11) |
 | openSUSE Leap 16.1 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.3.11) |
 | openSUSE Tumbleweed 20261111 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-arm64-v0.3.11) |
 | Fedora 44 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-arm64-v0.3.11) |
 | Fedora 45 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.3.11) |
 | AlmaLinux 9.8 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.3.11) |
-| Ubuntu 24.04.5 / Debian 13.7（ARM64 VMで検証） | arm64 | DEB / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.11) |
+| Ubuntu 24.04.5 / Debian 13.7（ARM64 VMで検証） | arm64 | DEB / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.4.0) |
 | Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3（WSL2／WSLgで検証） | amd64 | DEB / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.4.0) |
 | Ubuntu 24.04.5（WSL2／WSLgで検証） | amd64 | strict Snap / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.4.0) |
 | Linux 汎用（Flatpak / Freedesktop 25.08、WSL2／WSLg の Wayland・X11 で検証） | amd64 | Flatpak / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.4.0) |
-| Linux 汎用（Flatpak / Freedesktop 25.08、Ubuntu 24.04 ARM64 VM で検証） | arm64 | Flatpak / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-arm64-v0.3.11) |
+| Linux 汎用（Flatpak / Freedesktop 25.08、Ubuntu 24.04 ARM64 VM で検証） | arm64 | Flatpak / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-arm64-v0.4.0) |
 | Arch Linux（WSL2／WSLg の Wayland・X11 で検証） | x86_64 (`any`) | pacman / PKGBUILD / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.4.0) |
-| Arch Linux ARM（aarch64 環境で検証） | aarch64 (`any`) | pacman / PKGBUILD / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-aarch64-v0.3.11) |
+| Arch Linux ARM（aarch64 環境で検証） | aarch64 (`any`) | pacman / PKGBUILD / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-aarch64-v0.4.0) |
 | openSUSE Tumbleweed 20261110（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-amd64-v0.4.0) |
 | openSUSE Leap 16.1（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-amd64-v0.4.0) |
 | Fedora 44（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-amd64-v0.4.0) |
@@ -419,7 +419,7 @@ Debian 13ではUbuntu版と同じdebパッケージを使用します。最小�
 
 ### Ubuntu／Debian ARM64 DEB 0.3.5試験版
 
-[**0.3.11 ARM64 DEB**](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.11)を公開しました（[検証記録](documentation/linux-arm64-0311-verification.txt)）。旧版 [**0.3.7 ARM64 DEB**](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.7) および [**0.3.5 ARM64 DEB**](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.5) も引き続き入手できます。Ubuntu 24.04.5／Debian 13.7 ARM64の一般ユーザーXorgで回転・Undo/Redo・移動・白紙挿入/削除・別名保存・日本語名の再読込・画像変換/保存・正常終了、削除再導入と文書/設定保持を今回確認。保存PDFの内部照合、ARM64の409テスト合格（9 skip）、最小Ubuntu環境での起動、同一VMの別ビルド先でDEBのバイト一致も確認しています。961ソース入力と210 AArch64実体の対応資料、全16添付の公開後再ダウンロード照合を提供します。日本語IME・Wayland・実機ARM・暗号化/フォームGUIは今回未再試験。既存公開物とlatestは保持しています。[検証・制約](documentation/linux-deb-arm64-035-validation_ja.md)。
+[**0.4.0 ARM64 DEB**](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.4.0)を公開しました（[検証記録](documentation/linux-arm64-040-verification.txt)）。旧版 [**0.3.11 ARM64 DEB**](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.11) および [**0.3.5 ARM64 DEB**](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.5) も引き続き入手できます。Ubuntu 24.04.5／Debian 13.7 ARM64の一般ユーザーXorgで回転・Undo/Redo・移動・白紙挿入/削除・別名保存・日本語名の再読込・画像変換/保存・正常終了、削除再導入と文書/設定保持を今回確認。保存PDFの内部照合、ARM64の409テスト合格（9 skip）、最小Ubuntu環境での起動、同一VMの別ビルド先でDEBのバイト一致も確認しています。961ソース入力と210 AArch64実体の対応資料、全16添付の公開後再ダウンロード照合を提供します。日本語IME・Wayland・実機ARM・暗号化/フォームGUIは今回未再試験。既存公開物とlatestは保持しています。[検証・制約](documentation/linux-deb-arm64-035-validation_ja.md)。
 
 ```bash
 sudo apt install ./folimeld_0.3.5_arm64.deb
