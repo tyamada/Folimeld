@@ -61,12 +61,12 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | Windows 11 | arm64 | uv tool install (Wheel) / 0.4.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.4.0-preview.1) |
 | macOS 15以降 | Apple Silicon（arm64） | Homebrew / 0.4.0（ソース配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.4.0) |
 | Ubuntu 24.04.5 | arm64 | strict Snap / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.4.0) |
-| Kali 2026.3 | arm64 | DEB / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.3.11) |
-| openSUSE Leap 16.1 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.3.11) |
-| openSUSE Tumbleweed 20261111 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-arm64-v0.3.11) |
-| Fedora 44 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-arm64-v0.3.11) |
-| Fedora 45 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.3.11) |
-| AlmaLinux 9.8 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.3.11) |
+| Kali 2026.3 | arm64 | DEB / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.4.0) |
+| openSUSE Leap 16.1 | arm64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.4.0) |
+| openSUSE Tumbleweed 20261111 | arm64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-arm64-v0.4.0) |
+| Fedora 44 | arm64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-arm64-v0.4.0) |
+| Fedora 45 | arm64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.4.0) |
+| AlmaLinux 9.8 | arm64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.4.0) |
 | Ubuntu 24.04.5 / Debian 13.7（ARM64 VMで検証） | arm64 | DEB / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.4.0) |
 | Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3（WSL2／WSLgで検証） | amd64 | DEB / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.4.0) |
 | Ubuntu 24.04.5（WSL2／WSLgで検証） | amd64 | strict Snap / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.4.0) |
@@ -80,11 +80,11 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | Fedora 45（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.4.0) |
 | AlmaLinux 9.8（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.4.0) |
 | FreeBSD 15.1 | amd64 | pkg / 0.4.0_1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.4.0_1) |
-| FreeBSD 15.1 | aarch64 | pkg / 0.3.11_1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.3.11_1) |
+| FreeBSD 15.1 | aarch64 | pkg / 0.4.0_1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.4.0_1) |
 | NetBSD 11.1 | amd64 | tgz / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-v0.4.0) |
-| NetBSD 11.1 | aarch64 | tgz / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.3.11) |
+| NetBSD 11.1 | aarch64 | tgz / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.4.0) |
 | OpenBSD 8.0 | amd64 | 署名付き tgz / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.4.0) |
-| OpenBSD 8.0 | arm64 | 署名付き tgz / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.3.11) |
+| OpenBSD 8.0 | arm64 | 署名付き tgz / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.4.0) |
 
 表の版番号は各配布先の版です。WindowsのStore版は日本・米国で提供しています。Linux 0.3.3（Ubuntu 22.04以降）の配布物と旧版の導入手順も下記に掲載しています。BSDのARM64は、FreeBSD・NetBSDで`aarch64`、OpenBSDで`arm64`と表記します。
 
@@ -611,10 +611,10 @@ pkg add ./folimeld-0.3.5_1.pkg
 
 一般ユーザーで `folimeld` または `folimeld /path/to/file.pdf` を実行します。削除はrootで `pkg delete folimeld`。フォーム読み込みの不具合を修正したPyMuPDF/MuPDF 1.28.2をアプリ専用領域に同梱し、システムのPyMuPDFは置き換えません。このamd64パッケージはFreeBSD 15.1 / amd64で検証しました。[GUI検証](documentation/freebsd-gui-verification_ja.md)と[画像取り込み・保存失敗・負荷試験](documentation/freebsd-extended-verification_ja.md)の記録も参照してください。
 
-**FreeBSD 15.1 / aarch64** 向けの **0.3.11 / パッケージ改訂1** は、[ARM64試験配布](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.3.11_1)から取得できます。
+**FreeBSD 15.1 / aarch64** 向けの **0.4.0 / パッケージ改訂1** は、[ARM64試験配布](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.4.0_1)から取得できます。
 
-- [aarch64版pkg](https://github.com/tyamada/Folimeld/releases/download/freebsd-aarch64-v0.3.11_1/folimeld-0.3.11_1.pkg)
-- [aarch64版の導入手順](https://github.com/tyamada/Folimeld/releases/download/freebsd-aarch64-v0.3.11_1/INSTALL_ja.txt)
+- [aarch64版pkg](https://github.com/tyamada/Folimeld/releases/download/freebsd-aarch64-v0.4.0_1/folimeld-0.4.0_1.pkg)
+- [aarch64版の導入手順](https://github.com/tyamada/Folimeld/releases/download/freebsd-aarch64-v0.4.0_1/INSTALL_ja.txt)
 
 リリースには対応ソースとSHA-256チェックサムも掲載しています。MacBook Air M5上のQEMU（HVF）でFreeBSD 15.1 / aarch64を起動し、Xorgデスクトップでパッケージを検証しました。
 
@@ -631,10 +631,10 @@ export PKG_PATH=https://cdn.netbsd.org/pub/pkgsrc/packages/NetBSD/x86_64/11.0_20
 
 一般ユーザーで `/usr/pkg/bin/folimeld` または `/usr/pkg/bin/folimeld /path/to/file.pdf` を実行します。削除はrootで `/usr/pkg/sbin/pkg_delete folimeld`。このコマンド例はamd64版が対象です。aarch64版は次の専用手順を参照してください。
 
-**NetBSD 11.1 / aarch64** 向けの **0.3.11** は、[ARM64試験配布](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.3.11)から取得できます。
+**NetBSD 11.1 / aarch64** 向けの **0.4.0** は、[ARM64試験配布](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.4.0)から取得できます。
 
-- [aarch64版tgz](https://github.com/tyamada/Folimeld/releases/download/netbsd-aarch64-v0.3.11/folimeld-0.3.11.tgz)
-- [aarch64版の導入手順](https://github.com/tyamada/Folimeld/releases/download/netbsd-aarch64-v0.3.11/INSTALL_ja.txt)
+- [aarch64版tgz](https://github.com/tyamada/Folimeld/releases/download/netbsd-aarch64-v0.4.0/folimeld-0.4.0.tgz)
+- [aarch64版の導入手順](https://github.com/tyamada/Folimeld/releases/download/netbsd-aarch64-v0.4.0/INSTALL_ja.txt)
 
 ### OpenBSD版のソース・パッケージ・インストール
 
@@ -658,11 +658,11 @@ pkg_add ./folimeld-mupdf-1.28.2.tgz ./folimeld-0.3.5.tgz
 
 一般ユーザーで `folimeld` または `folimeld /path/to/file.pdf` を実行します。削除はrootで `pkg_delete folimeld`、専用依存も不要なら `pkg_delete folimeld-mupdf`。システムのPyMuPDFは置き換えません。上記のamd64版は1 vCPU・16 GiBのVMで検証しました。
 
-**OpenBSD 8.0 / arm64** 向けの **0.3.11** は、[ARM64試験配布](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.3.11)から取得できます。本体と専用MuPDFはamd64版と同じ公開鍵で署名しています。
+**OpenBSD 8.0 / arm64** 向けの **0.4.0** は、[ARM64試験配布](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.4.0)から取得できます。本体と専用MuPDFはamd64版と同じ公開鍵で署名しています。
 
-- [arm64版本体](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.3.11/folimeld-0.3.11.tgz)
-- [arm64版専用MuPDF](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.3.11/folimeld-mupdf-1.28.2.tgz)
-- [arm64版の署名照合と導入手順](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.3.11/INSTALL_ja.txt)
+- [arm64版本体](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.4.0/folimeld-0.4.0.tgz)
+- [arm64版専用MuPDF](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.4.0/folimeld-mupdf-1.28.2.tgz)
+- [arm64版の署名照合と導入手順](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.4.0/INSTALL_ja.txt)
 
 ## 基本的な使い方
 

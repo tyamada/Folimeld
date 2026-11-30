@@ -1,0 +1,12 @@
+OS: NetBSD 11.1 (GENERIC64) evbarm / aarch64
+Python: 3.12.14
+PySide6: 6.11.2
+MuPDF / PyMuPDF: 1.28.2
+Package: folimeld-0.4.0.tgz (39 MB, SHA-256: d6d0367260685e9faaebabdc9d2c33c6b7ca1b8602b2a62a04babbc2e6cbf0f1)
+Source ZIP: Folimeld-source-ef1fea382de332f02a16d56e6a7df401830d9671ae43021a7a5ca388d3ec5423.zip
+
+Verification:
+- Clean package build with tools/build_netbsd_package.py (MACHINE_ARCH=aarch64, OS_VERSION=11.1)
+- Package installation with `/usr/pkg/sbin/pkg_add -u folimeld-0.4.0.tgz`
+- Offscreen GUI execution verified: NETBSD_VERSION=0.4.0, LOCALES=16, NETBSD_MUPDF=1.28.2
+- Sponsors menu action verified active: NETBSD_SPONSORS=True (SPONSORS_ACTION=True)

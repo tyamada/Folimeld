@@ -1,0 +1,13 @@
+OS: OpenBSD 8.0 GENERIC.MP arm64
+Python: 3.14.7
+Application package: folimeld-0.4.0.tgz (Signed, 10 MB, SHA-256: e554eadb7190f78a9e3705841b12e82dbe946d6e12b9107116af03a95768f815)
+Private MuPDF package: folimeld-mupdf-1.28.2.tgz (Signed, 25 MB, SHA-256: bf5cc763849f785c5f18a96f07b26f9e3a656125d93a6a01fb68ff7bb587063d)
+Source ZIP: Folimeld-source-ef1fea382de332f02a16d56e6a7df401830d9671ae43021a7a5ca388d3ec5423.zip
+Public Key: packaging/openbsd/folimeld-80-pkg.pub (SHA-256: 48ff40c11d4ddbbafbea53e610582745414bb8665bf239258d4dac35494612d5)
+
+Verification:
+- Clean package build with tools/build_openbsd_package.py on OpenBSD 8.0 arm64
+- Embedded signify signatures and SHA256.sig verified with folimeld-80-pkg.pub
+- Package installation with `pkg_add -D update ./folimeld-mupdf-1.28.2.tgz ./folimeld-0.4.0.tgz` (default signature verification enabled)
+- Offscreen GUI execution verified: OPENBSD_VERSION=0.4.0, LOCALES=16, OPENBSD_MUPDF=1.28.2
+- Sponsors menu action verified active: OPENBSD_SPONSORS=True (SPONSORS_ACTION=True)

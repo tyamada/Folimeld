@@ -4,6 +4,13 @@
 
 ## 未リリース
 
+- Linux ARM64 6 ディストリ（Kali / openSUSE Leap 16.1 / openSUSE Tumbleweed / Fedora 44 / Fedora 45 / AlmaLinux 9.8）および BSD ARM64 3種（FreeBSD 15.1 aarch64 / OpenBSD 8.0 arm64 / NetBSD 11.1 aarch64）のパッケージを **0.4.0** へ更新・公開:
+  - **Linux ARM64 6 ディストリ**: `kali-arm64-v0.4.0`（`folimeld_0.4.0_arm64.deb`）、`opensuse-leap161-arm64-v0.4.0`（`folimeld-0.4.0-1.lp161.aarch64.rpm`）、`opensuse-tumbleweed-arm64-v0.4.0`（`folimeld-0.4.0-1.tw20261111.aarch64.rpm`）、`fedora44-arm64-v0.4.0`（`folimeld-0.4.0-1.fc44.aarch64.rpm`）、`fedora45-arm64-v0.4.0`（`folimeld-0.4.0-1.fc45.aarch64.rpm`）、`almalinux9-arm64-v0.4.0`（`folimeld-0.4.0-1.alma9_8.aarch64.rpm`）を各 ARM64 VM 上でビルド・更新導入およびオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-distros-040-verification.txt)）。
+  - **FreeBSD 15.1 aarch64 (`freebsd-aarch64-v0.4.0_1`)**: `folimeld-0.4.0_1.pkg`（SHA-256: `8a786fcdb7170078f7a58d68044c59838434f7309c5b5b8e1a6bd658132122ff`）をビルド・公開し、`pkg add -f`・全 16 言語読込・PyMuPDF 1.28.2・Sponsors メニュー有効化を確認（[検証記録](documentation/freebsd-151-aarch64-040-verification.txt)）。
+  - **OpenBSD 8.0 arm64 (`openbsd-aarch64-v0.4.0`)**: `folimeld-0.4.0.tgz`（SHA-256: `e554eadb7190f78a9e3705841b12e82dbe946d6e12b9107116af03a95768f815`）および `folimeld-mupdf-1.28.2.tgz` をビルド・Signify 署名して公開し、署名検証有効での `pkg_add`・全 16 言語読込・Sponsors メニュー有効化を確認（[検証記録](documentation/openbsd-80-arm64-040-verification.txt)）。
+  - **NetBSD 11.1 aarch64 (`netbsd-aarch64-v0.4.0`)**: `folimeld-0.4.0.tgz`（SHA-256: `d6d0367260685e9faaebabdc9d2c33c6b7ca1b8602b2a62a04babbc2e6cbf0f1`）をビルド・公開し、`/usr/pkg/sbin/pkg_add -u`・全 16 言語読込・Sponsors メニュー有効化を確認（[検証記録](documentation/netbsd-111-aarch64-040-verification.txt)）。
+  - 日英 README（`README_ja.md` / `README.md`）および GitHub Pages（`docs/`）の該当リンクと版番号を 0.4.0 へ同期。
+
 - Linux ARM64 向けパッケージ（Ubuntu/Debian DEB・strict Snap・Flatpak・Arch Linux ARM）を **0.4.0** へ更新・公開:
   - **Ubuntu / Debian ARM64 DEB (`linux-deb-arm64-v0.4.0`)**: Ubuntu 24.04 ARM64 VM 上で `folimeld_0.4.0_arm64.deb`（SHA-256: `4e77cfc05abc969af9791ff00daeee12d73802580399c83b4838a56ef585adf8`）をビルド・公開し、`dpkg -i` 導入とオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-040-verification.txt)）。
   - **Ubuntu 24.04.5 strict Snap ARM64 (`linux-snap-arm64-v0.4.0`)**: core24 strict confinement（`network` plug を含む）の `folimeld_0.4.0_arm64.snap`（SHA-256: `ce9046085e19d5fbd3c2b4d0bb21a3b6231ab9ebf30d6151997b6c2be24d7041`）をビルド・公開し、展開バイナリのオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-040-verification.txt)）。

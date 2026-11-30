@@ -1,0 +1,34 @@
+Folimeld 0.4.0 — Linux ARM64 Distros Verification Summary
+Base commit: 968b912c33dddcd7abc46390036d49464f462dff
+Source ZIP: Folimeld-source-ef1fea382de332f02a16d56e6a7df401830d9671ae43021a7a5ca388d3ec5423.zip
+Builder: PyInstaller 6.22.2 (Folimeld-linux.spec) on QEMU/HVF ARM64 VMs
+
+1. Kali 2026.3 Rolling (arm64, glibc 2.43, Python 3.14.7)
+   - Release: kali-arm64-v0.4.0
+   - Package: folimeld_0.4.0_arm64.deb (97 MB, SHA-256: b59d1f89b1e4acd6c0cc5789ba50e761914c445eefed9a649b2cddb81e5cded8)
+   - Verification: dpkg -i upgrade over 0.3.11 + QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> KALI_VERIFY_OK
+
+2. openSUSE Leap 16.1 (aarch64, glibc 2.40, Python 3.13.13)
+   - Release: opensuse-leap161-arm64-v0.4.0
+   - Package: folimeld-0.4.0-1.lp161.aarch64.rpm (95 MB, SHA-256: a7303917ad3d58b17ae27bed2b5336bddd10a2635d69dcaf7af0fdc5f421d9c6)
+   - Verification: rpm -Uvh upgrade over 0.3.11 + QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> LEAP_VERIFY_OK
+
+3. openSUSE Tumbleweed 20261111 (aarch64, glibc 2.44, Python 3.13.18)
+   - Release: opensuse-tumbleweed-arm64-v0.4.0
+   - Package: folimeld-0.4.0-1.tw20261111.aarch64.rpm (97 MB, SHA-256: 57b3c7ce5e5f59dc1da8200ae2899c821eb896a9d7f67449429c9c8d758eb706)
+   - Verification: rpm -Uvh upgrade over 0.3.11 + QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> TUMBLEWEED_VERIFY_OK
+
+4. Fedora 44 (aarch64, glibc 2.43, Python 3.14.3)
+   - Release: fedora44-arm64-v0.4.0
+   - Package: folimeld-0.4.0-1.fc44.aarch64.rpm (95 MB, SHA-256: 0e6e87b2b21db6d3a112e50ad4bb29e5e298f0e7066f7e725f207b5f86888c59)
+   - Verification: rpm -Uvh upgrade over 0.3.11 + QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> FEDORA44_VERIFY_OK
+
+5. Fedora 45 (aarch64, glibc 2.44, Python 3.14.10)
+   - Release: fedora45-arm64-v0.4.0
+   - Package: folimeld-0.4.0-1.fc45.aarch64.rpm (95 MB, SHA-256: 030c46fef498202ff0afd62eba01ac7f26de1b38b521cacc37ff1621597cab53)
+   - Verification: rpm -Uvh --nosignature upgrade over 0.3.11 + QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> FEDORA45_VERIFY_OK
+
+6. AlmaLinux 9.8 (aarch64, glibc 2.34, Python 3.12.16)
+   - Release: almalinux9-arm64-v0.4.0
+   - Package: folimeld-0.4.0-1.alma9_8.aarch64.rpm (81 MB, SHA-256: 67a2fd8b010f45724d9927060c4a16741612225ebd106b715b0be5fb73da9ee6)
+   - Verification: rpm -Uvh upgrade over 0.3.11 + QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> ALMA_VERIFY_OK

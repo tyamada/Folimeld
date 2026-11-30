@@ -61,12 +61,12 @@ Linux 0.3.3 packages, matching source ZIPs, checksums and build records are avai
 | Windows 11 | arm64 | uv tool install (Wheel) / 0.4.0 preview.1 (prerelease) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.4.0-preview.1) |
 | macOS 15 or later | Apple Silicon (arm64) | Homebrew / 0.4.0 (source) | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.4.0) |
 | Ubuntu 24.04.5 | arm64 | strict Snap / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.4.0) |
-| Kali 2026.3 | arm64 | DEB / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.3.11) |
-| openSUSE Leap 16.1 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.3.11) |
-| openSUSE Tumbleweed 20261111 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-arm64-v0.3.11) |
-| Fedora 44 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-arm64-v0.3.11) |
-| Fedora 45 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.3.11) |
-| AlmaLinux 9.8 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.3.11) |
+| Kali 2026.3 | arm64 | DEB / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.4.0) |
+| openSUSE Leap 16.1 | arm64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.4.0) |
+| openSUSE Tumbleweed 20261111 | arm64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-arm64-v0.4.0) |
+| Fedora 44 | arm64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-arm64-v0.4.0) |
+| Fedora 45 | arm64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.4.0) |
+| AlmaLinux 9.8 | arm64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.4.0) |
 | Ubuntu 24.04.5 / Debian 13.7 (verified in an ARM64 VM) | arm64 | DEB / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.4.0) |
 | Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3 (verified on WSL2/WSLg) | amd64 | DEB / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.4.0) |
 | Ubuntu 24.04.5 (verified on WSL2/WSLg) | amd64 | strict Snap / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.4.0) |
@@ -80,11 +80,11 @@ Linux 0.3.3 packages, matching source ZIPs, checksums and build records are avai
 | Fedora 45 (verified on WSL2/WSLg) | amd64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.4.0) |
 | AlmaLinux 9.8 (verified on WSL2/WSLg) | amd64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.4.0) |
 | FreeBSD 15.1 | amd64 | pkg / 0.4.0_1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.4.0_1) |
-| FreeBSD 15.1 | aarch64 | pkg / 0.3.11_1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.3.11_1) |
+| FreeBSD 15.1 | aarch64 | pkg / 0.4.0_1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.4.0_1) |
 | NetBSD 11.1 | amd64 | tgz / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-v0.4.0) |
-| NetBSD 11.1 | aarch64 | tgz / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.3.11) |
+| NetBSD 11.1 | aarch64 | tgz / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.4.0) |
 | OpenBSD 8.0 | amd64 | Signed tgz / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.4.0) |
-| OpenBSD 8.0 | arm64 | Signed tgz / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.3.11) |
+| OpenBSD 8.0 | arm64 | Signed tgz / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.4.0) |
 
 Versions in the table are specific to each distribution channel. The Windows Store edition is available in Japan and the United States. Linux 0.3.3 downloads for Ubuntu 22.04 or later and older installation instructions remain below. BSD ARM64 packages use the name `aarch64` on FreeBSD and NetBSD, and `arm64` on OpenBSD.
 
@@ -611,10 +611,10 @@ pkg add ./folimeld-0.3.5_1.pkg
 
 Run `folimeld` or `folimeld /path/to/file.pdf` as a regular user. To uninstall, run `pkg delete folimeld` as root. PyMuPDF/MuPDF 1.28.2, which fixes the form-loading crash, is bundled in the application's private directory without replacing system PyMuPDF. This amd64 package was verified on FreeBSD 15.1 / amd64. See the [GUI verification](documentation/freebsd-gui-verification_ja.md) and [image import, save failure, and load tests](documentation/freebsd-extended-verification_ja.md) (Japanese).
 
-**0.3.11 / package revision 1** for **FreeBSD 15.1 / aarch64** is available in the [ARM64 preview release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.3.11_1).
+**0.4.0 / package revision 1** for **FreeBSD 15.1 / aarch64** is available in the [ARM64 preview release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.4.0_1).
 
-- [aarch64 pkg](https://github.com/tyamada/Folimeld/releases/download/freebsd-aarch64-v0.3.11_1/folimeld-0.3.11_1.pkg)
-- [aarch64 installation instructions](https://github.com/tyamada/Folimeld/releases/download/freebsd-aarch64-v0.3.11_1/INSTALL.txt)
+- [aarch64 pkg](https://github.com/tyamada/Folimeld/releases/download/freebsd-aarch64-v0.4.0_1/folimeld-0.4.0_1.pkg)
+- [aarch64 installation instructions](https://github.com/tyamada/Folimeld/releases/download/freebsd-aarch64-v0.4.0_1/INSTALL.txt)
 
 The release also includes matching source and SHA-256 checksums. The package was tested on FreeBSD 15.1 / aarch64 in an Xorg desktop session under QEMU with HVF on a MacBook Air M5.
 
@@ -631,10 +631,10 @@ export PKG_PATH=https://cdn.netbsd.org/pub/pkgsrc/packages/NetBSD/x86_64/11.0_20
 
 Run `/usr/pkg/bin/folimeld` or `/usr/pkg/bin/folimeld /path/to/file.pdf` as a regular user. Remove as root with `/usr/pkg/sbin/pkg_delete folimeld`. These commands target amd64. For aarch64, use the dedicated instructions below.
 
-**0.3.11** for **NetBSD 11.1 / aarch64** is available in the [ARM64 preview release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.3.11).
+**0.4.0** for **NetBSD 11.1 / aarch64** is available in the [ARM64 preview release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.4.0).
 
-- [aarch64 tgz](https://github.com/tyamada/Folimeld/releases/download/netbsd-aarch64-v0.3.11/folimeld-0.3.11.tgz)
-- [aarch64 installation instructions](https://github.com/tyamada/Folimeld/releases/download/netbsd-aarch64-v0.3.11/INSTALL.txt)
+- [aarch64 tgz](https://github.com/tyamada/Folimeld/releases/download/netbsd-aarch64-v0.4.0/folimeld-0.4.0.tgz)
+- [aarch64 installation instructions](https://github.com/tyamada/Folimeld/releases/download/netbsd-aarch64-v0.4.0/INSTALL.txt)
 
 ### OpenBSD source, packages, and installation
 
@@ -658,11 +658,11 @@ pkg_add ./folimeld-mupdf-1.28.2.tgz ./folimeld-0.3.5.tgz
 
 Run `folimeld` or `folimeld /path/to/file.pdf` as a regular user. Remove as root with `pkg_delete folimeld`, then `pkg_delete folimeld-mupdf` if the private dependency is no longer needed. System PyMuPDF is not replaced. The amd64 packages above were verified in a VM with 1 vCPU and 16 GiB of RAM.
 
-**0.3.11** for **OpenBSD 8.0 / arm64** is available in the [ARM64 preview release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.3.11). The application and private MuPDF packages use the same signing key as the amd64 release.
+**0.4.0** for **OpenBSD 8.0 / arm64** is available in the [ARM64 preview release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.4.0). The application and private MuPDF packages use the same signing key as the amd64 release.
 
-- [arm64 application package](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.3.11/folimeld-0.3.11.tgz)
-- [arm64 private MuPDF package](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.3.11/folimeld-mupdf-1.28.2.tgz)
-- [arm64 signature verification and installation](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.3.11/INSTALL.txt)
+- [arm64 application package](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.4.0/folimeld-0.4.0.tgz)
+- [arm64 private MuPDF package](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.4.0/folimeld-mupdf-1.28.2.tgz)
+- [arm64 signature verification and installation](https://github.com/tyamada/Folimeld/releases/download/openbsd-aarch64-v0.4.0/INSTALL.txt)
 
 ## Basic usage
 
