@@ -67,7 +67,7 @@ Linux 0.3.3 packages, matching source ZIPs, checksums and build records are avai
 | AlmaLinux 9.8 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.3.11) |
 | Ubuntu 24.04.5 / Debian 13.7 (verified in an ARM64 VM) | arm64 | DEB / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.11) |
 | Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3 (verified on WSL2/WSLg) | amd64 | DEB / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.3.11) |
-| Ubuntu 24.04.5 (verified on WSL2/WSLg) | amd64 | strict Snap / 0.3.7 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.3.7) |
+| Ubuntu 24.04.5 (verified on WSL2/WSLg) | amd64 | strict Snap / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.3.11) |
 | Linux (Flatpak / Freedesktop 25.08, verified on Wayland & X11 in WSL2/WSLg) | amd64 | Flatpak / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.3.11) |
 | Linux (Flatpak / Freedesktop 25.08, verified in an Ubuntu 24.04 ARM64 VM) | arm64 | Flatpak / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-arm64-v0.3.11) |
 | Arch Linux (verified on Wayland & X11 in WSL2/WSLg) | x86_64 (`any`) | pacman / PKGBUILD / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.3.11) |
@@ -75,7 +75,7 @@ Linux 0.3.3 packages, matching source ZIPs, checksums and build records are avai
 | openSUSE Tumbleweed 20261110 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-amd64-v0.3.11) |
 | openSUSE Leap 16.1 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-amd64-v0.3.11) |
 | Fedora 44 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-amd64-v0.3.11) |
-| Fedora 45 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.7-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.3.7) |
+| Fedora 45 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.3.11) |
 | AlmaLinux 9.8 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.3.11) |
 | FreeBSD 15.1 | amd64 | pkg / 0.3.11_1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.3.11_1) |
 | FreeBSD 15.1 | aarch64 | pkg / 0.3.11_1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.3.11_1) |

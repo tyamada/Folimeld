@@ -67,7 +67,7 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | AlmaLinux 9.8 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.3.11) |
 | Ubuntu 24.04.5 / Debian 13.7（ARM64 VMで検証） | arm64 | DEB / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.11) |
 | Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3（WSL2／WSLgで検証） | amd64 | DEB / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.3.11) |
-| Ubuntu 24.04.5（WSL2／WSLgで検証） | amd64 | strict Snap / 0.3.7（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.3.7) |
+| Ubuntu 24.04.5（WSL2／WSLgで検証） | amd64 | strict Snap / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.3.11) |
 | Linux 汎用（Flatpak / Freedesktop 25.08、WSL2／WSLg の Wayland・X11 で検証） | amd64 | Flatpak / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.3.11) |
 | Linux 汎用（Flatpak / Freedesktop 25.08、Ubuntu 24.04 ARM64 VM で検証） | arm64 | Flatpak / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-arm64-v0.3.11) |
 | Arch Linux（WSL2／WSLg の Wayland・X11 で検証） | x86_64 (`any`) | pacman / PKGBUILD / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.3.11) |
@@ -75,7 +75,7 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | openSUSE Tumbleweed 20261110（WSL2／WSLgで検証） | amd64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-amd64-v0.3.11) |
 | openSUSE Leap 16.1（WSL2／WSLgで検証） | amd64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-amd64-v0.3.11) |
 | Fedora 44（WSL2／WSLgで検証） | amd64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-amd64-v0.3.11) |
-| Fedora 45（WSL2／WSLgで検証） | amd64 | RPM / 0.3.7-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.3.7) |
+| Fedora 45（WSL2／WSLgで検証） | amd64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.3.11) |
 | AlmaLinux 9.8（WSL2／WSLgで検証） | amd64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.3.11) |
 | FreeBSD 15.1 | amd64 | pkg / 0.3.11_1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.3.11_1) |
 | FreeBSD 15.1 | aarch64 | pkg / 0.3.11_1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.3.11_1) |
