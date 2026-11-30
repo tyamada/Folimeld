@@ -151,22 +151,24 @@ def test_bundled_catalogue_valid() -> None:
     assert len(entries) >= 51
 
 
-def test_preview_dialog_zoom_and_navigation(qtbot, tmp_path: Path) -> None:
+def test_preview_dialog_zoom_and_navigation(qapp, tmp_path: Path) -> None:
+    _ = qapp
     pdf_path = _make_sample_pdf(tmp_path / "prev.pdf", pages=3)
     i18n = I18n()
     i18n.load("en")
     with fitz.open(str(pdf_path)) as doc:
         dlg = PreviewDialog(doc, 0, i18n.tr, rtl=False)
-        qtbot.addWidget(dlg)
-        assert dlg.current_row == 0
-        assert dlg.zoom_level == 1.0
-        dlg.adjust_zoom(0.5)
-        assert dlg.zoom_level == 1.5
-        dlg.set_zoom(10.0)
-        assert dlg.zoom_level == PreviewDialog.MAX_ZOOM
-        dlg.step(1)
-        assert dlg.current_row == 1
-        dlg.close()
+        try:
+            assert dlg.current_row == 0
+            assert dlg.zoom_level == 1.0
+            dlg.adjust_zoom(0.5)
+            assert dlg.zoom_level == 1.5
+            dlg.set_zoom(10.0)
+            assert dlg.zoom_level == PreviewDialog.MAX_ZOOM
+            dlg.step(1)
+            assert dlg.current_row == 1
+        finally:
+            dlg.close()
 
 
 def test_diagnostics_read_recent_logs(tmp_path: Path) -> None:
