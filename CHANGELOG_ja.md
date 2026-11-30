@@ -4,6 +4,9 @@
 
 ## 未リリース
 
+- macOS Homebrew パッケージを **0.4.0** へ更新・公開:
+  - **macOS Homebrew (`macos-source-v0.4.0`)**: `folimeld-0.4.0-source.tar.gz`（SHA-256: `abeab87b77ae1c1484d663f3631a196b121d2fab06a5058be417aa8dd91c1def`）を公開し、`tyamada/homebrew-tap` の `Formula/folimeld.rb`（`5e876ed`）を 0.4.0 へ更新。`brew install --build-from-source`、`brew test`、`pip check`、および `homebrew` 配布識別子での全 16 言語読込・Sponsors メニュー有効化を検証（[検証記録](documentation/macos-homebrew-040-verification.txt)）。日英 README および GitHub Pages（`docs/macos/`）を同期。
+
 - **0.4.0 機能強化・16言語対応**（iOS Utility / Android Utility との機能・翻訳統一）:
   - **PDFページ編集機能の追加**（`folimeld/model.py`, `folimeld/dialogs.py`, `folimeld/app.py`）: 見開きページの中央2分割（垂直・水平、RTL右開き順対応）、余白の均等トリミング（1〜40%クランプ・最小サイズ境界保護付き）、選択ページの複製（`Ctrl+D`）、選択反転（`Ctrl+Shift+A`）、選択ページのみの別PDF書き出し（`Ctrl+Shift+E`）、保存時の `.pdf` 拡張子重複防止。すべて Undo/Redo に対応。
   - **ページ拡大プレビュー**（`folimeld/preview_dialog.py`）: サムネイルのダブルクリックまたは `Space` キーで起動。1〜5倍ズーム、ドラッグパン、前後ページ移動、RTL右開き操作に対応。

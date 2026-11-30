@@ -4,6 +4,9 @@
 
 ## Unreleased
 
+- Updated and published the **0.4.0** macOS Homebrew package:
+  - **macOS Homebrew (`macos-source-v0.4.0`)**: Published `folimeld-0.4.0-source.tar.gz` (SHA-256: `abeab87b77ae1c1484d663f3631a196b121d2fab06a5058be417aa8dd91c1def`) and updated `Formula/folimeld.rb` in `tyamada/homebrew-tap` (`5e876ed`) to 0.4.0. Verified `brew install --build-from-source`, `brew test`, `pip check`, all 16 UI locales, and active Sponsors menu with the `homebrew` distribution label ([verification record](documentation/macos-homebrew-040-verification.txt)). Synchronized bilingual READMEs and GitHub Pages (`docs/macos/`).
+
 - **0.4.0 feature improvements and 16-language localization** (aligned with iOS Utility and Android Utility):
   - **New PDF page editing tools** (`folimeld/model.py`, `folimeld/dialogs.py`, `folimeld/app.py`): smart page split (vertical left/right with optional RTL order, and horizontal top/bottom), uniform margin trim (clamped 1%–40% with minimum-size boundary protection), duplicate selected pages (`Ctrl+D`), invert selection (`Ctrl+Shift+A`), export selected pages to a new PDF (`Ctrl+Shift+E`), and duplicate `.pdf` extension prevention on save. All editing actions support Undo/Redo.
   - **Zoomable page preview** (`folimeld/preview_dialog.py`): launch via thumbnail double-click, `Space`, or the Edit menu; supports 1x–5x zoom, drag panning, page navigation, and RTL reading order.

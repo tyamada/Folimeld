@@ -59,7 +59,7 @@ Linux 0.3.3 packages, matching source ZIPs, checksums and build records are avai
 | Windows 11 | arm64 | Desktop installer / 0.4.0.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.4.0.0-preview.1) |
 | Windows 11 | arm64 | Source + uv / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.4.0-preview.1) |
 | Windows 11 | arm64 | uv tool install (Wheel) / 0.4.0 preview.1 (prerelease) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.4.0-preview.1) |
-| macOS 15 or later | Apple Silicon (arm64) | Homebrew / 0.3.11 (source) | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.3.11) |
+| macOS 15 or later | Apple Silicon (arm64) | Homebrew / 0.4.0 (source) | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.4.0) |
 | Ubuntu 24.04.5 | arm64 | strict Snap / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.3.11) |
 | Kali 2026.3 | arm64 | DEB / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.3.11) |
 | openSUSE Leap 16.1 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.3.11) |
@@ -367,7 +367,7 @@ folimeld
 
 Homebrew sets up Python 3.14 and an isolated environment for the app's dependencies. The `folimeld` command launches via `launch_homebrew.py` with the Sponsors menu enabled.
 
-The [Folimeld 0.3.11 GitHub Release for macOS](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.3.11) includes the [source archive](https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.3.11/folimeld-0.3.11-source.tar.gz) and [SHA-256 checksums](https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.3.11/SHA256SUMS.txt).
+The [Folimeld 0.4.0 GitHub Release for macOS](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.4.0) includes the [source archive](https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.4.0/folimeld-0.4.0-source.tar.gz) and [SHA-256 checksums](https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.4.0/SHA256SUMS.txt).
 
 ### Direct downloads for Ubuntu / Debian
 

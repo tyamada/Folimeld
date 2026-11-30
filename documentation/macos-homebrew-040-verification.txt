@@ -1,0 +1,14 @@
+OS: macOS 15+ Apple Silicon (arm64)
+Formula: tyamada/tap/folimeld (0.4.0)
+Source archive: folimeld-0.4.0-source.tar.gz (10 MB, SHA-256: abeab87b77ae1c1484d663f3631a196b121d2fab06a5058be417aa8dd91c1def)
+Source commit: 968b5c6
+Python: 3.14 (Homebrew python@3.14)
+Tap commit: 5e876ed (tyamada/homebrew-tap)
+
+Verification:
+- GitHub Release macos-source-v0.4.0 created and archive checksum verified (HTTP 302 public download confirmed)
+- brew install --build-from-source tyamada/tap/folimeld: PASSED
+- brew test tyamada/tap/folimeld: PASSED
+- pip check: No broken requirements found
+- Offscreen MainWindow launch with distribution="homebrew": VERSION=0.4.0, LOCALES=16, SPONSORS_AVAILABLE=True, SPONSORS_ACTION=True
+- Clean uninstall via brew uninstall folimeld: PASSED

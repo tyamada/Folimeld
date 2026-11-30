@@ -59,7 +59,7 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | Windows 11 | arm64 | Desktop インストーラー / 0.4.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.4.0.0-preview.1) |
 | Windows 11 | arm64 | ソース＋uv / 0.4.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.4.0-preview.1) |
 | Windows 11 | arm64 | uv tool install (Wheel) / 0.4.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.4.0-preview.1) |
-| macOS 15以降 | Apple Silicon（arm64） | Homebrew / 0.3.11（ソース配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.3.11) |
+| macOS 15以降 | Apple Silicon（arm64） | Homebrew / 0.4.0（ソース配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.4.0) |
 | Ubuntu 24.04.5 | arm64 | strict Snap / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.3.11) |
 | Kali 2026.3 | arm64 | DEB / 0.3.11（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.3.11) |
 | openSUSE Leap 16.1 | arm64 | RPM / 0.3.11-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.3.11) |
@@ -367,7 +367,7 @@ folimeld
 
 HomebrewがPython 3.14とアプリ専用の依存環境を用意し、`launch_homebrew.py` 経由でSponsorsメニューが有効化された状態で `folimeld` のPDF編集画面が開きます。
 
-[macOS版0.3.11のGitHub Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.3.11)から[ソースアーカイブ](https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.3.11/folimeld-0.3.11-source.tar.gz)と[SHA-256一覧](https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.3.11/SHA256SUMS.txt)を取得できます。
+[macOS版0.4.0のGitHub Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.4.0)から[ソースアーカイブ](https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.4.0/folimeld-0.4.0-source.tar.gz)と[SHA-256一覧](https://github.com/tyamada/Folimeld/releases/download/macos-source-v0.4.0/SHA256SUMS.txt)を取得できます。
 
 ### Ubuntu / Debian版を直接ダウンロード
 
