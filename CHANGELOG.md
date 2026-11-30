@@ -4,6 +4,12 @@
 
 ## Unreleased
 
+- **0.4.0 feature improvements and 16-language localization** (aligned with iOS Utility and Android Utility):
+  - **New PDF page editing tools** (`folimeld/model.py`, `folimeld/dialogs.py`, `folimeld/app.py`): smart page split (vertical left/right with optional RTL order, and horizontal top/bottom), uniform margin trim (clamped 1%–40% with minimum-size boundary protection), duplicate selected pages (`Ctrl+D`), invert selection (`Ctrl+Shift+A`), export selected pages to a new PDF (`Ctrl+Shift+E`), and duplicate `.pdf` extension prevention on save. All editing actions support Undo/Redo.
+  - **Zoomable page preview** (`folimeld/preview_dialog.py`): launch via thumbnail double-click, `Space`, or the Edit menu; supports 1x–5x zoom, drag panning, page navigation, and RTL reading order.
+  - **Help, diagnostics, and sample catalogue improvements**: added official Japanese and English YouTube video guide links to `folimeld/help_dialog.py`; added a local diagnostics log viewer and copy dialog (`folimeld/diagnostics.py`, `DiagnosticsDialog`, never auto-transmitted); persisted the sample dialog's episode sort order (`latest` / `first`).
+  - **Expanded UI localization from 9 to 16 languages** (`locales/*.json`, `folimeld/i18n.py`): added Italian (`it`), Vietnamese (`vi`), Indonesian (`id`), Filipino (`fil`), Nepali (`ne`), Traditional Chinese Hong Kong (`zh_HK`), and Malay (`ms`), with automatic locale normalization for `tl` → `fil`, `in` → `id`, and `zh-HK` → `zh_HK`.
+
 - Updated and published **0.3.11** packages for macOS Homebrew, Linux ARM64 (DEB, Flatpak, Arch Linux ARM), and ARM64 BSDs (FreeBSD 15.1 aarch64, OpenBSD 8.0 arm64, NetBSD 11.1 aarch64):
   - **macOS Homebrew (`macos-source-v0.3.11`)**: Published `folimeld-0.3.11-source.tar.gz` (SHA-256: `82758338b774f596a1bd66cd2809a6e4854cc97ff99985ed9416d4a8a4e8deea`) and updated `Formula/folimeld.rb` in `tyamada/homebrew-tap` (`bb311c2`) to 0.3.11. Verified `brew install --build-from-source`, `brew test`, `pip check`, and active Sponsors menu with the `homebrew` distribution label ([verification record](documentation/macos-homebrew-0311-verification.txt)).
   - **Ubuntu / Debian ARM64 DEB (`linux-deb-arm64-v0.3.11`)**: Built and published `folimeld_0.3.11_arm64.deb` (SHA-256: `593faac1dc68c112d841ac75882c0e6ae15094496b1799eeebd962eeba2efd09`) on an Ubuntu 24.04 ARM64 VM; verified `dpkg -i` installation and offscreen startup ([verification record](documentation/linux-arm64-0311-verification.txt)).

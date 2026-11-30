@@ -9,8 +9,10 @@ from PySide6.QtCore import QLibraryInfo, QLocale, QTranslator
 
 
 LANGUAGES = {
-    "ja": "日本語", "en": "English", "zh": "简体中文", "zh_TW": "繁體中文",
-    "ko": "한국어", "de": "Deutsch", "fr": "Français", "es": "Español", "pt": "Português",
+    "ja": "日本語", "en": "English", "zh": "简体中文", "zh_TW": "繁體中文（台灣）",
+    "zh_HK": "繁體中文（香港）", "ko": "한국어", "de": "Deutsch", "fr": "Français",
+    "es": "Español", "pt": "Português", "it": "Italiano", "vi": "Tiếng Việt",
+    "id": "Bahasa Indonesia", "fil": "Filipino", "ne": "नेपाली", "ms": "Bahasa Melayu",
 }
 
 STANDARD_BUTTON_LABELS = {
@@ -18,30 +20,44 @@ STANDARD_BUTTON_LABELS = {
     "en": {"discard": "Discard", "cancel": "Cancel"},
     "zh": {"discard": "不保存", "cancel": "取消"},
     "zh_TW": {"discard": "不儲存", "cancel": "取消"},
+    "zh_HK": {"discard": "不儲存", "cancel": "取消"},
     "ko": {"discard": "저장 안 함", "cancel": "취소"},
     "de": {"discard": "Nicht speichern", "cancel": "Abbrechen"},
     "fr": {"discard": "Ne pas enregistrer", "cancel": "Annuler"},
     "es": {"discard": "No guardar", "cancel": "Cancelar"},
     "pt": {"discard": "Não guardar", "cancel": "Cancelar"},
+    "it": {"discard": "Non salvare", "cancel": "Annulla"},
+    "vi": {"discard": "Không lưu", "cancel": "Hủy"},
+    "id": {"discard": "Jangan simpan", "cancel": "Batal"},
+    "fil": {"discard": "Huwag i-save", "cancel": "Kanselahin"},
+    "ne": {"discard": "बचत नगर्नुहोस्", "cancel": "रद्द गर्नुहोस्"},
+    "ms": {"discard": "Jangan simpan", "cancel": "Batal"},
 }
 
-QT_LANGUAGE_CODES = {"zh": "zh_CN", "zh_TW": "zh_TW", "pt": "pt_BR"}
+QT_LANGUAGE_CODES = {
+    "zh": "zh_CN", "zh_TW": "zh_TW", "zh_HK": "zh_TW",
+    "pt": "pt_BR", "fil": "en", "ne": "en", "ms": "en",
+}
 
-TRADITIONAL_CHINESE_SUBTAGS = {"tw", "hk", "mo", "hant"}
+HONG_KONG_SUBTAGS = {"hk", "mo"}
+TRADITIONAL_CHINESE_SUBTAGS = {"tw", "hant"}
+LANGUAGE_ALIASES = {"tl": "fil", "in": "id"}
 
 
 def normalize_locale_code(raw: str) -> str:
-    """Map an OS or Qt locale string (e.g. zh_TW, zh-HK, ko_KR) to a Folimeld language key."""
+    """Map an OS or Qt locale string (e.g. zh_TW, zh-HK, ko_KR, tl_PH) to a Folimeld language key."""
     if not raw:
         return "en"
     parts = [p.lower() for p in raw.replace("-", "_").split("_") if p]
     if not parts or parts[0] in {"c", "posix"}:
         return "en"
     if parts[0] == "zh":
+        if any(sub in HONG_KONG_SUBTAGS for sub in parts[1:]):
+            return "zh_HK"
         if any(sub in TRADITIONAL_CHINESE_SUBTAGS for sub in parts[1:]):
             return "zh_TW"
         return "zh"
-    return parts[0]
+    return LANGUAGE_ALIASES.get(parts[0], parts[0])
 
 
 def install_qt_translator(app, language: str) -> QTranslator:

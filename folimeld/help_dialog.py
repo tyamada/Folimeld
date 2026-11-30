@@ -20,6 +20,7 @@ class HelpDialog(QDialog):
         def add_tab(title, html):
             browser = QTextBrowser(tabs)
             browser.setAccessibleName(tr(title))
+            browser.setOpenExternalLinks(True)
             browser.setHtml(html)
             tabs.addTab(browser, tr(title))
 
@@ -31,6 +32,13 @@ class HelpDialog(QDialog):
                 ("insert", "help_insert_text"),
                 ("save", "help_save_text"),
             )
+        ) + (
+            f"<h2>{escape(tr('help_video_guides'))}</h2>"
+            f"<p>{escape(tr('help_video_guides_text'))}</p>"
+            f"<ul>"
+            f'<li><a href="https://www.youtube.com/playlist?list=PLNNwgShEZ8RA">{escape(tr("help_video_ja"))}</a></li>'
+            f'<li><a href="https://www.youtube.com/playlist?list=PLa-QGEwHSDRo">{escape(tr("help_video_en"))}</a></li>'
+            f"</ul>"
         ))
         add_tab("settings", "".join(
             section(title, body) for title, body in (

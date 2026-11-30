@@ -9,6 +9,7 @@ from PySide6.QtWidgets import (QDialog, QVBoxLayout, QHBoxLayout, QLabel,
 
 from .sample_catalogue import (AUTHOR, SOURCE_PAGE_URL, LICENSE_URL, Cancelled,
                                load_catalogue, download_sample, working_copy)
+from .source_profile import application_settings
 
 
 def sample_source_page(language: str | None) -> str:
@@ -78,10 +79,16 @@ class SampleDialog(QDialog):
         language_label.setBuddy(self.language_filter)
         controls.addWidget(language_label)
         controls.addWidget(self.language_filter, 1)
+        self._persist_order = root is None
         self.episode_order = QComboBox(self)
         self.episode_order.setObjectName('sample_episode_order')
         self.episode_order.addItem(tr('sample_latest_first'), 'latest')
         self.episode_order.addItem(tr('sample_first_first'), 'first')
+        if self._persist_order:
+            saved_order = application_settings().value('sample_episode_order', 'latest')
+            order_idx = self.episode_order.findData(saved_order)
+            if order_idx >= 0:
+                self.episode_order.setCurrentIndex(order_idx)
         order_label = QLabel(tr('sample_order'))
         order_label.setBuddy(self.episode_order)
         controls.addWidget(order_label)
@@ -92,7 +99,7 @@ class SampleDialog(QDialog):
         self.tree.setRootIsDecorated(False)
         self.tree.setSortingEnabled(False)
         self.language_filter.currentIndexChanged.connect(self._render_entries)
-        self.episode_order.currentIndexChanged.connect(self._render_entries)
+        self.episode_order.currentIndexChanged.connect(self._order_changed)
         self.tree.itemSelectionChanged.connect(self._selection_changed)
         layout.addWidget(self.tree)
         self.status = QLabel(tr('samples_loading'))
@@ -164,6 +171,13 @@ class SampleDialog(QDialog):
         finally:
             self.language_filter.blockSignals(False)
         self._filter_initialized = True
+
+    def _order_changed(self):
+        if self._persist_order:
+            order = self.episode_order.currentData()
+            if order in ('latest', 'first'):
+                application_settings().setValue('sample_episode_order', order)
+        self._render_entries()
 
     def _render_entries(self):
         selected = self.tree.selectedItems()

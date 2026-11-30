@@ -12,8 +12,8 @@ from PySide6.QtWidgets import (QApplication, QFileDialog, QMainWindow, QMessageB
                                QDialog, QLabel, QPushButton, QVBoxLayout)
 
 from . import __version__
-from .dialogs import PropertiesDialog
-from .diagnostics import configure_logging
+from .dialogs import DiagnosticsDialog, PropertiesDialog, SplitPagesDialog, TrimMarginsDialog
+from .diagnostics import configure_logging, current_log_path, read_recent_logs
 from .folder_dialog import select_image_folder
 from .image_import import inventory
 from .image_import_dialog import ImageImportDialog
@@ -21,6 +21,7 @@ from .help_dialog import HelpDialog
 from .i18n import I18n, LANGUAGES, install_qt_translator
 from .model import PasswordRequiredError, PdfDocument
 from .pdf_save import save_with_progress
+from .preview_dialog import PreviewDialog
 from .thumbnails import ThumbnailController
 from .widgets import THUMBNAIL_SIZES, ThumbnailList
 from .windows_integration import register_open_with, is_packaged
@@ -57,6 +58,7 @@ class MainWindow(QMainWindow):
         self.thumbnail_size = size if size in THUMBNAIL_SIZES else 288
         self.pages.set_thumbnail_size(self.thumbnail_size)
         self.pages.page_moved.connect(self.reorder_page)
+        self.pages.itemDoubleClicked.connect(lambda _item: self.preview_selected())
         self.setCentralWidget(self.pages)
         self.resize(1100, 760)
         self.support = StoreSupport(self) if is_packaged() else None
@@ -99,6 +101,7 @@ class MainWindow(QMainWindow):
         self.close_pdf_action = self._action("close_pdf", self.close_pdf, "Ctrl+W")
         self.save_action = self._action("save", self.save, "Ctrl+S")
         self.save_as_action = self._action("save_as", self.save_as, "Ctrl+Shift+S")
+        self.export_selected_action = self._action("export_selected", self.export_selected, "Ctrl+Shift+E")
         self.undo_action = self._action("undo", self.undo)
         self.undo_action.setShortcuts(QKeySequence.StandardKey.Undo)
         self.redo_action = self._action("redo", self.redo)
@@ -106,8 +109,13 @@ class MainWindow(QMainWindow):
         edit_menu.addAction(self.undo_action)
         edit_menu.addAction(self.redo_action)
         edit_menu.addSeparator()
+        self.preview_action = self._action("preview", self.preview_selected, "Space")
         self.insert_action = self._action("insert", self.insert_pdf, "Ctrl+I")
         self.insert_blank_action = self._action("insert_blank", self.insert_blank, "Ctrl+Shift+I")
+        self.duplicate_action = self._action("duplicate", self.duplicate_selected, "Ctrl+D")
+        self.split_action = self._action("split_pages", self.split_selected)
+        self.trim_action = self._action("trim_margins", self.trim_selected)
+        self.invert_selection_action = self._action("invert_selection", self.invert_selection, "Ctrl+Shift+A")
         self.delete_action = self._action("delete", self.delete_selected, "Delete")
         self.properties_action = self._action("properties", self.properties)
         self.properties_action.setIconText(self.tr_("properties_short"))
@@ -117,7 +125,7 @@ class MainWindow(QMainWindow):
             "right_binding_cover", lambda: self.set_right_binding(True))
         self.set_password_action = self._action("set_password", self.set_password)
         self.remove_password_action = self._action("remove_password", self.remove_password)
-        for action in (self.open_action, self.save_action, self.save_as_action):
+        for action in (self.open_action, self.save_action, self.save_as_action, self.export_selected_action):
             file_menu.addAction(action)
         self.import_images_action = self._action("import_images", self.import_image_folder)
         file_menu.addAction(self.import_images_action)
@@ -137,7 +145,9 @@ class MainWindow(QMainWindow):
         self.down_action = self._action("move_down", lambda: self.move(1), "Alt+Down")
         self.left_action = self._action("rotate_left", lambda: self.rotate(-90), "Ctrl+Left")
         self.right_action = self._action("rotate_right", lambda: self.rotate(90), "Ctrl+Right")
-        for action in (self.insert_action, self.insert_blank_action, self.delete_action,
+        for action in (self.preview_action, self.insert_action, self.insert_blank_action,
+                       self.duplicate_action, self.split_action, self.trim_action,
+                       self.delete_action, self.invert_selection_action,
                        self.up_action, self.down_action,
                        self.left_action, self.right_action):
             edit_menu.addAction(action)
@@ -151,6 +161,8 @@ class MainWindow(QMainWindow):
             language_menu.addAction(action)
         self.help_action = self._action("help_usage", self.show_help, "F1")
         help_menu.addAction(self.help_action)
+        self.diagnostics_action = self._action("diagnostics_title", self.show_diagnostics)
+        help_menu.addAction(self.diagnostics_action)
         help_menu.addSeparator()
         help_menu.addAction(self._action("version_info", self.about))
         help_menu.addAction(self._action("licenses", self.show_licenses))
@@ -272,10 +284,14 @@ class MainWindow(QMainWindow):
         for action in (self.close_pdf_action, self.save_action, self.save_as_action, self.insert_action,
                        self.properties_action, self.right_binding_action,
                        self.right_binding_cover_action, self.up_action, self.down_action,
-                       self.left_action, self.right_action, self.set_password_action):
+                       self.left_action, self.right_action, self.set_password_action,
+                       self.invert_selection_action):
             action.setEnabled(enabled)
-        self.insert_blank_action.setEnabled(enabled and bool(self.selected_rows()))
-        self.delete_action.setEnabled(enabled and bool(self.selected_rows()))
+        has_selection = enabled and bool(self.selected_rows())
+        for action in (self.insert_blank_action, self.delete_action, self.duplicate_action,
+                       self.split_action, self.trim_action, self.export_selected_action,
+                       self.preview_action):
+            action.setEnabled(has_selection)
         self.remove_password_action.setEnabled(enabled and self.model.password_protected)
         if enabled and self.empty_dialog is not None:
             self.empty_dialog.hide()
@@ -530,6 +546,16 @@ class MainWindow(QMainWindow):
         except Exception as exc:
             self.error(exc)
 
+    @staticmethod
+    def _normalize_pdf_path(path: str) -> str:
+        """Ensure a single .pdf extension without duplicating .pdf.pdf."""
+        cleaned = path.strip()
+        while cleaned.lower().endswith(".pdf.pdf"):
+            cleaned = cleaned[:-4]
+        if cleaned and not cleaned.lower().endswith(".pdf"):
+            cleaned += ".pdf"
+        return cleaned
+
     def save(self) -> bool:
         if not self.model.path: return self.save_as()
         return self._save_to(str(self.model.path))
@@ -538,7 +564,108 @@ class MainWindow(QMainWindow):
         path, _ = QFileDialog.getSaveFileName(
             self, self.tr_("save_as"), str(self.model.path or ""), "PDF (*.pdf)",
         )
-        return self._save_to(path) if path else False
+        return self._save_to(self._normalize_pdf_path(path)) if path else False
+
+    def export_selected(self) -> bool:
+        rows = self.selected_rows()
+        if not rows or self.model.doc is None:
+            return False
+        path, _ = QFileDialog.getSaveFileName(
+            self, self.tr_("export_selected"), str(self.model.path or ""), "PDF (*.pdf)",
+        )
+        if not path:
+            return False
+        target = self._normalize_pdf_path(path)
+        if self._saving:
+            return False
+        self._saving = True
+        self.thumbnails.pause()
+        try:
+            self.model.export_selected(
+                rows, target,
+                writer=lambda document, destination, options:
+                save_with_progress(document, destination, options, self, self.tr_("saving")),
+            )
+            self.statusBar().showMessage(self.tr_("exported_selected"), 4000)
+            return True
+        except Exception as exc:
+            self.error(exc)
+            return False
+        finally:
+            self._saving = False
+            self.thumbnails.resume()
+
+    def duplicate_selected(self) -> None:
+        rows = self.selected_rows()
+        if not rows:
+            return
+        try:
+            created = self.model.duplicate_pages(rows)
+            self.refresh(created, preserve_scroll=True)
+        except Exception as exc:
+            self.error(exc)
+
+    def split_selected(self) -> None:
+        rows = self.selected_rows()
+        if not rows or self.model.doc is None:
+            return
+        catalog = self.model.doc.pdf_catalog()
+        default_rtl = self.model.doc.xref_get_key(catalog, "ViewerPreferences/Direction")[1] == "/R2L"
+        dialog = SplitPagesDialog(self.tr_, default_rtl=default_rtl, parent=self)
+        if not dialog.exec():
+            return
+        direction, rtl = dialog.selected_options()
+        try:
+            created = self.model.split_pages(rows, direction=direction, rtl=rtl)
+            self.refresh(created, preserve_scroll=True)
+        except Exception as exc:
+            self.error(exc)
+
+    def trim_selected(self) -> None:
+        rows = self.selected_rows()
+        if not rows or self.model.doc is None:
+            return
+        dialog = TrimMarginsDialog(self.tr_, parent=self)
+        if not dialog.exec():
+            return
+        try:
+            updated = self.model.trim_margins(rows, dialog.selected_percent())
+            self.refresh(updated, preserve_scroll=True)
+        except Exception as exc:
+            self.error(exc)
+
+    def invert_selection(self) -> None:
+        if not self.model.loaded:
+            return
+        selected = set(self.selected_rows())
+        self.pages.blockSignals(True)
+        try:
+            for row in range(self.pages.count()):
+                item = self.pages.item(row)
+                if item is not None:
+                    item.setSelected(row not in selected)
+        finally:
+            self.pages.blockSignals(False)
+        self.update_state()
+
+    def preview_selected(self) -> None:
+        rows = self.selected_rows()
+        if not rows or self.model.doc is None:
+            return
+        catalog = self.model.doc.pdf_catalog()
+        rtl = self.model.doc.xref_get_key(catalog, "ViewerPreferences/Direction")[1] == "/R2L"
+        dialog = PreviewDialog(self.model.doc, rows[0], self.tr_, rtl=rtl, parent=self)
+        dialog.exec()
+
+    def show_diagnostics(self) -> None:
+        log_path = current_log_path()
+        dialog = DiagnosticsDialog(
+            self.tr_,
+            read_recent_logs(),
+            str(log_path) if log_path is not None else "",
+            self,
+        )
+        dialog.exec()
 
     def _save_to(self, path: str) -> bool:
         if self._saving:
@@ -626,8 +753,9 @@ class MainWindow(QMainWindow):
         if self.help_dialog is None:
             self.help_dialog = HelpDialog(self.tr_, (
                 self.open_action, self.save_action, self.save_as_action,
-                self.undo_action, self.redo_action,
-                self.insert_action, self.insert_blank_action, self.delete_action,
+                self.export_selected_action, self.undo_action, self.redo_action,
+                self.preview_action, self.insert_action, self.insert_blank_action,
+                self.duplicate_action, self.delete_action, self.invert_selection_action,
                 self.up_action, self.down_action, self.left_action,
                 self.right_action, self.help_action,
             ), self)

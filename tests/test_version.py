@@ -20,14 +20,14 @@ class VersionInfoTests(unittest.TestCase):
         self.assertEqual(candidate["app_version"], __version__)
         self.assertEqual(project["project"]["version"], __version__)
         self.assertEqual(candidate["architectures"], ["x64", "arm64"])
-        self.assertEqual(windows_version(__version__), (0, 3, 11, 0))
-        self.assertEqual(candidate["desktop"]["package_version"], "0.3.11.0")
+        self.assertEqual(windows_version(__version__), (0, 4, 0, 0))
+        self.assertEqual(candidate["desktop"]["package_version"], "0.4.0.0")
         for channel in ("uv_source", "uv_tool"):
             self.assertEqual(candidate[channel]["version"], __version__)
         for channel in ("desktop", "uv_source", "uv_tool"):
             self.assertEqual(candidate[channel]["release_label"], "preview.1")
         store = candidate["store"]
-        self.assertEqual(store["package_version"], "1.0.8.0")
+        self.assertEqual(store["package_version"], "1.0.9.0")
         self.assertGreater(tuple(map(int, store["package_version"].split("."))),
                            tuple(map(int, store["previous_package_version"].split("."))))
         self.assertEqual(store["identity_name"], "TakumaYamada.Folimeld")

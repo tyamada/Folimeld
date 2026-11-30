@@ -27,9 +27,9 @@ class SystemLanguageTests(unittest.TestCase):
         cases = [
             ("zh_TW", "zh_TW"),
             ("zh-TW", "zh_TW"),
-            ("zh_HK", "zh_TW"),
-            ("zh-HK", "zh_TW"),
-            ("zh_MO", "zh_TW"),
+            ("zh_HK", "zh_HK"),
+            ("zh-HK", "zh_HK"),
+            ("zh_MO", "zh_HK"),
             ("zh-Hant", "zh_TW"),
             ("zh-Hant-TW", "zh_TW"),
             ("zh_CN", "zh"),

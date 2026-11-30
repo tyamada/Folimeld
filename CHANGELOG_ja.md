@@ -4,6 +4,12 @@
 
 ## 未リリース
 
+- **0.4.0 機能強化・16言語対応**（iOS Utility / Android Utility との機能・翻訳統一）:
+  - **PDFページ編集機能の追加**（`folimeld/model.py`, `folimeld/dialogs.py`, `folimeld/app.py`）: 見開きページの中央2分割（垂直・水平、RTL右開き順対応）、余白の均等トリミング（1〜40%クランプ・最小サイズ境界保護付き）、選択ページの複製（`Ctrl+D`）、選択反転（`Ctrl+Shift+A`）、選択ページのみの別PDF書き出し（`Ctrl+Shift+E`）、保存時の `.pdf` 拡張子重複防止。すべて Undo/Redo に対応。
+  - **ページ拡大プレビュー**（`folimeld/preview_dialog.py`）: サムネイルのダブルクリックまたは `Space` キーで起動。1〜5倍ズーム、ドラッグパン、前後ページ移動、RTL右開き操作に対応。
+  - **ヘルプ・診断・サンプルPDF改善**: ヘルプ画面（`folimeld/help_dialog.py`）へ公式 YouTube 動画ガイド（日本語・英語）を追加。端末内診断ログの閲覧・コピー画面（`folimeld/diagnostics.py` / `DiagnosticsDialog`、自動送信なし）を追加。サンプルPDFダイアログで話数並び順設定（最新話から／1話から）を永続化。
+  - **UI翻訳を9言語から16言語へ拡充**（`locales/*.json`, `folimeld/i18n.py`）: イタリア語（`it`）、ベトナム語（`vi`）、インドネシア語（`id`）、フィリピン語（`fil`）、ネパール語（`ne`）、繁体字中国語・香港（`zh_HK`）、マレー語（`ms`）を新規追加し、`tl`→`fil` / `in`→`id` / `zh-HK`→`zh_HK` の自動判定を実装。
+
 - macOS Homebrew、Linux ARM64（DEB / Flatpak / Arch Linux ARM）、および BSD ARM64 3種（FreeBSD 15.1 aarch64 / OpenBSD 8.0 arm64 / NetBSD 11.1 aarch64）のパッケージを **0.3.11** へ更新・公開:
   - **macOS Homebrew (`macos-source-v0.3.11`)**: `folimeld-0.3.11-source.tar.gz`（SHA-256: `82758338b774f596a1bd66cd2809a6e4854cc97ff99985ed9416d4a8a4e8deea`）を公開し、`tyamada/homebrew-tap` の `Formula/folimeld.rb`（`bb311c2`）を 0.3.11 へ更新。`brew install --build-from-source`、`brew test`、`pip check`、および `homebrew` 配布識別子での Sponsors メニュー有効化を検証（[検証記録](documentation/macos-homebrew-0311-verification.txt)）。
   - **Ubuntu / Debian ARM64 DEB (`linux-deb-arm64-v0.3.11`)**: Ubuntu 24.04 ARM64 VM 上で `folimeld_0.3.11_arm64.deb`（SHA-256: `593faac1dc68c112d841ac75882c0e6ae15094496b1799eeebd962eeba2efd09`）をビルド・公開し、`dpkg -i` 導入とオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-0311-verification.txt)）。

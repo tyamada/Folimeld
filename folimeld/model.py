@@ -276,6 +276,119 @@ class PdfDocument:
         return [row + offset + 1 for offset, row in enumerate(selected)]
 
     @undoable
+    def duplicate_pages(self, rows: list[int]) -> list[int]:
+        """Duplicate each selected page immediately after itself."""
+        assert self.doc is not None
+        selected = self._validate_rows(rows)
+        if not selected:
+            return []
+
+        for row in reversed(selected):
+            target = -1 if row + 1 >= self.doc.page_count else row + 1
+            self.doc.fullcopy_page(row, target)
+        self.dirty = True
+        return [row + offset + 1 for offset, row in enumerate(selected)]
+
+    @undoable
+    def split_pages(self, rows: list[int], direction: str = "vertical",
+                    rtl: bool = False) -> list[int]:
+        """Split each selected page into two halves (vertical: left/right, horizontal: top/bottom)."""
+        assert self.doc is not None
+        selected = self._validate_rows(rows)
+        if not selected:
+            return []
+        if direction not in ("vertical", "horizontal"):
+            raise ValueError("Split direction must be 'vertical' or 'horizontal'.")
+
+        for row in reversed(selected):
+            src_page = self.doc[row]
+            rect = src_page.rect
+            if direction == "vertical":
+                mid_x = rect.x0 + rect.width / 2.0
+                left = fitz.Rect(rect.x0, rect.y0, mid_x, rect.y1)
+                right = fitz.Rect(mid_x, rect.y0, rect.x1, rect.y1)
+                halves = [right, left] if rtl else [left, right]
+            else:
+                mid_y = rect.y0 + rect.height / 2.0
+                top = fitz.Rect(rect.x0, rect.y0, rect.x1, mid_y)
+                bottom = fitz.Rect(rect.x0, mid_y, rect.x1, rect.y1)
+                halves = [top, bottom]
+
+            with fitz.open() as single:
+                single.insert_pdf(self.doc, from_page=row, to_page=row)
+                for idx, clip in enumerate(halves):
+                    new_p = self.doc.new_page(
+                        pno=row + 1 + idx,
+                        width=max(clip.width, 1.0),
+                        height=max(clip.height, 1.0),
+                    )
+                    new_p.show_pdf_page(new_p.rect, single, 0, clip=clip)
+            self.doc.delete_page(row)
+
+        self.dirty = True
+        result: list[int] = []
+        for offset, row in enumerate(selected):
+            base = row + offset
+            result.extend([base, base + 1])
+        return result
+
+    @undoable
+    def trim_margins(self, rows: list[int], percent: float) -> list[int]:
+        """Uniformly trim page margins by percent (clamped to 0..40%) with boundary protection."""
+        assert self.doc is not None
+        selected = self._validate_rows(rows)
+        if not selected:
+            return []
+        clamped = max(0.0, min(40.0, float(percent)))
+        if clamped <= 0.0:
+            return selected
+
+        changed = False
+        for row in selected:
+            page = self.doc[row]
+            crop = page.cropbox
+            dx = crop.width * (clamped / 100.0)
+            dy = crop.height * (clamped / 100.0)
+            candidate = fitz.Rect(crop.x0 + dx, crop.y0 + dy, crop.x1 - dx, crop.y1 - dy)
+            candidate = candidate & page.mediabox
+            if candidate.width >= 10.0 and candidate.height >= 10.0:
+                page.set_cropbox(candidate)
+                changed = True
+        if changed:
+            self.dirty = True
+        return selected
+
+    def export_selected(self, rows: list[int], path: str,
+                        *, writer: PdfWriter | None = None) -> None:
+        """Export only the selected pages to a new PDF file without modifying current state."""
+        assert self.doc is not None
+        selected = self._validate_rows(rows)
+        if not selected:
+            raise ValueError("No pages selected for export.")
+        destination = Path(path)
+        options: dict[str, Any] = {"garbage": 3, "deflate": True,
+                                   "encryption": fitz.PDF_ENCRYPT_NONE}
+        descriptor, name = tempfile.mkstemp(prefix=".folimeld-export-", suffix=".pdf",
+                                            dir=destination.parent)
+        os.close(descriptor)
+        temp = Path(name)
+        try:
+            with fitz.open() as out_doc:
+                for row in selected:
+                    out_doc.insert_pdf(self.doc, from_page=row, to_page=row)
+                metadata = {k: v for k, v in (self.doc.metadata or {}).items()
+                            if k in ("title", "author", "subject", "keywords") and v}
+                if metadata:
+                    out_doc.set_metadata(metadata)
+                if writer is None:
+                    out_doc.save(str(temp), **options)
+                else:
+                    writer(out_doc, temp, options)
+            temp.replace(destination)
+        finally:
+            temp.unlink(missing_ok=True)
+
+    @undoable
     def delete_pages(self, rows: list[int]) -> list[int]:
         """Delete selected pages and return the row to select afterward."""
         assert self.doc is not None
