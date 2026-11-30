@@ -26,12 +26,14 @@ Choose File → Exit to close the app, with a save prompt for unsaved changes. O
 - Multi-step Undo and Redo from the Edit menu or toolbar for page operations, properties, and viewing password changes. History remains available after saving and resets when another PDF is opened. PDF data in Undo and Redo history is kept in memory up to a combined 128 MiB; overflow is stored in local temporary files up to a combined 1 GiB. Older history is removed when both limits are exceeded or spilling fails; a single entry larger than the disk limit is not retained. Temporary history is released when the document is closed. Temporary data used during editing and saving, and thumbnails, are outside these limits, and whole-document processing can temporarily increase memory usage.
 - Saving shows a progress dialog and compresses and writes the PDF in a separate process. Editing and cancellation are unavailable during saving. Preparing the document for the worker and switching documents after saving remain synchronous.
 - Spilled history, temporary save-process input, and intermediate image-conversion PDFs are encrypted, with keys kept out of files and settings. User-selected output PDFs use the selected password settings.
-- Rearrange PDF pages using thumbnail previews
-- Select, move, rotate, or delete multiple pages at once
+- Rearrange PDF pages using thumbnail previews, with a 1x–5x zoomable page preview via double-click or menu
+- Select, invert selection, move, rotate, duplicate, delete, or export selected pages at once
+- Smart vertical/horizontal page splitting for spreads and percentage-based margin trimming
 - Insert another PDF or a blank page of the same size
 - Edit the PDF version, page layout, and binding direction
 - Set or remove a password required to open a PDF
-- Available in Japanese, English, German, Spanish, French, Korean, Portuguese, and Chinese
+- Built-in diagnostics log viewer (view, copy, or open log folder from the Help menu) and official video guide links
+- Available in 16 UI languages: Japanese, English, German, Spanish, French, Korean, Portuguese, Simplified Chinese, Traditional Chinese (Taiwan / Hong Kong), Italian, Vietnamese, Indonesian, Filipino, Nepali, and Malay
 - Available for Windows 11, macOS, Ubuntu, and Debian, with previews for openSUSE, Fedora, AlmaLinux, FreeBSD, NetBSD, and OpenBSD (see the table below for OS versions and CPUs)
 
 Each BSD preview has its own target OS version, CPU, and verification record. See the OS sections below for the tested scope and installation instructions.
@@ -66,22 +68,22 @@ Linux 0.3.3 packages, matching source ZIPs, checksums and build records are avai
 | Fedora 45 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.3.11) |
 | AlmaLinux 9.8 | arm64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.3.11) |
 | Ubuntu 24.04.5 / Debian 13.7 (verified in an ARM64 VM) | arm64 | DEB / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.3.11) |
-| Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3 (verified on WSL2/WSLg) | amd64 | DEB / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.3.11) |
-| Ubuntu 24.04.5 (verified on WSL2/WSLg) | amd64 | strict Snap / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.3.11) |
-| Linux (Flatpak / Freedesktop 25.08, verified on Wayland & X11 in WSL2/WSLg) | amd64 | Flatpak / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.3.11) |
+| Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3 (verified on WSL2/WSLg) | amd64 | DEB / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.4.0) |
+| Ubuntu 24.04.5 (verified on WSL2/WSLg) | amd64 | strict Snap / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.4.0) |
+| Linux (Flatpak / Freedesktop 25.08, verified on Wayland & X11 in WSL2/WSLg) | amd64 | Flatpak / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.4.0) |
 | Linux (Flatpak / Freedesktop 25.08, verified in an Ubuntu 24.04 ARM64 VM) | arm64 | Flatpak / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-arm64-v0.3.11) |
-| Arch Linux (verified on Wayland & X11 in WSL2/WSLg) | x86_64 (`any`) | pacman / PKGBUILD / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.3.11) |
+| Arch Linux (verified on Wayland & X11 in WSL2/WSLg) | x86_64 (`any`) | pacman / PKGBUILD / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.4.0) |
 | Arch Linux ARM (verified in an aarch64 environment) | aarch64 (`any`) | pacman / PKGBUILD / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-aarch64-v0.3.11) |
-| openSUSE Tumbleweed 20261110 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-amd64-v0.3.11) |
-| openSUSE Leap 16.1 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-amd64-v0.3.11) |
-| Fedora 44 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-amd64-v0.3.11) |
-| Fedora 45 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.3.11) |
-| AlmaLinux 9.8 (verified on WSL2/WSLg) | amd64 | RPM / 0.3.11-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.3.11) |
-| FreeBSD 15.1 | amd64 | pkg / 0.3.11_1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.3.11_1) |
+| openSUSE Tumbleweed 20261110 (verified on WSL2/WSLg) | amd64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-amd64-v0.4.0) |
+| openSUSE Leap 16.1 (verified on WSL2/WSLg) | amd64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-amd64-v0.4.0) |
+| Fedora 44 (verified on WSL2/WSLg) | amd64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-amd64-v0.4.0) |
+| Fedora 45 (verified on WSL2/WSLg) | amd64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.4.0) |
+| AlmaLinux 9.8 (verified on WSL2/WSLg) | amd64 | RPM / 0.4.0-1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.4.0) |
+| FreeBSD 15.1 | amd64 | pkg / 0.4.0_1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.4.0_1) |
 | FreeBSD 15.1 | aarch64 | pkg / 0.3.11_1 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.3.11_1) |
-| NetBSD 11.1 | amd64 | tgz / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-v0.3.11) |
+| NetBSD 11.1 | amd64 | tgz / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-v0.4.0) |
 | NetBSD 11.1 | aarch64 | tgz / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.3.11) |
-| OpenBSD 8.0 | amd64 | Signed tgz / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.3.11) |
+| OpenBSD 8.0 | amd64 | Signed tgz / 0.4.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.4.0) |
 | OpenBSD 8.0 | arm64 | Signed tgz / 0.3.11 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.3.11) |
 
 Versions in the table are specific to each distribution channel. The Windows Store edition is available in Japan and the United States. Linux 0.3.3 downloads for Ubuntu 22.04 or later and older installation instructions remain below. BSD ARM64 packages use the name `aarch64` on FreeBSD and NetBSD, and `arm64` on OpenBSD.
