@@ -56,9 +56,9 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | Windows 11 | x64 | Desktop インストーラー / 0.5.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.5.0.0-preview.1) |
 | Windows 11 | x64 | ソース＋uv / 0.5.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.5.0-preview.1) |
 | Windows 11 | x64 | uv tool install (Wheel) / 0.5.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.5.0-preview.1) |
-| Windows 11 | arm64 | Desktop インストーラー / 0.4.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.4.0.0-preview.1) |
-| Windows 11 | arm64 | ソース＋uv / 0.4.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.4.0-preview.1) |
-| Windows 11 | arm64 | uv tool install (Wheel) / 0.4.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.4.0-preview.1) |
+| Windows 11 | arm64 | Desktop インストーラー / 0.5.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.5.0.0-preview.1) |
+| Windows 11 | arm64 | ソース＋uv / 0.5.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.5.0-preview.1) |
+| Windows 11 | arm64 | uv tool install (Wheel) / 0.5.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.5.0-preview.1) |
 | macOS 15以降 | Apple Silicon（arm64） | Homebrew / 0.4.0（ソース配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.4.0) |
 | Ubuntu 24.04.5 | arm64 | strict Snap / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.4.0) |
 | Kali 2026.3 | arm64 | DEB / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.4.0) |
