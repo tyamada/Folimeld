@@ -13,6 +13,10 @@ LANGUAGES = {
     "zh_HK": "繁體中文（香港）", "ko": "한국어", "de": "Deutsch", "fr": "Français",
     "es": "Español", "pt": "Português", "it": "Italiano", "vi": "Tiếng Việt",
     "id": "Bahasa Indonesia", "fil": "Filipino", "ne": "नेपाली", "ms": "Bahasa Melayu",
+    "th": "ไทย", "hi": "हिन्दी", "pl": "Polski", "nl": "Nederlands",
+    "sv": "Svenska", "cs": "Čeština", "hu": "Magyar", "ro": "Română",
+    "el": "Ελληνικά", "da": "Dansk", "nb": "Norsk bokmål", "fi": "Suomi",
+    "tr": "Türkçe", "uk": "Українська", "sk": "Slovenčina",
 }
 
 STANDARD_BUTTON_LABELS = {
@@ -32,16 +36,32 @@ STANDARD_BUTTON_LABELS = {
     "fil": {"discard": "Huwag i-save", "cancel": "Kanselahin"},
     "ne": {"discard": "बचत नगर्नुहोस्", "cancel": "रद्द गर्नुहोस्"},
     "ms": {"discard": "Jangan simpan", "cancel": "Batal"},
+    "th": {"discard": "ไม่บันทึก", "cancel": "ยกเลิก"},
+    "hi": {"discard": "सहेजें नहीं", "cancel": "रद्द करें"},
+    "pl": {"discard": "Nie zapisuj", "cancel": "Anuluj"},
+    "nl": {"discard": "Niet opslaan", "cancel": "Annuleren"},
+    "sv": {"discard": "Spara inte", "cancel": "Avbryt"},
+    "cs": {"discard": "Neukládat", "cancel": "Zrušit"},
+    "hu": {"discard": "Elvetés", "cancel": "Mégse"},
+    "ro": {"discard": "Nu salva", "cancel": "Anulează"},
+    "el": {"discard": "Απόρριψη", "cancel": "Ακύρωση"},
+    "da": {"discard": "Gem ikke", "cancel": "Annuller"},
+    "nb": {"discard": "Ikke lagre", "cancel": "Avbryt"},
+    "fi": {"discard": "Älä tallenna", "cancel": "Peruuta"},
+    "tr": {"discard": "Kaydetme", "cancel": "İptal"},
+    "uk": {"discard": "Не зберігати", "cancel": "Скасувати"},
+    "sk": {"discard": "Neukladať", "cancel": "Zrušiť"},
 }
 
 QT_LANGUAGE_CODES = {
     "zh": "zh_CN", "zh_TW": "zh_TW", "zh_HK": "zh_TW",
     "pt": "pt_BR", "fil": "en", "ne": "en", "ms": "en",
+    "th": "en", "hi": "en", "ro": "en", "el": "en", "nb": "en",
 }
 
 HONG_KONG_SUBTAGS = {"hk", "mo"}
 TRADITIONAL_CHINESE_SUBTAGS = {"tw", "hant"}
-LANGUAGE_ALIASES = {"tl": "fil", "in": "id"}
+LANGUAGE_ALIASES = {"tl": "fil", "in": "id", "no": "nb", "nn": "nb"}
 
 
 def normalize_locale_code(raw: str) -> str:

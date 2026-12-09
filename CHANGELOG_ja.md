@@ -4,6 +4,10 @@
 
 ## 未リリース
 
+- **0.5.0 31言語UI対応・i18n品質ゲート強化**（Android Utility `v1.2.20` / Android Viewer `v2.1.27` 最新版との翻訳パリティ達成）:
+  - **UI翻訳を16言語から31言語へ拡充**（`locales/*.json`, `folimeld/i18n.py`）: タイ語（`th`）、ヒンディー語（`hi`）、ポーランド語（`pl`）、オランダ語（`nl`）、スウェーデン語（`sv`）、チェコ語（`cs`）、ハンガリー語（`hu`）、ルーマニア語（`ro`）、ギリシャ語（`el`）、デンマーク語（`da`）、ノルウェー語ブークモール（`nb`）、フィンランド語（`fi`）、トルコ語（`tr`）、ウクライナ語（`uk`）、スロバキア語（`sk`）の15言語（各190キー＋標準ダイアログボタンラベル）を新規追加。`no` / `nn` → `nb` のロケール正規化を追加。
+  - **英語残存監査・31言語検証テストを追加**（`tests/test_i18n.py`, `tests/test_v040_features.py`）: 全31言語のキー網羅性、プレースホルダ一致、読込確認に加え、非英語30言語での意図しない英語残存を自動検出するテストを CI へ組み込み。
+
 - Linux ARM64 6 ディストリ（Kali / openSUSE Leap 16.1 / openSUSE Tumbleweed / Fedora 44 / Fedora 45 / AlmaLinux 9.8）および BSD ARM64 3種（FreeBSD 15.1 aarch64 / OpenBSD 8.0 arm64 / NetBSD 11.1 aarch64）のパッケージを **0.4.0** へ更新・公開:
   - **Linux ARM64 6 ディストリ**: `kali-arm64-v0.4.0`（`folimeld_0.4.0_arm64.deb`）、`opensuse-leap161-arm64-v0.4.0`（`folimeld-0.4.0-1.lp161.aarch64.rpm`）、`opensuse-tumbleweed-arm64-v0.4.0`（`folimeld-0.4.0-1.tw20261111.aarch64.rpm`）、`fedora44-arm64-v0.4.0`（`folimeld-0.4.0-1.fc44.aarch64.rpm`）、`fedora45-arm64-v0.4.0`（`folimeld-0.4.0-1.fc45.aarch64.rpm`）、`almalinux9-arm64-v0.4.0`（`folimeld-0.4.0-1.alma9_8.aarch64.rpm`）を各 ARM64 VM 上でビルド・更新導入およびオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-distros-040-verification.txt)）。
   - **FreeBSD 15.1 aarch64 (`freebsd-aarch64-v0.4.0_1`)**: `folimeld-0.4.0_1.pkg`（SHA-256: `8a786fcdb7170078f7a58d68044c59838434f7309c5b5b8e1a6bd658132122ff`）をビルド・公開し、`pkg add -f`・全 16 言語読込・PyMuPDF 1.28.2・Sponsors メニュー有効化を確認（[検証記録](documentation/freebsd-151-aarch64-040-verification.txt)）。

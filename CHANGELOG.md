@@ -4,6 +4,10 @@
 
 ## Unreleased
 
+- **0.5.0 31-language UI localization and i18n quality gates** (reaching full language parity with Android Utility `v1.2.20` and Android Viewer `v2.1.27`):
+  - **Expanded UI localization from 16 to 31 languages** (`locales/*.json`, `folimeld/i18n.py`): added 15 languages (190 keys and standard dialog button labels each) — Thai (`th`), Hindi (`hi`), Polish (`pl`), Dutch (`nl`), Swedish (`sv`), Czech (`cs`), Hungarian (`hu`), Romanian (`ro`), Greek (`el`), Danish (`da`), Norwegian Bokmål (`nb`), Finnish (`fi`), Turkish (`tr`), Ukrainian (`uk`), and Slovak (`sk`) — plus locale normalization aliases `no` / `nn` → `nb`.
+  - **Added English-residue audit and 31-language verification tests** (`tests/test_i18n.py`, `tests/test_v040_features.py`): automated CI checks verifying key parity, placeholder parity, `I18n.load()` across all 31 locales, and zero unexpected untranslated English residue across all 30 non-English locales.
+
 - Updated and published **0.4.0** packages for six additional Linux ARM64 distributions (Kali, openSUSE Leap 16.1, openSUSE Tumbleweed, Fedora 44, Fedora 45, AlmaLinux 9.8) and ARM64 BSDs (FreeBSD 15.1 aarch64, OpenBSD 8.0 arm64, NetBSD 11.1 aarch64):
   - **Six Linux ARM64 distributions**: Built and verified upgrade installation and offscreen startup on each ARM64 VM for `kali-arm64-v0.4.0` (`folimeld_0.4.0_arm64.deb`), `opensuse-leap161-arm64-v0.4.0` (`folimeld-0.4.0-1.lp161.aarch64.rpm`), `opensuse-tumbleweed-arm64-v0.4.0` (`folimeld-0.4.0-1.tw20261111.aarch64.rpm`), `fedora44-arm64-v0.4.0` (`folimeld-0.4.0-1.fc44.aarch64.rpm`), `fedora45-arm64-v0.4.0` (`folimeld-0.4.0-1.fc45.aarch64.rpm`), and `almalinux9-arm64-v0.4.0` (`folimeld-0.4.0-1.alma9_8.aarch64.rpm`) ([verification record](documentation/linux-arm64-distros-040-verification.txt)).
   - **FreeBSD 15.1 aarch64 (`freebsd-aarch64-v0.4.0_1`)**: Built and published `folimeld-0.4.0_1.pkg` (SHA-256: `8a786fcdb7170078f7a58d68044c59838434f7309c5b5b8e1a6bd658132122ff`); verified `pkg add -f`, all 16 UI locales, PyMuPDF 1.28.2, and active Sponsors menu ([verification record](documentation/freebsd-151-aarch64-040-verification.txt)).

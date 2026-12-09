@@ -76,6 +76,50 @@ class SystemLanguageTests(unittest.TestCase):
                 self.assertTrue(labels["discard"])
                 self.assertTrue(labels["cancel"])
 
+    def test_no_unexpected_english_residue_in_non_english_locales(self):
+        locales = Path(__file__).resolve().parent.parent / "locales"
+        en = json.loads((locales / "en.json").read_text(encoding="utf-8"))
+        # Keys that are legitimately identical to English across languages (proper nouns / format-only)
+        universal_allow = {"app_name", "support_owned_tier"}
+        # Genuine cognates / standard localized terms identical to English
+        cognate_allow = {
+            "de": {"button_display_text", "details", "supporter_tier_bronze", "supporter_tier_gold"},
+            "fr": {"page", "pages_count", "version_text", "image_count", "supporter_tier_bronze", "preview_page_status"},
+            "es": {"error", "no"},
+            "pt": {"supporter_tier_bronze"},
+            "it": {"file", "no"},
+            "id": {"sample_episode", "file", "edit"},
+            "fil": {"button_display_icon", "file", "error", "subtitle", "source_code", "supporter_tier_bronze", "supporter_tier_silver", "supporter_tier_gold"},
+            "nl": {"help", "details", "supporter", "supporter_badge", "store_update_available"},
+            "sv": {"button_display_text", "version_text", "supporter", "supporter_badge", "supporter_tier_silver", "supporter_badge_silver", "supporter_silver"},
+            "cs": {"button_display_text"},
+            "ro": {"button_display_text"},
+            "da": {"sample_episode", "version_text", "supporter_tier_bronze"},
+            "nb": {"sample_episode"},
+            "sk": {"button_display_text"},
+        }
+        for code in LANGUAGES:
+            if code == "en":
+                continue
+            with self.subTest(language=code):
+                data = json.loads((locales / f"{code}.json").read_text(encoding="utf-8"))
+                allowed = universal_allow | cognate_allow.get(code, set())
+                identical = sorted(
+                    k for k, v in data.items()
+                    if v == en[k] and k not in allowed
+                )
+                self.assertEqual(identical, [], f"Unexpected English residue in {code}.json: {identical}")
+
+    def test_all_languages_load_cleanly_via_i18n(self):
+        i18n = I18n()
+        for code in LANGUAGES:
+            with self.subTest(language=code):
+                i18n.load(code)
+                self.assertEqual(i18n.language, code)
+                self.assertTrue(i18n.tr("app_name"))
+                self.assertTrue(i18n.tr("discard"))
+                self.assertTrue(i18n.tr("cancel"))
+
     def test_qt_translator_uses_qt_locale_aliases(self):
         app = mock.Mock()
         translator = mock.Mock()

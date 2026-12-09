@@ -43,6 +43,11 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="0.5.0" date="2026-12-09">
+      <description>
+        <p>Expanded UI localization from 16 to 31 languages (adding Thai, Hindi, Polish, Dutch, Swedish, Czech, Hungarian, Romanian, Greek, Danish, Norwegian Bokmål, Finnish, Turkish, Ukrainian, and Slovak) with automated English-residue audit tests.</p>
+      </description>
+    </release>
     <release version="0.4.0" date="2026-11-30">
       <description>
         <p>Added 7 new UI languages (16 total), smart page split, margin trim, page duplication, invert selection, export selected pages, zoomable page preview, diagnostics log viewer, and episode 4 sample catalogue.</p>

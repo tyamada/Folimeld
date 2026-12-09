@@ -117,8 +117,8 @@ def test_normalize_pdf_path() -> None:
     assert MainWindow._normalize_pdf_path("doc.PDF.pdf") == "doc.PDF"
 
 
-def test_all_16_locales_complete_and_consistent() -> None:
-    assert len(LANGUAGES) == 16
+def test_all_31_locales_complete_and_consistent() -> None:
+    assert len(LANGUAGES) == 31
     assert set(LANGUAGES.keys()) == set(STANDARD_BUTTON_LABELS.keys())
     locales_dir = Path(__file__).resolve().parent.parent / "locales"
     en_data = json.loads((locales_dir / "en.json").read_text(encoding="utf-8"))
@@ -131,17 +131,38 @@ def test_all_16_locales_complete_and_consistent() -> None:
 
 
 def test_normalize_locale_code_new_languages() -> None:
-    assert normalize_locale_code("zh_HK") == "zh_HK"
-    assert normalize_locale_code("zh-Hant-HK") == "zh_HK"
-    assert normalize_locale_code("zh_TW") == "zh_TW"
-    assert normalize_locale_code("tl_PH") == "fil"
-    assert normalize_locale_code("fil-PH") == "fil"
-    assert normalize_locale_code("in_ID") == "id"
-    assert normalize_locale_code("id_ID") == "id"
-    assert normalize_locale_code("it_IT") == "it"
-    assert normalize_locale_code("vi_VN") == "vi"
-    assert normalize_locale_code("ne_NP") == "ne"
-    assert normalize_locale_code("ms_MY") == "ms"
+    cases = {
+        "zh_HK": "zh_HK",
+        "zh-Hant-HK": "zh_HK",
+        "zh_TW": "zh_TW",
+        "tl_PH": "fil",
+        "fil-PH": "fil",
+        "in_ID": "id",
+        "id_ID": "id",
+        "it_IT": "it",
+        "vi_VN": "vi",
+        "ne_NP": "ne",
+        "ms_MY": "ms",
+        "th_TH": "th",
+        "hi_IN": "hi",
+        "pl_PL": "pl",
+        "nl_NL": "nl",
+        "sv_SE": "sv",
+        "cs_CZ": "cs",
+        "hu_HU": "hu",
+        "ro_RO": "ro",
+        "el_GR": "el",
+        "da_DK": "da",
+        "nb_NO": "nb",
+        "no_NO": "nb",
+        "nn_NO": "nb",
+        "fi_FI": "fi",
+        "tr_TR": "tr",
+        "uk_UA": "uk",
+        "sk_SK": "sk",
+    }
+    for raw, expected in cases.items():
+        assert normalize_locale_code(raw) == expected, f"{raw} -> {expected}"
 
 
 def test_bundled_catalogue_valid() -> None:
