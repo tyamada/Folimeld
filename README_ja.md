@@ -33,7 +33,7 @@ Folimeld は、PDF のページを見ながら並べ替え、回転、挿入、�
 - PDFバージョン、ページレイアウト、綴じ方向を編集
 - 閲覧パスワードの設定と解除
 - 診断ログビューア（ヘルプメニューから最新ログの閲覧・コピー・ログフォルダを開く）と公式動画ガイドへのリンク
-- 16言語のUIに対応（日本語、英語、ドイツ語、スペイン語、フランス語、韓国語、ポルトガル語、簡体字中国語、繁体字中国語（台湾／香港）、イタリア語、ベトナム語、インドネシア語、フィリピン語、ネパール語、マレー語）
+- 31言語のUIに対応（日本語、英語、ドイツ語、スペイン語、フランス語、韓国語、ポルトガル語、簡体字中国語、繁体字中国語（台湾／香港）、イタリア語、ベトナム語、インドネシア語、フィリピン語、ネパール語、マレー語、タイ語、ヒンディー語、ポーランド語、オランダ語、スウェーデン語、チェコ語、ハンガリー語、ルーマニア語、ギリシャ語、デンマーク語、ノルウェー語ブークモール、フィンランド語、トルコ語、ウクライナ語、スロバキア語）
 - Windows 11、macOS、Ubuntu、Debianで利用可能。openSUSE、Fedora、AlmaLinux、FreeBSD、NetBSD、OpenBSD向けに試験配布（対応OS版・CPUは下表を参照）
 
 BSDの各配布物は、対象のOS版・CPUと検証記録に対応しています。確認範囲と導入手順は下記の各OS節を参照してください。
@@ -53,9 +53,9 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | OS | CPU | 配布形式・版 | 公開先 |
 | --- | --- | --- | --- |
 | Windows 11 | x64 / ARM64 | Microsoft Store 1.0.9.0 | [Store版1.0.9.0の対応ソース（Release記載）](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.9.0) |
-| Windows 11 | x64 | Desktop インストーラー / 0.4.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.4.0.0-preview.1) |
-| Windows 11 | x64 | ソース＋uv / 0.4.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.4.0-preview.1) |
-| Windows 11 | x64 | uv tool install (Wheel) / 0.4.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.4.0-preview.1) |
+| Windows 11 | x64 | Desktop インストーラー / 0.5.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.5.0.0-preview.1) |
+| Windows 11 | x64 | ソース＋uv / 0.5.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.5.0-preview.1) |
+| Windows 11 | x64 | uv tool install (Wheel) / 0.5.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.5.0-preview.1) |
 | Windows 11 | arm64 | Desktop インストーラー / 0.4.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.4.0.0-preview.1) |
 | Windows 11 | arm64 | ソース＋uv / 0.4.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.4.0-preview.1) |
 | Windows 11 | arm64 | uv tool install (Wheel) / 0.4.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.4.0-preview.1) |
