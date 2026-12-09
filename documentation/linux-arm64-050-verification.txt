@@ -1,0 +1,15 @@
+OS: Ubuntu 24.04.5 LTS (aarch64, QEMU/HVF ARM64 VM, glibc 2.39)
+Python: 3.12.3 (PyInstaller 6.22.2)
+Source commit: 71acc10515fe7f46cbdd0e8bc90db7b0cf994733
+Source ZIP: Folimeld-source-014b98470afd427d481a1d29c476c73cb3c8223ae7a74cfb344809bedd1ec068.zip
+DEB package: folimeld_0.5.0_arm64.deb (99 MB, SHA-256: d69a4ba38eb27e297d1cd78cb9c7b6296088186e78597f1683a747f5066b574f)
+Snap package: folimeld_0.5.0_arm64.snap (101 MB, SHA-256: 98a226b3c2ffd9355143fb73113cc1656ec5ab8f75c60437472ec2b1df78d052)
+
+Verification:
+- Built standalone onefile binary via PyInstaller 6.22.2 with Folimeld-linux.spec
+- Packed folimeld_0.5.0_arm64.deb via dpkg-deb --root-owner-group
+- Packed folimeld_0.5.0_arm64.snap (core24 strict confinement, including network plug) via mksquashfs
+- Verified DEB installation (`dpkg -i`, `dpkg-query` -> `folimeld 0.5.0 arm64 install ok installed`)
+- Verified DEB offscreen GUI launch (`QT_QPA_PLATFORM=offscreen /usr/bin/folimeld` -> DEB_LAUNCH_OK)
+- Verified Snap packaged binary offscreen GUI launch (SNAP_BINARY_LAUNCH_OK)
+- Clean removal via `dpkg -r folimeld`: PASSED

@@ -1,0 +1,20 @@
+Folimeld 0.5.0 Arch Linux ARM (aarch64) verification
+Date: 2026-12-10
+Source commit: 71acc10515fe7f46cbdd0e8bc90db7b0cf994733
+Canonical source archive: Folimeld-source-014b98470afd427d481a1d29c476c73cb3c8223ae7a74cfb344809bedd1ec068.zip
+
+Build environment: Arch Linux ARM aarch64 rootfs inside systemd-nspawn on Ubuntu 24.04.5 ARM64 VM
+Built with: FOLIMELD_ARCH_VERSION=0.5.0 ./build_arch.sh
+
+Artifact:
+- folimeld-0.5.0-1-any.pkg.tar.xz
+  SHA-256: 9d9d320452dba9f1273bbb16f9e3807586d57f331ba91111d2f007aecf5726f5
+
+Verification:
+- pacman -U --noconfirm folimeld-0.5.0-1-any.pkg.tar.xz succeeded (Installed Size: 13.56 MiB)
+- ARCH_LOCALES: 31
+- ARCH_VERSION=0.5.0, ARCH_SPONSORS=True, PYSIDE6_OK=True (PySide6 6.12.1, Python 3.14.10)
+- ARCH_VERIFY_OK
+- Note: At verification time, Arch Linux ARM upstream had cmark-gfm 0.29.0.gfm.14-1 while python-pymupdf 2.2-2 still linked against libcmark-gfm.so.0.29.0.gfm.13 (upstream Arch Linux ARM rebuild pending).
+
+Release tag: linux-arch-aarch64-v0.5.0 (prerelease, latest=false)

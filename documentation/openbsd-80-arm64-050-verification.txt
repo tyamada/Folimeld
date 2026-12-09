@@ -1,0 +1,19 @@
+Folimeld 0.5.0 OpenBSD 8.0 arm64 verification
+Date: 2026-12-10
+Source commit: 71acc10515fe7f46cbdd0e8bc90db7b0cf994733
+Canonical source archive: Folimeld-source-014b98470afd427d481a1d29c476c73cb3c8223ae7a74cfb344809bedd1ec068.zip
+
+Target: OpenBSD 8.0 GENERIC.MP arm64 (aarch64)
+Artifacts (Signify-signed with folimeld-80-pkg.sec / folimeld-80-pkg.pub):
+- folimeld-0.5.0.tgz
+  SHA-256: 493a83fa66d9ae4e8cbdb97a7d1c4346d198a5362c6d70cf771c05b29c8327f2
+- folimeld-mupdf-1.28.2.tgz
+  SHA-256: 7346058371bcee6cccd554da29f4eaf532e30ed64eb26ec2db215304acb8e193
+
+Verification:
+- TRUSTED_PKG_PATH=/root/build-050/signed pkg_add folimeld-mupdf-1.28.2.tgz folimeld-0.5.0.tgz succeeded
+- OPENBSD_LOCALES: 31
+- OPENBSD_VERSION=0.5.0, OPENBSD_MUPDF=1.28.2, OPENBSD_SPONSORS=True, SPONSORS_ACTION=True
+- OPENBSD_VERIFY_OK
+
+Release tag: openbsd-aarch64-v0.5.0 (prerelease, latest=false)
