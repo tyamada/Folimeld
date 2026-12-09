@@ -68,22 +68,22 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 | Fedora 45 | arm64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.4.0) |
 | AlmaLinux 9.8 | arm64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.4.0) |
 | Ubuntu 24.04.5 / Debian 13.7（ARM64 VMで検証） | arm64 | DEB / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.4.0) |
-| Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3（WSL2／WSLgで検証） | amd64 | DEB / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.4.0) |
-| Ubuntu 24.04.5（WSL2／WSLgで検証） | amd64 | strict Snap / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.4.0) |
-| Linux 汎用（Flatpak / Freedesktop 25.08、WSL2／WSLg の Wayland・X11 で検証） | amd64 | Flatpak / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.4.0) |
+| Ubuntu 24.04.5 / Debian 13.7 / Kali Rolling 2026.3（WSL2／WSLgで検証） | amd64 | DEB / 0.5.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.5.0) |
+| Ubuntu 24.04.5（WSL2／WSLgで検証） | amd64 | strict Snap / 0.5.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.5.0) |
+| Linux 汎用（Flatpak / Freedesktop 25.08、WSL2／WSLg の Wayland・X11 で検証） | amd64 | Flatpak / 0.5.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.5.0) |
 | Linux 汎用（Flatpak / Freedesktop 25.08、Ubuntu 24.04 ARM64 VM で検証） | arm64 | Flatpak / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-arm64-v0.4.0) |
-| Arch Linux（WSL2／WSLg の Wayland・X11 で検証） | x86_64 (`any`) | pacman / PKGBUILD / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.4.0) |
+| Arch Linux（WSL2／WSLg の Wayland・X11 で検証） | x86_64 (`any`) | pacman / PKGBUILD / 0.5.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.5.0) |
 | Arch Linux ARM（aarch64 環境で検証） | aarch64 (`any`) | pacman / PKGBUILD / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/linux-arch-aarch64-v0.4.0) |
-| openSUSE Tumbleweed 20261110（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-amd64-v0.4.0) |
-| openSUSE Leap 16.1（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-amd64-v0.4.0) |
-| Fedora 44（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-amd64-v0.4.0) |
-| Fedora 45（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.4.0) |
-| AlmaLinux 9.8（WSL2／WSLgで検証） | amd64 | RPM / 0.4.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.4.0) |
-| FreeBSD 15.1 | amd64 | pkg / 0.4.0_1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.4.0_1) |
+| openSUSE Tumbleweed 20261110（WSL2／WSLgで検証） | amd64 | RPM / 0.5.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-amd64-v0.5.0) |
+| openSUSE Leap 16.1（WSL2／WSLgで検証） | amd64 | RPM / 0.5.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-amd64-v0.5.0) |
+| Fedora 44（WSL2／WSLgで検証） | amd64 | RPM / 0.5.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora44-amd64-v0.5.0) |
+| Fedora 45（WSL2／WSLgで検証） | amd64 | RPM / 0.5.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.5.0) |
+| AlmaLinux 9.8（WSL2／WSLgで検証） | amd64 | RPM / 0.5.0-1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.5.0) |
+| FreeBSD 15.1 | amd64 | pkg / 0.5.0_1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.5.0_1) |
 | FreeBSD 15.1 | aarch64 | pkg / 0.4.0_1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.4.0_1) |
-| NetBSD 11.1 | amd64 | tgz / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-v0.4.0) |
+| NetBSD 11.1 | amd64 | tgz / 0.5.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-v0.5.0) |
 | NetBSD 11.1 | aarch64 | tgz / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.4.0) |
-| OpenBSD 8.0 | amd64 | 署名付き tgz / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.4.0) |
+| OpenBSD 8.0 | amd64 | 署名付き tgz / 0.5.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.5.0) |
 | OpenBSD 8.0 | arm64 | 署名付き tgz / 0.4.0（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.4.0) |
 
 表の版番号は各配布先の版です。WindowsのStore版は日本・米国で提供しています。Linux 0.3.3（Ubuntu 22.04以降）の配布物と旧版の導入手順も下記に掲載しています。BSDのARM64は、FreeBSD・NetBSDで`aarch64`、OpenBSDで`arm64`と表記します。
