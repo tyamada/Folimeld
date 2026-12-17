@@ -18,7 +18,7 @@ from .folder_dialog import select_image_folder
 from .image_import import inventory
 from .image_import_dialog import ImageImportDialog
 from .help_dialog import HelpDialog
-from .i18n import I18n, LANGUAGES, apply_layout_direction, install_qt_translator
+from .i18n import I18n, apply_layout_direction, install_qt_translator
 from .language_dialog import LanguageDialog
 from .model import PasswordRequiredError, PdfDocument
 from .pdf_save import save_with_progress

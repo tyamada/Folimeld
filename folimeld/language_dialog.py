@@ -82,7 +82,9 @@ class LanguageDialog(QDialog):
         current = self.list_widget.currentItem()
         for row in range(self.list_widget.count()):
             item = self.list_widget.item(row)
-            blob = item.data(Qt.ItemDataRole.UserRole + 1) or ""
+            if item is None:
+                continue
+            blob = str(item.data(Qt.ItemDataRole.UserRole + 1) or "")
             matches = not query or query in blob or alt_query in blob
             item.setHidden(not matches)
             if matches:
@@ -94,21 +96,21 @@ class LanguageDialog(QDialog):
             self.list_widget.setCurrentItem(first_visible)
         self._sync_ok_button()
 
-    def _sync_ok_button(self) -> None:
+    def _sync_ok_button(self, *_args: object) -> None:
         ok_btn = self.buttons.button(QDialogButtonBox.StandardButton.Ok)
         if ok_btn is not None:
             item = self.list_widget.currentItem()
             ok_btn.setEnabled(item is not None and not item.isHidden())
 
-    def _accept_item(self, item: QListWidgetItem) -> None:
+    def _accept_item(self, item: QListWidgetItem | None) -> None:
         if item is not None and not item.isHidden():
-            self._selected_language = item.data(Qt.ItemDataRole.UserRole)
+            self._selected_language = str(item.data(Qt.ItemDataRole.UserRole) or "")
             self.accept()
 
     def _accept_current(self) -> None:
         item = self.list_widget.currentItem()
         if item is not None and not item.isHidden():
-            self._selected_language = item.data(Qt.ItemDataRole.UserRole)
+            self._selected_language = str(item.data(Qt.ItemDataRole.UserRole) or "")
             self.accept()
 
     @property
