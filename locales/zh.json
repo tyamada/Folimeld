@@ -188,5 +188,6 @@
   "help_video_guides": "视频指南",
   "help_video_guides_text": "可在 YouTube 观看官方日语和英语教程播放列表：",
   "help_video_ja": "日语视频指南 (YouTube)",
-  "help_video_en": "英语视频指南 (YouTube)"
+  "help_video_en": "英语视频指南 (YouTube)",
+  "language_search_placeholder": "搜索语言（名称或代码）…"
 }

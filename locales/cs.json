@@ -188,5 +188,6 @@
   "help_video_guides": "Videonávody",
   "help_video_guides_text": "Oficiální seznamy videonávodů na YouTube jsou k dispozici v japonštině a angličtině:",
   "help_video_ja": "Japonské videonávody (YouTube)",
-  "help_video_en": "Anglické videonávody (YouTube)"
+  "help_video_en": "Anglické videonávody (YouTube)",
+  "language_search_placeholder": "Hledat jazyky (název nebo kód)…"
 }

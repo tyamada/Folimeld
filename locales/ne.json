@@ -188,5 +188,6 @@
   "help_video_guides": "भिडियो गाइडहरू",
   "help_video_guides_text": "जापानी र अंग्रेजीमा आधिकारिक YouTube ट्यूटोरियल प्लेलिस्टहरू उपलब्ध छन्:",
   "help_video_ja": "जापानी भिडियो गाइड (YouTube)",
-  "help_video_en": "अंग्रेजी भिडियो गाइड (YouTube)"
+  "help_video_en": "अंग्रेजी भिडियो गाइड (YouTube)",
+  "language_search_placeholder": "भाषा खोज्नुहोस् (नाम वा कोड)…"
 }

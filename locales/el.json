@@ -188,5 +188,6 @@
   "help_video_guides": "Οδηγοί βίντεο",
   "help_video_guides_text": "Οι επίσημες λίστες αναπαραγωγής εκπαιδευτικών βίντεο στο YouTube είναι διαθέσιμες στα Ιαπωνικά και Αγγλικά:",
   "help_video_ja": "Οδηγοί βίντεο στα Ιαπωνικά (YouTube)",
-  "help_video_en": "Οδηγοί βίντεο στα Αγγλικά (YouTube)"
+  "help_video_en": "Οδηγοί βίντεο στα Αγγλικά (YouTube)",
+  "language_search_placeholder": "Αναζήτηση γλωσσών (όνομα ή κωδικός)…"
 }

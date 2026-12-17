@@ -188,5 +188,6 @@
   "help_video_guides": "Videoveiledninger",
   "help_video_guides_text": "Offisielle YouTube-spillelister med veiledninger er tilgjengelige på japansk og engelsk:",
   "help_video_ja": "Japanske videoveiledninger (YouTube)",
-  "help_video_en": "Engelske videoveiledninger (YouTube)"
+  "help_video_en": "Engelske videoveiledninger (YouTube)",
+  "language_search_placeholder": "Søk etter språk (navn eller kode)…"
 }

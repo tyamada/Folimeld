@@ -188,5 +188,6 @@
   "help_video_guides": "동영상 가이드",
   "help_video_guides_text": "공식 YouTube 튜토리얼 재생목록(일본어·영어)을 확인할 수 있습니다:",
   "help_video_ja": "일본어 동영상 가이드 (YouTube)",
-  "help_video_en": "영어 동영상 가이드 (YouTube)"
+  "help_video_en": "영어 동영상 가이드 (YouTube)",
+  "language_search_placeholder": "언어 검색(이름 또는 코드)…"
 }

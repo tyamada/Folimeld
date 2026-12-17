@@ -5,18 +5,27 @@ import ctypes
 
 from .source_profile import application_settings
 
-from PySide6.QtCore import QLibraryInfo, QLocale, QTranslator
+from PySide6.QtCore import QLibraryInfo, QLocale, Qt, QTranslator
 
 
 LANGUAGES = {
     "ja": "日本語", "en": "English", "zh": "简体中文", "zh_TW": "繁體中文（台灣）",
     "zh_HK": "繁體中文（香港）", "ko": "한국어", "de": "Deutsch", "fr": "Français",
-    "es": "Español", "pt": "Português", "it": "Italiano", "vi": "Tiếng Việt",
-    "id": "Bahasa Indonesia", "fil": "Filipino", "ne": "नेपाली", "ms": "Bahasa Melayu",
+    "es": "Español", "pt": "Português", "pt_PT": "Português (Portugal)",
+    "it": "Italiano", "vi": "Tiếng Việt", "id": "Bahasa Indonesia",
+    "fil": "Filipino", "ne": "नेपाली", "ms": "Bahasa Melayu",
     "th": "ไทย", "hi": "हिन्दी", "pl": "Polski", "nl": "Nederlands",
     "sv": "Svenska", "cs": "Čeština", "hu": "Magyar", "ro": "Română",
     "el": "Ελληνικά", "da": "Dansk", "nb": "Norsk bokmål", "fi": "Suomi",
     "tr": "Türkçe", "uk": "Українська", "sk": "Slovenčina",
+    "hr": "Hrvatski", "bg": "Български", "sl": "Slovenščina",
+    "lt": "Lietuvių", "lv": "Latviešu", "et": "Eesti", "is": "Íslenska",
+    "sr": "Српски", "mk": "Македонски", "sq": "Shqip", "ca": "Català",
+    "bn": "বাংলা", "ta": "தமிழ்", "mr": "मराठी", "te": "తెలుగు",
+    "gu": "ગુજરાતી", "kn": "ಕನ್ನಡ", "ml": "മലയാളം", "pa": "ਪੰਜਾਬੀ",
+    "ka": "ქართული", "kk": "Қазақша", "az": "Azərbaycan", "sw": "Kiswahili",
+    "af": "Afrikaans", "zu": "isiZulu", "am": "አማርኛ",
+    "ar": "العربية", "he": "עברית", "fa": "فارسی", "ur": "اردو",
 }
 
 STANDARD_BUTTON_LABELS = {
@@ -30,6 +39,7 @@ STANDARD_BUTTON_LABELS = {
     "fr": {"discard": "Ne pas enregistrer", "cancel": "Annuler"},
     "es": {"discard": "No guardar", "cancel": "Cancelar"},
     "pt": {"discard": "Não guardar", "cancel": "Cancelar"},
+    "pt_PT": {"discard": "Não guardar", "cancel": "Cancelar"},
     "it": {"discard": "Non salvare", "cancel": "Annulla"},
     "vi": {"discard": "Không lưu", "cancel": "Hủy"},
     "id": {"discard": "Jangan simpan", "cancel": "Batal"},
@@ -51,21 +61,89 @@ STANDARD_BUTTON_LABELS = {
     "tr": {"discard": "Kaydetme", "cancel": "İptal"},
     "uk": {"discard": "Не зберігати", "cancel": "Скасувати"},
     "sk": {"discard": "Neukladať", "cancel": "Zrušiť"},
+    "hr": {"discard": "Odbaci", "cancel": "Odustani"},
+    "bg": {"discard": "Отхвърляне", "cancel": "Отказ"},
+    "sl": {"discard": "Zavrzi", "cancel": "Prekliči"},
+    "lt": {"discard": "Atmesti", "cancel": "Atšaukti"},
+    "lv": {"discard": "Atmest", "cancel": "Atcelt"},
+    "et": {"discard": "Hülga", "cancel": "Loobu"},
+    "is": {"discard": "Farga", "cancel": "Hætta við"},
+    "sr": {"discard": "Одбаци", "cancel": "Откажи"},
+    "mk": {"discard": "Отфрли", "cancel": "Откажи"},
+    "sq": {"discard": "Hidh poshtë", "cancel": "Anulo"},
+    "ca": {"discard": "Descarta", "cancel": "Cancel·la"},
+    "bn": {"discard": "বাতিল করুন", "cancel": "বাতিল"},
+    "ta": {"discard": "நிராகரி", "cancel": "ரத்து செய்"},
+    "mr": {"discard": "टाकून द्या", "cancel": "रद्द करा"},
+    "te": {"discard": "విస్మరించు", "cancel": "రద్దు చేయి"},
+    "gu": {"discard": "છોડી દો", "cancel": "રદ કરો"},
+    "kn": {"discard": "ತ್ಯಜಿಸಿ", "cancel": "ರದ್ದುಮಾಡಿ"},
+    "ml": {"discard": "ഉപേക്ഷിക്കുക", "cancel": "റദ്ദാക്കുക"},
+    "pa": {"discard": "ਰੱਦ ਕਰੋ", "cancel": "ਰੱਦ ਕਰੋ"},
+    "ka": {"discard": "გაუქმება", "cancel": "უარყოფა"},
+    "kk": {"discard": "Бас тарту", "cancel": "Болдырмау"},
+    "az": {"discard": "Ləğv et", "cancel": "İmtina"},
+    "sw": {"discard": "Tupa", "cancel": "Ghairi"},
+    "af": {"discard": "Verwerp", "cancel": "Kanselleer"},
+    "zu": {"discard": "Lahla", "cancel": "Khansela"},
+    "am": {"discard": "አስወግድ", "cancel": "ሰርዝ"},
+    "ar": {"discard": "تجاهل", "cancel": "إلغاء"},
+    "he": {"discard": "בטל שינויים", "cancel": "ביטול"},
+    "fa": {"discard": "نادیده گرفتن", "cancel": "لغو"},
+    "ur": {"discard": "مسترد کریں", "cancel": "منسوخ کریں"},
 }
+
+LANGUAGE_ENGLISH_NAMES = {
+    "ja": "Japanese", "en": "English", "zh": "Chinese Simplified",
+    "zh_TW": "Chinese Traditional Taiwan", "zh_HK": "Chinese Traditional Hong Kong",
+    "ko": "Korean", "de": "German", "fr": "French", "es": "Spanish",
+    "pt": "Portuguese", "pt_PT": "Portuguese Portugal", "it": "Italian",
+    "vi": "Vietnamese", "id": "Indonesian", "fil": "Filipino Tagalog",
+    "ne": "Nepali", "ms": "Malay", "th": "Thai", "hi": "Hindi",
+    "pl": "Polish", "nl": "Dutch", "sv": "Swedish", "cs": "Czech",
+    "hu": "Hungarian", "ro": "Romanian", "el": "Greek", "da": "Danish",
+    "nb": "Norwegian Bokmal", "fi": "Finnish", "tr": "Turkish",
+    "uk": "Ukrainian", "sk": "Slovak",
+    "hr": "Croatian", "bg": "Bulgarian", "sl": "Slovenian",
+    "lt": "Lithuanian", "lv": "Latvian", "et": "Estonian", "is": "Icelandic",
+    "sr": "Serbian", "mk": "Macedonian", "sq": "Albanian", "ca": "Catalan",
+    "bn": "Bengali", "ta": "Tamil", "mr": "Marathi", "te": "Telugu",
+    "gu": "Gujarati", "kn": "Kannada", "ml": "Malayalam", "pa": "Punjabi",
+    "ka": "Georgian", "kk": "Kazakh", "az": "Azerbaijani", "sw": "Swahili",
+    "af": "Afrikaans", "zu": "Zulu", "am": "Amharic",
+    "ar": "Arabic", "he": "Hebrew", "fa": "Persian Farsi", "ur": "Urdu",
+}
+
+RTL_LANGUAGES = frozenset({"ar", "he", "fa", "ur"})
 
 QT_LANGUAGE_CODES = {
     "zh": "zh_CN", "zh_TW": "zh_TW", "zh_HK": "zh_TW",
-    "pt": "pt_BR", "fil": "en", "ne": "en", "ms": "en",
+    "pt": "pt_BR", "pt_PT": "pt_PT", "fil": "en", "ne": "en", "ms": "en",
     "th": "en", "hi": "en", "ro": "en", "el": "en", "nb": "en",
 }
 
 HONG_KONG_SUBTAGS = {"hk", "mo"}
 TRADITIONAL_CHINESE_SUBTAGS = {"tw", "hant"}
-LANGUAGE_ALIASES = {"tl": "fil", "in": "id", "no": "nb", "nn": "nb"}
+LANGUAGE_ALIASES = {"tl": "fil", "in": "id", "no": "nb", "nn": "nb", "iw": "he"}
+
+
+def is_rtl(language: str) -> bool:
+    """Return True when the given Folimeld language uses right-to-left layout."""
+    return language in RTL_LANGUAGES
+
+
+def apply_layout_direction(app, language: str) -> Qt.LayoutDirection:
+    """Apply LTR or RTL layout direction to the Qt application."""
+    direction = (
+        Qt.LayoutDirection.RightToLeft if is_rtl(language)
+        else Qt.LayoutDirection.LeftToRight
+    )
+    app.setLayoutDirection(direction)
+    return direction
 
 
 def normalize_locale_code(raw: str) -> str:
-    """Map an OS or Qt locale string (e.g. zh_TW, zh-HK, ko_KR, tl_PH) to a Folimeld language key."""
+    """Map an OS or Qt locale string (e.g. zh_TW, zh-HK, pt-PT, iw_IL) to a Folimeld language key."""
     if not raw:
         return "en"
     parts = [p.lower() for p in raw.replace("-", "_").split("_") if p]
@@ -77,6 +155,10 @@ def normalize_locale_code(raw: str) -> str:
         if any(sub in TRADITIONAL_CHINESE_SUBTAGS for sub in parts[1:]):
             return "zh_TW"
         return "zh"
+    if parts[0] == "pt":
+        if "pt" in parts[1:]:
+            return "pt_PT"
+        return "pt"
     return LANGUAGE_ALIASES.get(parts[0], parts[0])
 
 

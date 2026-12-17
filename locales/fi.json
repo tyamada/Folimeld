@@ -188,5 +188,6 @@
   "help_video_guides": "Video-oppaat",
   "help_video_guides_text": "Viralliset YouTube-opetussoittolistat ovat saatavilla japaniksi ja englanniksi:",
   "help_video_ja": "Japaninkieliset video-oppaat (YouTube)",
-  "help_video_en": "Englanninkieliset video-oppaat (YouTube)"
+  "help_video_en": "Englanninkieliset video-oppaat (YouTube)",
+  "language_search_placeholder": "Hae kieliä (nimi tai koodi)…"
 }

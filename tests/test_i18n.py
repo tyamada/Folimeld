@@ -1,16 +1,25 @@
 import json
+import re
 import unittest
 from unittest import mock
 from pathlib import Path
 
+from PySide6.QtCore import Qt
+from PySide6.QtWidgets import QApplication
+
 from folimeld.i18n import (
     I18n,
     LANGUAGES,
+    LANGUAGE_ENGLISH_NAMES,
     QT_LANGUAGE_CODES,
+    RTL_LANGUAGES,
     STANDARD_BUTTON_LABELS,
+    apply_layout_direction,
     install_qt_translator,
+    is_rtl,
     normalize_locale_code,
 )
+from folimeld.language_dialog import LanguageDialog
 
 
 class SystemLanguageTests(unittest.TestCase):
@@ -40,7 +49,15 @@ class SystemLanguageTests(unittest.TestCase):
             ("ko-KR", "ko"),
             ("ja_JP", "ja"),
             ("en_US", "en"),
-            ("pt_PT", "pt"),
+            ("pt_PT", "pt_PT"),
+            ("pt-PT", "pt_PT"),
+            ("pt_BR", "pt"),
+            ("pt", "pt"),
+            ("iw_IL", "he"),
+            ("he-IL", "he"),
+            ("ar_SA", "ar"),
+            ("fa_IR", "fa"),
+            ("ur_PK", "ur"),
             ("C", "en"),
             ("", "en"),
         ]
@@ -97,6 +114,9 @@ class SystemLanguageTests(unittest.TestCase):
             "da": {"sample_episode", "version_text", "supporter_tier_bronze"},
             "nb": {"sample_episode"},
             "sk": {"button_display_text"},
+            "ca": {"button_display_text", "error", "no", "supporter_tier_bronze"},
+            "pt_PT": {"supporter_tier_bronze"},
+            "af": {"sample_episode"},
         }
         for code in LANGUAGES:
             if code == "en":
@@ -133,6 +153,75 @@ class SystemLanguageTests(unittest.TestCase):
             f"qtbase_{QT_LANGUAGE_CODES['zh']}", "translations",
         )
         app.installTranslator.assert_called_once_with(translator)
+
+    def test_all_locales_preserve_placeholders(self):
+        locales = Path(__file__).resolve().parent.parent / "locales"
+        en = json.loads((locales / "en.json").read_text(encoding="utf-8"))
+        placeholder_re = re.compile(r"\{[a-zA-Z0-9_]+\}")
+        expected = {k: set(placeholder_re.findall(v)) for k, v in en.items()}
+        for code in LANGUAGES:
+            with self.subTest(language=code):
+                data = json.loads((locales / f"{code}.json").read_text(encoding="utf-8"))
+                for key, exp_phs in expected.items():
+                    actual = set(placeholder_re.findall(data[key]))
+                    self.assertEqual(actual, exp_phs, f"Placeholder mismatch in {code}.json[{key}]")
+
+    def test_all_languages_have_english_search_names(self):
+        self.assertTrue(set(LANGUAGES).issubset(set(LANGUAGE_ENGLISH_NAMES)))
+
+    def test_rtl_detection_and_layout_direction(self):
+        app = mock.Mock()
+        for rtl_code in ("ar", "he", "fa", "ur"):
+            self.assertTrue(is_rtl(rtl_code))
+            direction = apply_layout_direction(app, rtl_code)
+            self.assertEqual(direction, Qt.LayoutDirection.RightToLeft)
+        for ltr_code in ("en", "ja", "pt_PT", "hi", "bn"):
+            self.assertFalse(is_rtl(ltr_code))
+            direction = apply_layout_direction(app, ltr_code)
+            self.assertEqual(direction, Qt.LayoutDirection.LeftToRight)
+        self.assertEqual(RTL_LANGUAGES, frozenset({"ar", "he", "fa", "ur"}))
+
+    def test_language_dialog_search_and_selection(self):
+        _app = QApplication.instance() or QApplication([])
+        i18n = I18n()
+        i18n.load("en")
+        dialog = LanguageDialog(i18n.tr, "ja")
+        self.assertEqual(dialog.list_widget.count(), len(LANGUAGES))
+        self.assertEqual(dialog.list_widget.currentItem().data(Qt.ItemDataRole.UserRole), "ja")
+
+        # Filter by English name
+        dialog.search_edit.setText("German")
+        visible = [
+            dialog.list_widget.item(i).data(Qt.ItemDataRole.UserRole)
+            for i in range(dialog.list_widget.count())
+            if not dialog.list_widget.item(i).isHidden()
+        ]
+        self.assertEqual(visible, ["de"])
+
+        # Filter by BCP 47 code with hyphen
+        dialog.search_edit.setText("pt-pt")
+        visible_pt = [
+            dialog.list_widget.item(i).data(Qt.ItemDataRole.UserRole)
+            for i in range(dialog.list_widget.count())
+            if not dialog.list_widget.item(i).isHidden()
+        ]
+        self.assertEqual(visible_pt, ["pt_PT"])
+
+        # Filter by Arabic native name
+        dialog.search_edit.setText("العربية")
+        visible_ar = [
+            dialog.list_widget.item(i).data(Qt.ItemDataRole.UserRole)
+            for i in range(dialog.list_widget.count())
+            if not dialog.list_widget.item(i).isHidden()
+        ]
+        self.assertEqual(visible_ar, ["ar"])
+
+        dialog._accept_current()
+        self.assertEqual(dialog.selected_language, "ar")
+        dialog.close()
+
+    def test_supported_language_count_is_62(self):
+        self.assertEqual(len(LANGUAGES), 62)
 
 
 if __name__ == "__main__":

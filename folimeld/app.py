@@ -18,7 +18,8 @@ from .folder_dialog import select_image_folder
 from .image_import import inventory
 from .image_import_dialog import ImageImportDialog
 from .help_dialog import HelpDialog
-from .i18n import I18n, LANGUAGES, install_qt_translator
+from .i18n import I18n, LANGUAGES, apply_layout_direction, install_qt_translator
+from .language_dialog import LanguageDialog
 from .model import PasswordRequiredError, PdfDocument
 from .pdf_save import save_with_progress
 from .preview_dialog import PreviewDialog
@@ -151,14 +152,10 @@ class MainWindow(QMainWindow):
                        self.up_action, self.down_action,
                        self.left_action, self.right_action):
             edit_menu.addAction(action)
-        language_menu = settings_menu.addMenu(self.tr_("language"))
+        self.language_action = self._action("language", self.select_language)
+        settings_menu.addAction(self.language_action)
         settings_menu.addAction(self._action("image_size", self.change_image_size))
         settings_menu.addAction(self._action("button_display", self.change_button_display))
-        for code, name in LANGUAGES.items():
-            action = QAction(name, self); action.setCheckable(True)
-            action.setChecked(code == self.i18n.language)
-            action.triggered.connect(lambda checked=False, lang=code: self.change_language(lang))
-            language_menu.addAction(action)
         self.help_action = self._action("help_usage", self.show_help, "F1")
         help_menu.addAction(self.help_action)
         self.diagnostics_action = self._action("diagnostics_title", self.show_diagnostics)
@@ -745,6 +742,13 @@ class MainWindow(QMainWindow):
             except Exception as exc:
                 self.error(exc)
 
+    def select_language(self) -> None:
+        dialog = LanguageDialog(self.tr_, self.i18n.language, self)
+        if dialog.exec() == QDialog.DialogCode.Accepted:
+            selected = dialog.selected_language
+            if selected and selected != self.i18n.language:
+                self.change_language(selected)
+
     def change_language(self, language: str) -> None:
         application_settings().setValue("language", language)
         QMessageBox.information(self, self.tr_("language"), self.tr_("restart_required"))
@@ -865,6 +869,7 @@ def run(*, source_uv: bool = False, distribution: str | None = None) -> int:
     app.setDesktopFileName("folimeld")
     i18n = I18n()
     _qt_translator = install_qt_translator(app, i18n.language)
+    apply_layout_direction(app, i18n.language)
     from .resources import resource_root as get_resource_root
     resource_root = get_resource_root()
     icon_path = resource_root / "assets" / "icon_256x256.png"

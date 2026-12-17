@@ -188,5 +188,6 @@
   "help_video_guides": "Videohandleidingen",
   "help_video_guides_text": "Officiële YouTube-afspeellijsten met handleidingen zijn beschikbaar in het Japans en Engels:",
   "help_video_ja": "Japanse videohandleidingen (YouTube)",
-  "help_video_en": "Engelse videohandleidingen (YouTube)"
+  "help_video_en": "Engelse videohandleidingen (YouTube)",
+  "language_search_placeholder": "Talen zoeken (naam of code)…"
 }

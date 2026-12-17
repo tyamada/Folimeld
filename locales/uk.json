@@ -188,5 +188,6 @@
   "help_video_guides": "Відеопосібники",
   "help_video_guides_text": "Офіційні списки відтворення відеоуроків на YouTube доступні японською та англійською мовами:",
   "help_video_ja": "Японські відеопосібники (YouTube)",
-  "help_video_en": "Англійські відеопосібники (YouTube)"
+  "help_video_en": "Англійські відеопосібники (YouTube)",
+  "language_search_placeholder": "Пошук мов (назва або код)…"
 }

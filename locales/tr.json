@@ -188,5 +188,6 @@
   "help_video_guides": "Video Kılavuzları",
   "help_video_guides_text": "Resmi YouTube eğitim oynatma listeleri Japonca ve İngilizce olarak mevcuttur:",
   "help_video_ja": "Japonca Video Kılavuzları (YouTube)",
-  "help_video_en": "İngilizce Video Kılavuzları (YouTube)"
+  "help_video_en": "İngilizce Video Kılavuzları (YouTube)",
+  "language_search_placeholder": "Dil ara (ad veya kod)…"
 }

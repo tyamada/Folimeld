@@ -188,5 +188,6 @@
   "help_video_guides": "動画ガイド",
   "help_video_guides_text": "公式のYouTube説明動画（日本語・英語）をご覧いただけます：",
   "help_video_ja": "日本語の説明動画（YouTube）",
-  "help_video_en": "英語の説明動画（YouTube）"
+  "help_video_en": "英語の説明動画（YouTube）",
+  "language_search_placeholder": "言語を検索（言語名またはコード）…"
 }

@@ -43,6 +43,11 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="0.6.0" date="2026-12-18">
+      <description>
+        <p>Expanded UI localization from 31 to 62 languages (adding 27 LTR languages including European Portuguese pt-PT and 4 RTL languages: Arabic, Hebrew, Persian, Urdu), added automatic RTL layout direction support, and replaced the flat Language submenu with a searchable Language selector dialog.</p>
+      </description>
+    </release>
     <release version="0.5.0" date="2026-12-09">
       <description>
         <p>Expanded UI localization from 16 to 31 languages (adding Thai, Hindi, Polish, Dutch, Swedish, Czech, Hungarian, Romanian, Greek, Danish, Norwegian Bokmål, Finnish, Turkish, Ukrainian, and Slovak) with automated English-residue audit tests.</p>

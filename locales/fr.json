@@ -188,5 +188,6 @@
   "help_video_guides": "Guides vidéo",
   "help_video_guides_text": "Des playlists de tutoriels officielles sur YouTube sont disponibles en japonais et en anglais :",
   "help_video_ja": "Guides vidéo en japonais (YouTube)",
-  "help_video_en": "Guides vidéo en anglais (YouTube)"
+  "help_video_en": "Guides vidéo en anglais (YouTube)",
+  "language_search_placeholder": "Rechercher une langue (nom ou code)…"
 }

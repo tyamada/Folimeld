@@ -188,5 +188,6 @@
   "help_video_guides": "Video hướng dẫn",
   "help_video_guides_text": "Danh sách video hướng dẫn chính thức trên YouTube có bằng tiếng Nhật và tiếng Anh:",
   "help_video_ja": "Video hướng dẫn tiếng Nhật (YouTube)",
-  "help_video_en": "Video hướng dẫn tiếng Anh (YouTube)"
+  "help_video_en": "Video hướng dẫn tiếng Anh (YouTube)",
+  "language_search_placeholder": "Tìm kiếm ngôn ngữ (tên hoặc mã)…"
 }

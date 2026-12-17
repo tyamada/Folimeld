@@ -188,5 +188,6 @@
   "help_video_guides": "Guide video",
   "help_video_guides_text": "Le playlist ufficiali su YouTube sono disponibili in giapponese e inglese:",
   "help_video_ja": "Guide video in giapponese (YouTube)",
-  "help_video_en": "Guide video in inglese (YouTube)"
+  "help_video_en": "Guide video in inglese (YouTube)",
+  "language_search_placeholder": "Cerca lingue (nome o codice)…"
 }

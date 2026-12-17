@@ -4,6 +4,12 @@
 
 ## 未リリース
 
+- **0.6.0 62言語UI対応・RTLレイアウト対応・検索付き言語選択ダイアログ**（Android Utility `1.2.23` 61言語＋Android Viewer `2.1.47` `pt-PT` との完全パリティ達成）:
+  - **UI翻訳を31言語から62言語へ拡充**（`locales/*.json`, `folimeld/i18n.py`）: 新規31言語（各191キー＋標準ダイアログボタンラベル）を追加。欧州LTR 12言語（`hr`・`bg`・`sl`・`lt`・`lv`・`et`・`is`・`sr`・`mk`・`sq`・`ca`・`pt_PT`）、南アジアLTR 8言語（`bn`・`ta`・`mr`・`te`・`gu`・`kn`・`ml`・`pa`）、コーカサス・中央アジア・アフリカLTR 7言語（`ka`・`kk`・`az`・`sw`・`af`・`zu`・`am`）、RTL 4言語（`ar`・`he`・`fa`・`ur`）を網羅し、`iw` → `he` および `pt-PT` / `pt_PT` → `pt_PT` のロケール正規化を追加。
+  - **RTL（右から左）レイアウト自動適用**（`folimeld/i18n.py`, `folimeld/app.py`）: `ar`・`he`・`fa`・`ur` 起動時に `QApplication.setLayoutDirection(Qt.LayoutDirection.RightToLeft)` を自動適用。
+  - **検索付き言語選択ダイアログを追加**（`folimeld/language_dialog.py`, `folimeld/app.py`）: `設定 → 言語` をフラットなサブメニューから検索付きダイアログへ改善。ネイティブ言語名・英語名・言語コード（`pt-pt` 等のハイフン表記を含む）で即座に絞り込み・選択可能。
+  - **i18n品質ゲートを強化**（`tests/test_i18n.py`, `tests/test_v040_features.py`）: 全62言語でのキー網羅性・フォーマットプレースホルダ一致・英語残存監査・RTL判定・`LanguageDialog` 検索テストを CI へ組み込み。
+
 - macOS Homebrew、Linux ARM64 全 10 種（DEB・strict Snap・Flatpak・Arch Linux ARM・Kali・openSUSE Leap 16.1・openSUSE Tumbleweed・Fedora 44・Fedora 45・AlmaLinux 9.8）、および BSD ARM64 3 種（FreeBSD 15.1 aarch64・OpenBSD 8.0 arm64・NetBSD 11.1 aarch64）のパッケージを **0.5.0**（31 言語 UI 対応）へ更新・公開:
   - **macOS Homebrew (`macos-source-v0.5.0`)**: `folimeld-0.5.0-source.tar.gz`（SHA-256: `010e5da695b5f13dcfc56c3c5887cfa74a95ed8feddf85767c5adb1e701e7860`）を公開し、`tyamada/homebrew-tap` の `Formula/folimeld.rb`（`0cfd67b`）を 0.5.0 へ更新。`brew install --build-from-source`・`brew test`・`pip check`・全 31 言語読込・Sponsors メニュー有効化を検証（[検証記録](documentation/macos-homebrew-050-verification.txt)）。
   - **Ubuntu / Debian ARM64 DEB (`linux-deb-arm64-v0.5.0`)・strict Snap ARM64 (`linux-snap-arm64-v0.5.0`)**: `folimeld_0.5.0_arm64.deb`（SHA-256: `d69a4ba38eb27e297d1cd78cb9c7b6296088186e78597f1683a747f5066b574f`）および `folimeld_0.5.0_arm64.snap`（SHA-256: `98a226b3c2ffd9355143fb73113cc1656ec5ab8f75c60437472ec2b1df78d052`）をビルド・公開し、導入およびオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-050-verification.txt)）。

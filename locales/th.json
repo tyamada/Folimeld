@@ -188,5 +188,6 @@
   "help_video_guides": "วิดีโอแนะนำ",
   "help_video_guides_text": "เพลย์ลิสต์วิดีโอแนะนำอย่างเป็นทางการบน YouTube มีให้บริการทั้งภาษาญี่ปุ่นและภาษาอังกฤษ:",
   "help_video_ja": "วิดีโอแนะนำภาษาญี่ปุ่น (YouTube)",
-  "help_video_en": "วิดีโอแนะนำภาษาอังกฤษ (YouTube)"
+  "help_video_en": "วิดีโอแนะนำภาษาอังกฤษ (YouTube)",
+  "language_search_placeholder": "ค้นหาภาษา (ชื่อหรือรหัส)…"
 }

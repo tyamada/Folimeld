@@ -188,5 +188,6 @@
   "help_video_guides": "Videoguider",
   "help_video_guides_text": "Officiella spellistor med videoguider på YouTube finns på japanska och engelska:",
   "help_video_ja": "Japanska videoguider (YouTube)",
-  "help_video_en": "Engelska videoguider (YouTube)"
+  "help_video_en": "Engelska videoguider (YouTube)",
+  "language_search_placeholder": "Sök språk (namn eller kod)…"
 }

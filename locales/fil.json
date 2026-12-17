@@ -188,5 +188,6 @@
   "help_video_guides": "Mga Gabay na Video",
   "help_video_guides_text": "Available sa YouTube ang mga opisyal na gabay na video sa Japanese at English:",
   "help_video_ja": "Mga Gabay na Video sa Japanese (YouTube)",
-  "help_video_en": "Mga Gabay na Video sa English (YouTube)"
+  "help_video_en": "Mga Gabay na Video sa English (YouTube)",
+  "language_search_placeholder": "Maghanap ng wika (pangalan o code)…"
 }

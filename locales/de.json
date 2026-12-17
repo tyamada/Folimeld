@@ -188,5 +188,6 @@
   "help_video_guides": "Videoanleitungen",
   "help_video_guides_text": "Offizielle YouTube-Anleitungen sind auf Japanisch und Englisch verfügbar:",
   "help_video_ja": "Japanische Videoanleitungen (YouTube)",
-  "help_video_en": "Englische Videoanleitungen (YouTube)"
+  "help_video_en": "Englische Videoanleitungen (YouTube)",
+  "language_search_placeholder": "Sprachen suchen (Name oder Code)…"
 }

@@ -188,5 +188,6 @@
   "help_video_guides": "Videós útmutatók",
   "help_video_guides_text": "Hivatalos YouTube oktató lejátszási listák japán és angol nyelven érhetők el:",
   "help_video_ja": "Japán videós útmutatók (YouTube)",
-  "help_video_en": "Angol videós útmutatók (YouTube)"
+  "help_video_en": "Angol videós útmutatók (YouTube)",
+  "language_search_placeholder": "Nyelvek keresése (név vagy kód)…"
 }

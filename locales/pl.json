@@ -188,5 +188,6 @@
   "help_video_guides": "Poradniki wideo",
   "help_video_guides_text": "Oficjalne playlisty poradników na YouTube są dostępne po japońsku i po angielsku:",
   "help_video_ja": "Japońskie poradniki wideo (YouTube)",
-  "help_video_en": "Angielskie poradniki wideo (YouTube)"
+  "help_video_en": "Angielskie poradniki wideo (YouTube)",
+  "language_search_placeholder": "Szukaj języków (nazwa lub kod)…"
 }
