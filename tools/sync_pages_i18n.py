@@ -1,14 +1,14 @@
-"""Synchronize GitHub Pages (docs/) across all 31 supported Folimeld UI languages.
+"""Synchronize GitHub Pages (docs/) across all 62 supported Folimeld UI languages.
 
-- Updates <link rel="alternate" hreflang=...> and <nav> language switchers in all
-  existing 16-language HTML pages across all 13 sections.
-- Generates localized HTML pages for the 15 additional languages (th, hi, pl, nl,
-  sv, cs, hu, ro, el, da, nb, fi, tr, uk, sk) across all 13 sections (403 pages total).
-- Syncs Windows x64 0.5.0 preview links and 31-language counts on home/Windows pages.
+- Updates <link rel="alternate" hreflang=...> and <nav> <select> language switchers
+  in all existing 16-language HTML pages across all 13 sections.
+- Generates localized HTML pages for the 46 additional languages (including RTL
+  dir="rtl" support for ar, he, fa, ur) across all 13 sections (806 pages total).
 """
 from __future__ import annotations
 
 import html
+import json
 import re
 from pathlib import Path
 
@@ -49,7 +49,40 @@ PAGE_LANGUAGES: list[tuple[str, str]] = [
     ("tr", "Türkçe"),
     ("uk", "Українська"),
     ("sk", "Slovenčina"),
+    ("pt-PT", "Português (Portugal)"),
+    ("hr", "Hrvatski"),
+    ("bg", "Български"),
+    ("sl", "Slovenščina"),
+    ("lt", "Lietuvių"),
+    ("lv", "Latviešu"),
+    ("et", "Eesti"),
+    ("is", "Íslenska"),
+    ("sr", "Српски"),
+    ("mk", "Македонски"),
+    ("sq", "Shqip"),
+    ("ca", "Català"),
+    ("bn", "বাংলা"),
+    ("ta", "தமிழ்"),
+    ("mr", "मराठी"),
+    ("te", "తెలుగు"),
+    ("gu", "ગુજરાતી"),
+    ("kn", "ಕನ್ನಡ"),
+    ("ml", "മലയാളം"),
+    ("pa", "ਪੰਜਾਬੀ"),
+    ("ka", "ქართული"),
+    ("kk", "Қазақша"),
+    ("az", "Azərbaycan"),
+    ("sw", "Kiswahili"),
+    ("af", "Afrikaans"),
+    ("zu", "isiZulu"),
+    ("am", "አማርኛ"),
+    ("ar", "العربية"),
+    ("he", "עברית"),
+    ("fa", "فارسی"),
+    ("ur", "اردو"),
 ]
+
+RTL_PAGE_LANGUAGES: frozenset[str] = frozenset({"ar", "he", "fa", "ur"})
 
 SECTIONS = [
     "",
@@ -581,6 +614,10 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
     },
 }
 
+_EXT_COPY_PATH = Path(__file__).resolve().parent / "pages_i18n_copy_ext.json"
+if _EXT_COPY_PATH.is_file():
+    NEW_LANG_COPY.update(json.loads(_EXT_COPY_PATH.read_text(encoding="utf-8")))
+
 LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
     "ubuntu": {
         "title": "Ubuntu",
@@ -691,19 +728,34 @@ def render_hreflang_block(section: str) -> str:
     return "\n".join(lines)
 
 
-def render_nav_links(active_lang: str) -> str:
-    lines = []
+def html_open_tag(lang: str) -> str:
+    if lang in RTL_PAGE_LANGUAGES:
+        return f'<html lang="{lang}" dir="rtl">'
+    return f'<html lang="{lang}">'
+
+
+def render_nav_links(active_lang: str, aria_label: str = "Language") -> str:
+    label_esc = html.escape(aria_label)
+    lines = [
+        '    <label class="lang-picker">',
+        f'      <span class="sr-only">{label_esc}</span>',
+        f'      <select aria-label="{label_esc}" onchange="if(this.value)location.href=this.value">',
+    ]
     for lang, label in PAGE_LANGUAGES:
         fname = filename_for(lang)
-        cur = ' aria-current="page"' if lang == active_lang else ""
-        lines.append(f'    <a href="{fname}" lang="{lang}" hreflang="{lang}"{cur}>{label}</a>')
+        sel = " selected" if lang == active_lang else ""
+        lines.append(f'        <option value="{fname}" lang="{lang}"{sel}>{html.escape(label)}</option>')
+    lines.extend([
+        "      </select>",
+        "    </label>",
+    ])
     return "\n".join(lines)
 
 
 def render_home(lang: str, c: dict[str, str]) -> str:
     fname = filename_for(lang)
     return f"""<!doctype html>
-<html lang="{lang}">
+{html_open_tag(lang)}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -718,7 +770,7 @@ def render_home(lang: str, c: dict[str, str]) -> str:
 <a class="skip" href="#content">{html.escape(c['skip'])}</a>
 <main id="content">
   <nav class="language-switch" aria-label="{html.escape(c['lang_label'])}">
-{render_nav_links(lang)}
+{render_nav_links(lang, c['lang_label'])}
   </nav>
   <header><img class="hero-icon" src="assets/icon.png" alt="" width="128" height="128">
     <h1>Folimeld</h1><p class="lede">{html.escape(c['home_lede'])}</p><p>{html.escape(c['home_desc'])}</p>
@@ -751,7 +803,7 @@ def render_home(lang: str, c: dict[str, str]) -> str:
 def render_windows(lang: str, c: dict[str, str]) -> str:
     fname = filename_for(lang)
     return f"""<!doctype html>
-<html lang="{lang}">
+{html_open_tag(lang)}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -767,7 +819,7 @@ def render_windows(lang: str, c: dict[str, str]) -> str:
 <main id="content">
   <nav aria-label="{html.escape(c['lang_label'])}">
     <a class="home" href="../{fname}">{html.escape(c['home'])}</a>
-{render_nav_links(lang)}
+{render_nav_links(lang, c['lang_label'])}
   </nav>
   <header>
     <img class="hero-icon" src="../assets/icon.png" alt="" width="128" height="128">
@@ -808,7 +860,7 @@ def render_windows(lang: str, c: dict[str, str]) -> str:
 def render_microsoft_store(lang: str, c: dict[str, str]) -> str:
     fname = filename_for(lang)
     return f"""<!doctype html>
-<html lang="{lang}">
+{html_open_tag(lang)}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -824,7 +876,7 @@ def render_microsoft_store(lang: str, c: dict[str, str]) -> str:
 <main id="content">
   <nav aria-label="{html.escape(c['lang_label'])}">
     <a class="home" href="../{fname}">{html.escape(c['home'])}</a>
-{render_nav_links(lang)}
+{render_nav_links(lang, c['lang_label'])}
   </nav>
   <header>
     <img class="hero-icon" src="../assets/icon.png" alt="" width="128" height="128">
@@ -858,7 +910,7 @@ def render_microsoft_store(lang: str, c: dict[str, str]) -> str:
 def render_macos(lang: str, c: dict[str, str]) -> str:
     fname = filename_for(lang)
     return f"""<!doctype html>
-<html lang="{lang}">
+{html_open_tag(lang)}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -874,7 +926,7 @@ def render_macos(lang: str, c: dict[str, str]) -> str:
 <main id="content">
   <nav aria-label="{html.escape(c['lang_label'])}">
     <a class="home" href="../{fname}">{html.escape(c['home'])}</a>
-{render_nav_links(lang)}
+{render_nav_links(lang, c['lang_label'])}
   </nav>
   <header>
     <img class="hero-icon" src="../assets/icon.png" alt="" width="128" height="128">
@@ -918,7 +970,7 @@ def render_linux_bsd(section: str, lang: str, c: dict[str, str]) -> str:
     extra = str(spec["extra"])
     desc = f"Folimeld · {title}. {c['preview_intro']}"
     return f"""<!doctype html>
-<html lang="{lang}">
+{html_open_tag(lang)}
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -934,7 +986,7 @@ def render_linux_bsd(section: str, lang: str, c: dict[str, str]) -> str:
 <main id="content">
   <nav aria-label="{html.escape(c['lang_label'])}">
     <a class="home" href="../{fname}">{html.escape(c['home'])}</a>
-{render_nav_links(lang)}
+{render_nav_links(lang, c['lang_label'])}
   </nav>
   <header>
     <img class="hero-icon" src="../assets/icon.png" alt="" width="128" height="128">
@@ -976,12 +1028,14 @@ def sync_existing_page(path: Path, section: str, lang: str) -> None:
     text, n_href = HREFLANG_RE.subn(new_hreflang, text, count=1)
     assert n_href == 1, f"Missing hreflang block in {path}"
 
-    # 2. Replace language links inside <nav>, preserving optional .home link
+    # 2. Replace language links inside <nav> with <select> switcher, preserving optional .home link
     def _replace_nav(match: re.Match[str]) -> str:
         open_tag, inner, close_tag = match.groups()
         home_match = HOME_LINK_RE.search(inner)
         home_line = (home_match.group(0).rstrip("\r\n") + "\n") if home_match else ""
-        return f"{open_tag}\n{home_line}{render_nav_links(lang)}\n  {close_tag}"
+        label_match = re.search(r'aria-label="([^"]+)"', open_tag)
+        nav_label = html.unescape(label_match.group(1)) if label_match else "Language"
+        return f"{open_tag}\n{home_line}{render_nav_links(lang, nav_label)}\n  {close_tag}"
 
     text, n_nav = NAV_RE.subn(_replace_nav, text, count=1)
     assert n_nav == 1, f"Missing <nav> block in {path}"

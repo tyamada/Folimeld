@@ -9,6 +9,7 @@
   - **RTL（右から左）レイアウト自動適用**（`folimeld/i18n.py`, `folimeld/app.py`）: `ar`・`he`・`fa`・`ur` 起動時に `QApplication.setLayoutDirection(Qt.LayoutDirection.RightToLeft)` を自動適用。
   - **検索付き言語選択ダイアログを追加**（`folimeld/language_dialog.py`, `folimeld/app.py`）: `設定 → 言語` をフラットなサブメニューから検索付きダイアログへ改善。ネイティブ言語名・英語名・言語コード（`pt-pt` 等のハイフン表記を含む）で即座に絞り込み・選択可能。
   - **i18n品質ゲートを強化**（`tests/test_i18n.py`, `tests/test_v040_features.py`）: 全62言語でのキー網羅性・フォーマットプレースホルダ一致・英語残存監査・RTL判定・`LanguageDialog` 検索テストを CI へ組み込み。
+  - **GitHub Pages（`docs/`）を 62言語・806ページへ拡充**（`tools/sync_pages_i18n.py`, `tools/pages_i18n_copy_ext.json`, `docs/assets/site.css`, `tests/test_pages_i18n.py`）: 全13セクション×62言語（806ページ）を整備し、`<nav>` の言語切替を `<select>` ドロップダウン化、RTL 4言語（`ar`・`he`・`fa`・`ur`）の `dir="rtl"` および論理レイアウト CSS に対応。
 
 - macOS Homebrew、Linux ARM64 全 10 種（DEB・strict Snap・Flatpak・Arch Linux ARM・Kali・openSUSE Leap 16.1・openSUSE Tumbleweed・Fedora 44・Fedora 45・AlmaLinux 9.8）、および BSD ARM64 3 種（FreeBSD 15.1 aarch64・OpenBSD 8.0 arm64・NetBSD 11.1 aarch64）のパッケージを **0.5.0**（31 言語 UI 対応）へ更新・公開:
   - **macOS Homebrew (`macos-source-v0.5.0`)**: `folimeld-0.5.0-source.tar.gz`（SHA-256: `010e5da695b5f13dcfc56c3c5887cfa74a95ed8feddf85767c5adb1e701e7860`）を公開し、`tyamada/homebrew-tap` の `Formula/folimeld.rb`（`0cfd67b`）を 0.5.0 へ更新。`brew install --build-from-source`・`brew test`・`pip check`・全 31 言語読込・Sponsors メニュー有効化を検証（[検証記録](documentation/macos-homebrew-050-verification.txt)）。
