@@ -1109,13 +1109,17 @@ def sync_existing_page(path: Path, section: str, lang: str) -> None:
         for old, new in linux_bsd_replacements:
             text = text.replace(old, new)
 
-    # 5. Update Microsoft Store 1.0.10.0 -> 1.0.11.0 and 31 -> 62 language count
+    # 5. Update Microsoft Store 1.0.10.0 -> 1.0.11.0, app 0.5.0 -> 0.6.0, and 31 -> 62 language count
     if section in ("", "windows", "microsoft-store"):
         text = text.replace("windows-store-v1.0.10.0", "windows-store-v1.0.11.0")
         text = text.replace("Folimeld-1.0.10.0-windows-source.zip", "Folimeld-1.0.11.0-windows-source.zip")
         text = text.replace("1.0.10.0", "1.0.11.0")
+        text = text.replace("app 0.5.0", "app 0.6.0").replace("アプリ0.5.0", "アプリ0.6.0").replace("アプリ 0.5.0", "アプリ 0.6.0")
     if section == "":
         text = text.replace("Folimeld 0.5.0", "Folimeld 0.6.0")
+        text = text.replace("0.4.0 downloads", "0.6.0 downloads").replace("0.4.0のダウンロード", "0.6.0のダウンロード").replace("0.4.0 ダウンロード", "0.6.0 ダウンロード")
+        text = text.replace("linux-flatpak-amd64-v0.4.0", "linux-flatpak-amd64-v0.6.0").replace("Linux amd64 Flatpak 0.4.0", "Linux amd64 Flatpak 0.6.0")
+        text = text.replace("linux-arch-x86_64-v0.4.0", "linux-arch-x86_64-v0.6.0").replace("Arch Linux x86_64 0.4.0", "Arch Linux x86_64 0.6.0")
         text = re.sub(r"\b(?:16|31)(?=\s*(?:languages|Sprachen|言語|種語言|种语言|개 언어|idiomas|langues|lingue|ngôn ngữ|bahasa|wika|भाषा))", "62", text)
         text = text.replace("31言語", "62言語").replace("31 種語言", "62 種語言").replace("31 种语言", "62 种语言").replace("31개", "62개")
         text = text.replace("31 bahasa", "62 bahasa").replace("31 भाषा", "62 भाषा")
