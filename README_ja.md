@@ -33,7 +33,7 @@ Folimeld は、PDF のページを見ながら並べ替え、回転、挿入、�
 - PDFバージョン、ページレイアウト、綴じ方向を編集
 - 閲覧パスワードの設定と解除
 - 診断ログビューア（ヘルプメニューから最新ログの閲覧・コピー・ログフォルダを開く）と公式動画ガイドへのリンク
-- 31言語のUIに対応（日本語、英語、ドイツ語、スペイン語、フランス語、韓国語、ポルトガル語、簡体字中国語、繁体字中国語（台湾／香港）、イタリア語、ベトナム語、インドネシア語、フィリピン語、ネパール語、マレー語、タイ語、ヒンディー語、ポーランド語、オランダ語、スウェーデン語、チェコ語、ハンガリー語、ルーマニア語、ギリシャ語、デンマーク語、ノルウェー語ブークモール、フィンランド語、トルコ語、ウクライナ語、スロバキア語）
+- 62言語のUIに対応（日本語・英語・中国語・韓国語・欧州言語・インド系言語・アフリカ言語・アラビア語／ヘブライ語／ペルシア語／ウルドゥー語のRTL 4言語を含む。RTL自動レイアウト切替および検索付き言語選択ダイアログに対応）
 - Windows 11、macOS、Ubuntu、Debianで利用可能。openSUSE、Fedora、AlmaLinux、FreeBSD、NetBSD、OpenBSD向けに試験配布（対応OS版・CPUは下表を参照）
 
 BSDの各配布物は、対象のOS版・CPUと検証記録に対応しています。確認範囲と導入手順は下記の各OS節を参照してください。
@@ -42,7 +42,7 @@ BSDの各配布物は、対象のOS版・CPUと検証記録に対応していま
 
 Microsoft Storeの日本・米国の掲載を確認しています。 [日本のMicrosoft Store](https://apps.microsoft.com/detail/9P5X2JFZRJC3?hl=ja-JP&gl=JP) · [米国のMicrosoft Store](https://apps.microsoft.com/detail/9P5X2JFZRJC3?hl=en-US&gl=US)
 
-Folimeld 1.0.10.0（アプリ0.5.0、x64／ARM64）はMicrosoft Storeで公開済みです。Partner CenterでSubmission 9の配信完了を確認し、日本・米国のStore掲載ページで0.5.0の更新内容表示を確認しました。StoreのWeb掲載には数値版・CPU一覧が表示されません。全市場への配信完了と各CPUでの導入・更新は未確認です。
+Folimeld 1.0.11.0（アプリ0.6.0、x64／ARM64）はMicrosoft Storeで公開済みです。日本・米国のStore掲載ページで0.6.0（Store パッケージ 1.0.11.0）の更新内容表示を確認しました。StoreのWeb掲載には数値版・CPU一覧が表示されません。全市場への配信完了と各CPUでの導入・更新は未確認です。
 
 **Linux版は旧版（0.3.3・0.3.4を含む）もすべてプレリリース（試験配布）です。安定版やLatestへ昇格させません。** [Linux公開方針とチェックリスト](documentation/linux-prerelease-policy_ja.md)を参照してください。Windows・macOS・BSDの分類は変更しません。
 
@@ -52,7 +52,7 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 
 | OS | CPU | 配布形式・版 | 公開先 |
 | --- | --- | --- | --- |
-| Windows 11 | x64 / ARM64 | Microsoft Store 1.0.10.0 | [Store版1.0.10.0の対応ソース（Release記載）](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.10.0) |
+| Windows 11 | x64 / ARM64 | Microsoft Store 1.0.11.0 | [Store版1.0.11.0の対応ソース（Release記載）](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.11.0) |
 | Windows 11 | x64 | Desktop インストーラー / 0.6.0.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.6.0.0-preview.1) |
 | Windows 11 | x64 | ソース＋uv / 0.6.0（プレビュー） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.6.0-preview.1) |
 | Windows 11 | x64 | uv tool install (Wheel) / 0.6.0 preview.1（試験配布） | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.6.0-preview.1) |
@@ -95,7 +95,8 @@ Linux 0.3.3のパッケージ、対応ソースZIP、チェックサム、ビル
 
 - **Microsoft Storeからインストール** — 上の日本または米国の掲載リンクを開き、Microsoft Storeで「入手」または「インストール」を選びます。完了後、スタートメニューからFolimeldを起動します。
 - **ソースを取得** — [公開リポジトリのmain](https://github.com/tyamada/Folimeld/tree/main)の「Code → Download ZIP」またはGitから、Windows用コードとビルドスクリプトを取得できます。
-- **Store版1.0.10.0の対応ソース（Release記載）** — [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.10.0) · [ソースZIP](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/Folimeld-1.0.10.0-windows-source.zip) · [SHA-256一覧](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/SHA256SUMS.txt) · [提出物との対応記録](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/source-association.json)。対応記録にはx64・ARM64両CPUの提出MSIX・実行ファイルとソースZIPのSHA-256が記載されています。第三者依存ライブラリのソースアーカイブはこのZIPに含まれません。GitHubがタグから自動生成するソースアーカイブとは区別してください。
+- **Store版1.0.11.0の対応ソース（Release記載）** — [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.11.0) · [ソースZIP](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/Folimeld-1.0.11.0-windows-source.zip) · [SHA-256一覧](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/SHA256SUMS.txt) · [提出物との対応記録](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/source-association.json)。対応記録にはx64・ARM64両CPUの提出MSIX・実行ファイルとソースZIPのSHA-256が記載されています。第三者依存ライブラリのソースアーカイブはこのZIPに含まれません。GitHubがタグから自動生成するソースアーカイブとは区別してください。
+- **旧Store版1.0.10.0の対応ソース（Release記載）** — [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.10.0) · [ソースZIP](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/Folimeld-1.0.10.0-windows-source.zip) · [SHA-256一覧](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/SHA256SUMS.txt) · [提出物との対応記録](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/source-association.json)。
 - **旧Store版1.0.9.0の対応ソース（Release記載）** — [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.9.0) · [ソースZIP](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.9.0/Folimeld-1.0.9.0-windows-source.zip) · [SHA-256一覧](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.9.0/SHA256SUMS.txt) · [提出物との対応記録](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.9.0/source-association.json)。
 - **旧Store版1.0.8.0の対応ソース（Release記載）** — [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.8.0) · [x64 ソースZIP](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.8.0/Folimeld-1.0.8.0-windows-x64-source.zip) · [ARM64 ソースZIP](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.8.0/Folimeld-1.0.8.0-windows-arm64-source.zip) · [SHA-256一覧](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.8.0/SHA256SUMS.txt) · [提出物との対応記録](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.8.0/source-association.json)。
 - **旧Store版1.0.4.0 x64／ARM64の対応ソース** — [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.4.0) · [ソースZIP](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.4.0/Folimeld-1.0.4.0-windows-source.zip) · [SHA-256一覧](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.4.0/SHA256SUMS.txt) · [提出物との対応記録](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.4.0/source-association.json) · [補足台帳](https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.4.0/source-manifest-supplement.json)。対応記録には両CPUのMSIX・実行ファイルと両ソースZIPのSHA-256を記載しています。ソースZIPは変更せず、元の内部台帳にない2ファイルを補足台帳に記録しています。第三者依存ライブラリのソースアーカイブはこれらのZIPに含まれません。
@@ -701,7 +702,7 @@ Folimeld 0.3.5では、この案内をFreeBSD・NetBSD・OpenBSD、専用ラン�
 
 ## 既知の問題点と制約
 
-- Folimeld 1.0.10.0（アプリ0.5.0、x64／ARM64）はMicrosoft Storeで公開済みです。Partner CenterでSubmission 9の配信完了を確認し、日本・米国のStore掲載ページで0.5.0の更新内容表示を確認しました。StoreのWeb掲載には数値版・CPU一覧が表示されません。全市場への配信完了と各CPUでの導入・更新は未確認です。
+- Folimeld 1.0.11.0（アプリ0.6.0、x64／ARM64）はMicrosoft Storeで公開済みです。日本・米国のStore掲載ページで0.6.0（Store パッケージ 1.0.11.0）の更新内容表示を確認しました。StoreのWeb掲載には数値版・CPU一覧が表示されません。全市場への配信完了と各CPUでの導入・更新は未確認です。
 - Store配信版1.0.1.0のメインウィンドウはPer-Monitor V2を確認済みです。150％・200％での表示と操作は未検証です。
 - 旧開発ビルドのローカルWACKではDPI警告（TEST92）と任意検査のFAIL（TEST88）が出ました。旧DPI警告の原因と、Store認定でのTEST92・TEST88・`runFullTrust` の個別判定は未確認です。Store版1.0.1.0は提出全体として認定に合格しています。[受入記録](documentation/windows-store-acceptance_ja.md)
 

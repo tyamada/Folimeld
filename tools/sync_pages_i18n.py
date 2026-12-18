@@ -1109,11 +1109,16 @@ def sync_existing_page(path: Path, section: str, lang: str) -> None:
         for old, new in linux_bsd_replacements:
             text = text.replace(old, new)
 
-    # 5. Update 16 -> 31 language count on homepages
+    # 5. Update Microsoft Store 1.0.10.0 -> 1.0.11.0 and 31 -> 62 language count
+    if section in ("", "windows", "microsoft-store"):
+        text = text.replace("windows-store-v1.0.10.0", "windows-store-v1.0.11.0")
+        text = text.replace("Folimeld-1.0.10.0-windows-source.zip", "Folimeld-1.0.11.0-windows-source.zip")
+        text = text.replace("1.0.10.0", "1.0.11.0")
     if section == "":
-        text = re.sub(r"\b16(?=\s*(?:languages|Sprachen|言語|種語言|种语言|개 언어|idiomas|langues|lingue|ngôn ngữ|bahasa|wika|भाषा))", "31", text)
-        text = text.replace("16言語", "31言語").replace("16 種語言", "31 種語言").replace("16 种语言", "31 种语言").replace("16개", "31개")
-        text = text.replace("16 bahasa", "31 bahasa").replace("16 भाषा", "31 भाषा")
+        text = text.replace("Folimeld 0.5.0", "Folimeld 0.6.0")
+        text = re.sub(r"\b(?:16|31)(?=\s*(?:languages|Sprachen|言語|種語言|种语言|개 언어|idiomas|langues|lingue|ngôn ngữ|bahasa|wika|भाषा))", "62", text)
+        text = text.replace("31言語", "62言語").replace("31 種語言", "62 種語言").replace("31 种语言", "62 种语言").replace("31개", "62개")
+        text = text.replace("31 bahasa", "62 bahasa").replace("31 भाषा", "62 भाषा")
 
     path.write_text(text, encoding="utf-8", newline="\n")
 
