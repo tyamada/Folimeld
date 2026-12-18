@@ -110,11 +110,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "แก้ไขหน้า PDF พร้อมภาพตัวอย่าง",
         "home_desc": "จัดเรียง หมุน แทรก และลบหน้า PDF บนอุปกรณ์ของคุณ หรือสร้าง PDF จากโฟลเดอร์รูปภาพ",
         "store_heading": "สำหรับการใช้งานประจำวันบน Windows",
-        "store_body": "Folimeld 1.0.10.0 สำหรับ Windows 11 (x64 และ ARM64) พร้อมให้ใช้งานบน Microsoft Store แล้ว",
+        "store_body": "Folimeld 1.0.11.0 สำหรับ Windows 11 (x64 และ ARM64) พร้อมให้ใช้งานบน Microsoft Store แล้ว",
         "store_source": "ซอร์สโค้ดสำหรับแพ็กเกจ Store",
         "store_page_label": "Microsoft Store · ไทย",
         "downloads_heading": "ค้นหาดาวน์โหลดที่เหมาะสม",
-        "downloads_body": "ส่วนติดต่อผู้ใช้ของ Folimeld 0.5.0 รองรับ 31 ภาษา แพ็กเกจ GitHub สำหรับ Windows, Linux และ BSD เป็นเวอร์ชันพรีวิว ส่วน macOS ติดตั้งผ่าน Homebrew",
+        "downloads_body": "ส่วนติดต่อผู้ใช้ของ Folimeld 0.6.0 รองรับ 62 ภาษา แพ็กเกจ GitHub สำหรับ Windows, Linux และ BSD เป็นเวอร์ชันพรีวิว ส่วน macOS ติดตั้งผ่าน Homebrew",
         "samples": "ไฟล์ PDF ตัวอย่าง",
         "contact": "ติดต่อ",
         "win_lede": "สำหรับ Windows 11 (x64 และ ARM64) มีทั้งเวอร์ชัน Microsoft Store และเวอร์ชันพรีวิวแยกบน GitHub",
@@ -144,11 +144,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "पूर्वावलोकन के साथ PDF पृष्ठ संपादित करें",
         "home_desc": "अपने डिवाइस पर PDF पृष्ठों को पुनर्व्यवस्थित करें, घुमाएँ, जोड़ें और हटाएँ, या चित्र फ़ोल्डर से PDF बनाएँ।",
         "store_heading": "Windows पर दैनिक उपयोग के लिए",
-        "store_body": "Windows 11 (x64 और ARM64) के लिए Folimeld 1.0.10.0 Microsoft Store पर उपलब्ध है।",
+        "store_body": "Windows 11 (x64 और ARM64) के लिए Folimeld 1.0.11.0 Microsoft Store पर उपलब्ध है।",
         "store_source": "Store पैकेज का स्रोत कोड",
         "store_page_label": "Microsoft Store · हिन्दी",
         "downloads_heading": "उपयुक्त डाउनलोड चुनें",
-        "downloads_body": "Folimeld 0.5.0 का यूज़र इंटरफ़ेस 31 भाषाओं का समर्थन करता है। Windows, Linux और BSD के लिए GitHub पैकेज पूर्वावलोकन संस्करण हैं। macOS पर Homebrew के माध्यम से इंस्टॉल करें।",
+        "downloads_body": "Folimeld 0.6.0 का यूज़र इंटरफ़ेस 62 भाषाओं का समर्थन करता है। Windows, Linux और BSD के लिए GitHub पैकेज पूर्वावलोकन संस्करण हैं। macOS पर Homebrew के माध्यम से इंस्टॉल करें।",
         "samples": "नमूना PDF",
         "contact": "संपर्क",
         "win_lede": "Windows 11 (x64 और ARM64) के लिए Microsoft Store संस्करण और अलग GitHub पूर्वावलोकन उपलब्ध हैं।",
@@ -178,11 +178,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Edytuj strony PDF z podglądem",
         "home_desc": "Zmieniaj kolejność, obracaj, wstawiaj i usuwaj strony PDF na swoim urządzeniu lub twórz pliki PDF z folderu obrazów.",
         "store_heading": "Do codziennej pracy w Windows",
-        "store_body": "Folimeld 1.0.10.0 dla Windows 11 (x64 i ARM64) jest dostępny w Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 dla Windows 11 (x64 i ARM64) jest dostępny w Microsoft Store.",
         "store_source": "Kod źródłowy pakietu Store",
         "store_page_label": "Microsoft Store · Polski",
         "downloads_heading": "Wybierz odpowiednie pobranie",
-        "downloads_body": "Interfejs Folimeld 0.5.0 obsługuje 31 języków. Pakiety GitHub dla Windows, Linux i BSD są wersjami poglądowymi. W macOS instalacja odbywa się przez Homebrew.",
+        "downloads_body": "Interfejs Folimeld 0.6.0 obsługuje 62 języków. Pakiety GitHub dla Windows, Linux i BSD są wersjami poglądowymi. W macOS instalacja odbywa się przez Homebrew.",
         "samples": "Przykładowe PDF",
         "contact": "Kontakt",
         "win_lede": "Dla Windows 11 (x64 i ARM64) dostępna jest edycja Microsoft Store oraz osobne wersje poglądowe na GitHub.",
@@ -212,11 +212,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "PDF-pagina's bewerken met voorbeeld",
         "home_desc": "Herschik, draai, voeg in en verwijder PDF-pagina's op uw apparaat, of maak een PDF vanuit een afbeeldingenmap.",
         "store_heading": "Voor dagelijks gebruik op Windows",
-        "store_body": "Folimeld 1.0.10.0 voor Windows 11 (x64 en ARM64) is beschikbaar in de Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 voor Windows 11 (x64 en ARM64) is beschikbaar in de Microsoft Store.",
         "store_source": "Broncode voor het Store-pakket",
         "store_page_label": "Microsoft Store · Nederlands",
         "downloads_heading": "Vind de juiste download",
-        "downloads_body": "De gebruikersinterface van Folimeld 0.5.0 ondersteunt 31 talen. GitHub-pakketten voor Windows, Linux en BSD zijn voorvertoningen. Op macOS installeert u via Homebrew.",
+        "downloads_body": "De gebruikersinterface van Folimeld 0.6.0 ondersteunt 62 talen. GitHub-pakketten voor Windows, Linux en BSD zijn voorvertoningen. Op macOS installeert u via Homebrew.",
         "samples": "Voorbeeld-PDF's",
         "contact": "Contact",
         "win_lede": "Voor Windows 11 (x64 en ARM64) zijn een Microsoft Store-editie en afzonderlijke GitHub-voorvertoningen beschikbaar.",
@@ -246,11 +246,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Redigera PDF-sidor med förhandsgranskning",
         "home_desc": "Ändra ordning, rotera, infoga och ta bort PDF-sidor på din enhet, eller skapa en PDF från en bildmapp.",
         "store_heading": "För vardagsbruk i Windows",
-        "store_body": "Folimeld 1.0.10.0 för Windows 11 (x64 och ARM64) finns i Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 för Windows 11 (x64 och ARM64) finns i Microsoft Store.",
         "store_source": "Källkod för Store-paketet",
         "store_page_label": "Microsoft Store · Svenska",
         "downloads_heading": "Hitta rätt nedladdning",
-        "downloads_body": "Gränssnittet i Folimeld 0.5.0 stöder 31 språk. GitHub-paketen för Windows, Linux och BSD är förhandsversioner. På macOS installeras appen via Homebrew.",
+        "downloads_body": "Gränssnittet i Folimeld 0.6.0 stöder 62 språk. GitHub-paketen för Windows, Linux och BSD är förhandsversioner. På macOS installeras appen via Homebrew.",
         "samples": "Exempel-PDF:er",
         "contact": "Kontakt",
         "win_lede": "För Windows 11 (x64 och ARM64) finns en Microsoft Store-utgåva och separata förhandsversioner på GitHub.",
@@ -280,11 +280,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Úprava stránek PDF s náhledem",
         "home_desc": "Přesouvejte, otáčejte, vkládejte a odstraňujte stránky PDF na svém zařízení nebo vytvořte PDF ze složky obrázků.",
         "store_heading": "Pro každodenní práci ve Windows",
-        "store_body": "Folimeld 1.0.10.0 pro Windows 11 (x64 a ARM64) je k dispozici v Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 pro Windows 11 (x64 a ARM64) je k dispozici v Microsoft Store.",
         "store_source": "Zdrojový kód pro balíček Store",
         "store_page_label": "Microsoft Store · Čeština",
         "downloads_heading": "Vyberte správné stažení",
-        "downloads_body": "Rozhraní Folimeld 0.5.0 podporuje 31 jazyků. Balíčky na GitHubu pro Windows, Linux a BSD jsou náhledové verze. Na macOS se instaluje přes Homebrew.",
+        "downloads_body": "Rozhraní Folimeld 0.6.0 podporuje 62 jazyků. Balíčky na GitHubu pro Windows, Linux a BSD jsou náhledové verze. Na macOS se instaluje přes Homebrew.",
         "samples": "Ukázkové PDF",
         "contact": "Kontakt",
         "win_lede": "Pro Windows 11 (x64 a ARM64) je k dispozici edice Microsoft Store i samostatné náhledy na GitHubu.",
@@ -314,11 +314,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "PDF-oldalak szerkesztése előnézettel",
         "home_desc": "Rendezze át, forgassa, szúrja be és törölje a PDF-oldalakat az eszközén, vagy hozzon létre PDF-et képmappából.",
         "store_heading": "Mindennapi használatra Windows alatt",
-        "store_body": "A Windows 11-hez (x64 és ARM64) készült Folimeld 1.0.10.0 elérhető a Microsoft Store-ban.",
+        "store_body": "A Windows 11-hez (x64 és ARM64) készült Folimeld 1.0.11.0 elérhető a Microsoft Store-ban.",
         "store_source": "A Store-csomag forráskódja",
         "store_page_label": "Microsoft Store · Magyar",
         "downloads_heading": "Megfelelő letöltés keresése",
-        "downloads_body": "A Folimeld 0.5.0 kezelőfelülete 31 nyelvet támogat. A Windows, Linux és BSD GitHub-csomagok előnézeti kiadások. macOS alatt Homebrew segítségével telepíthető.",
+        "downloads_body": "A Folimeld 0.6.0 kezelőfelülete 62 nyelvet támogat. A Windows, Linux és BSD GitHub-csomagok előnézeti kiadások. macOS alatt Homebrew segítségével telepíthető.",
         "samples": "Minta PDF-ek",
         "contact": "Kapcsolat",
         "win_lede": "Windows 11-hez (x64 és ARM64) Microsoft Store-kiadás és külön GitHub-előnézetek érhetők el.",
@@ -348,11 +348,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Editează pagini PDF cu previzualizare",
         "home_desc": "Reordonați, rotiți, inserați și ștergeți pagini PDF pe dispozitivul dvs. sau creați un PDF dintr-un folder cu imagini.",
         "store_heading": "Pentru utilizare zilnică pe Windows",
-        "store_body": "Folimeld 1.0.10.0 pentru Windows 11 (x64 și ARM64) este disponibil în Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 pentru Windows 11 (x64 și ARM64) este disponibil în Microsoft Store.",
         "store_source": "Cod sursă pentru pachetul Store",
         "store_page_label": "Microsoft Store · Română",
         "downloads_heading": "Găsiți descărcarea potrivită",
-        "downloads_body": "Interfața Folimeld 0.5.0 acceptă 31 de limbi. Pachetele GitHub pentru Windows, Linux și BSD sunt versiuni de previzualizare. Pe macOS se instalează prin Homebrew.",
+        "downloads_body": "Interfața Folimeld 0.6.0 acceptă 62 de limbi. Pachetele GitHub pentru Windows, Linux și BSD sunt versiuni de previzualizare. Pe macOS se instalează prin Homebrew.",
         "samples": "PDF-uri de probă",
         "contact": "Contact",
         "win_lede": "Pentru Windows 11 (x64 și ARM64) sunt disponibile ediția Microsoft Store și versiuni separate de previzualizare pe GitHub.",
@@ -382,11 +382,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Επεξεργασία σελίδων PDF με προεπισκόπηση",
         "home_desc": "Αναδιατάξτε, περιστρέψτε, εισαγάγετε και διαγράψτε σελίδες PDF στη συσκευή σας ή δημιουργήστε PDF από φάκελο εικόνων.",
         "store_heading": "Για καθημερινή χρήση στα Windows",
-        "store_body": "Το Folimeld 1.0.10.0 για Windows 11 (x64 και ARM64) είναι διαθέσιμο στο Microsoft Store.",
+        "store_body": "Το Folimeld 1.0.11.0 για Windows 11 (x64 και ARM64) είναι διαθέσιμο στο Microsoft Store.",
         "store_source": "Πηγαίος κώδικας πακέτου Store",
         "store_page_label": "Microsoft Store · Ελληνικά",
         "downloads_heading": "Βρείτε την κατάλληλη λήψη",
-        "downloads_body": "Η διεπαφή του Folimeld 0.5.0 υποστηρίζει 31 γλώσσες. Τα πακέτα GitHub για Windows, Linux και BSD είναι προεπισκοπήσεις. Στο macOS η εγκατάσταση γίνεται μέσω Homebrew.",
+        "downloads_body": "Η διεπαφή του Folimeld 0.6.0 υποστηρίζει 62 γλώσσες. Τα πακέτα GitHub για Windows, Linux και BSD είναι προεπισκοπήσεις. Στο macOS η εγκατάσταση γίνεται μέσω Homebrew.",
         "samples": "Δείγματα PDF",
         "contact": "Επικοινωνία",
         "win_lede": "Για Windows 11 (x64 και ARM64) διατίθενται η έκδοση Microsoft Store και ξεχωριστές προεπισκοπήσεις στο GitHub.",
@@ -416,11 +416,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Rediger PDF-sider med forhåndsvisning",
         "home_desc": "Omarranger, roter, indsæt og slet PDF-sider på din enhed, eller opret en PDF fra en billedmappe.",
         "store_heading": "Til daglig brug i Windows",
-        "store_body": "Folimeld 1.0.10.0 til Windows 11 (x64 og ARM64) er tilgængelig i Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 til Windows 11 (x64 og ARM64) er tilgængelig i Microsoft Store.",
         "store_source": "Kildekode til Store-pakken",
         "store_page_label": "Microsoft Store · Dansk",
         "downloads_heading": "Find den rette download",
-        "downloads_body": "Brugerfladen i Folimeld 0.5.0 understøtter 31 sprog. GitHub-pakkerne til Windows, Linux og BSD er forhåndsversioner. På macOS installeres via Homebrew.",
+        "downloads_body": "Brugerfladen i Folimeld 0.6.0 understøtter 62 sprog. GitHub-pakkerne til Windows, Linux og BSD er forhåndsversioner. På macOS installeres via Homebrew.",
         "samples": "Prøve-PDF'er",
         "contact": "Kontakt",
         "win_lede": "Til Windows 11 (x64 og ARM64) findes en Microsoft Store-udgave samt separate GitHub-forhåndsversioner.",
@@ -450,11 +450,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Rediger PDF-sider med forhåndsvisning",
         "home_desc": "Omorganiser, roter, sett inn og slett PDF-sider på enheten din, eller opprett en PDF fra en bildemappe.",
         "store_heading": "Til daglig bruk i Windows",
-        "store_body": "Folimeld 1.0.10.0 for Windows 11 (x64 og ARM64) er tilgjengelig i Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 for Windows 11 (x64 og ARM64) er tilgjengelig i Microsoft Store.",
         "store_source": "Kildekode for Store-pakken",
         "store_page_label": "Microsoft Store · Norsk bokmål",
         "downloads_heading": "Finn riktig nedlasting",
-        "downloads_body": "Brukergrensesnittet i Folimeld 0.5.0 støtter 31 språk. GitHub-pakkene for Windows, Linux og BSD er forhåndsversjoner. På macOS installeres appen via Homebrew.",
+        "downloads_body": "Brukergrensesnittet i Folimeld 0.6.0 støtter 62 språk. GitHub-pakkene for Windows, Linux og BSD er forhåndsversjoner. På macOS installeres appen via Homebrew.",
         "samples": "Prøve-PDF-er",
         "contact": "Kontakt",
         "win_lede": "For Windows 11 (x64 og ARM64) finnes en Microsoft Store-utgave og separate forhåndsversjoner på GitHub.",
@@ -484,11 +484,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Muokkaa PDF-sivuja esikatselun avulla",
         "home_desc": "Järjestä, kierrä, lisää ja poista PDF-sivuja laitteellasi tai luo PDF kuvakansiosta.",
         "store_heading": "Päivittäiseen käyttöön Windowsissa",
-        "store_body": "Folimeld 1.0.10.0 Windows 11:lle (x64 ja ARM64) on saatavilla Microsoft Storessa.",
+        "store_body": "Folimeld 1.0.11.0 Windows 11:lle (x64 ja ARM64) on saatavilla Microsoft Storessa.",
         "store_source": "Store-paketin lähdekoodi",
         "store_page_label": "Microsoft Store · Suomi",
         "downloads_heading": "Valitse sopiva lataus",
-        "downloads_body": "Folimeld 0.5.0:n käyttöliittymä tukee 31 kieltä. Windowsin, Linuxin ja BSD:n GitHub-paketit ovat esiversioita. macOS:ssä asennus tapahtuu Homebrew'n kautta.",
+        "downloads_body": "Folimeld 0.6.0:n käyttöliittymä tukee 62 kieltä. Windowsin, Linuxin ja BSD:n GitHub-paketit ovat esiversioita. macOS:ssä asennus tapahtuu Homebrew'n kautta.",
         "samples": "Näyte-PDF:t",
         "contact": "Yhteystiedot",
         "win_lede": "Windows 11:lle (x64 ja ARM64) on saatavilla Microsoft Store -versio sekä erillisiä GitHub-esiversioita.",
@@ -518,11 +518,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Önizleme ile PDF sayfalarını düzenleyin",
         "home_desc": "Cihazınızda PDF sayfalarını yeniden sıralayın, döndürün, ekleyin ve silin veya bir resim klasöründen PDF oluşturun.",
         "store_heading": "Windows'ta günlük kullanım için",
-        "store_body": "Windows 11 (x64 ve ARM64) için Folimeld 1.0.10.0, Microsoft Store'da mevcuttur.",
+        "store_body": "Windows 11 (x64 ve ARM64) için Folimeld 1.0.11.0, Microsoft Store'da mevcuttur.",
         "store_source": "Store paketi kaynak kodu",
         "store_page_label": "Microsoft Store · Türkçe",
         "downloads_heading": "Uygun indirmeyi bulun",
-        "downloads_body": "Folimeld 0.5.0 arayüzü 31 dili destekler. Windows, Linux ve BSD için GitHub paketleri önizleme sürümleridir. macOS'ta Homebrew ile kurulur.",
+        "downloads_body": "Folimeld 0.6.0 arayüzü 62 dili destekler. Windows, Linux ve BSD için GitHub paketleri önizleme sürümleridir. macOS'ta Homebrew ile kurulur.",
         "samples": "Örnek PDF'ler",
         "contact": "İletişim",
         "win_lede": "Windows 11 (x64 ve ARM64) için Microsoft Store sürümü ve ayrı GitHub önizlemeleri mevcuttur.",
@@ -552,11 +552,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Редагування сторінок PDF із переглядом",
         "home_desc": "Упорядковуйте, повертайте, вставляйте й видаляйте сторінки PDF на вашому пристрої або створюйте PDF із папки зображень.",
         "store_heading": "Для щоденної роботи у Windows",
-        "store_body": "Folimeld 1.0.10.0 для Windows 11 (x64 та ARM64) доступний у Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 для Windows 11 (x64 та ARM64) доступний у Microsoft Store.",
         "store_source": "Вихідний код пакета Store",
         "store_page_label": "Microsoft Store · Українська",
         "downloads_heading": "Знайти потрібне завантаження",
-        "downloads_body": "Інтерфейс Folimeld 0.5.0 підтримує 31 мову. Пакети GitHub для Windows, Linux і BSD є попередніми версіями. На macOS встановлення виконується через Homebrew.",
+        "downloads_body": "Інтерфейс Folimeld 0.6.0 підтримує 62 мову. Пакети GitHub для Windows, Linux і BSD є попередніми версіями. На macOS встановлення виконується через Homebrew.",
         "samples": "Зразки PDF",
         "contact": "Контакт",
         "win_lede": "Для Windows 11 (x64 та ARM64) доступне видання Microsoft Store та окремі попередні версії на GitHub.",
@@ -586,11 +586,11 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "home_lede": "Úprava strán PDF s náhľadom",
         "home_desc": "Presúvajte, otáčajte, vkladajte a odstraňujte strany PDF na svojom zariadení alebo vytvorte PDF z priečinka obrázkov.",
         "store_heading": "Na každodenné používanie vo Windows",
-        "store_body": "Folimeld 1.0.10.0 pre Windows 11 (x64 a ARM64) je dostupný v Microsoft Store.",
+        "store_body": "Folimeld 1.0.11.0 pre Windows 11 (x64 a ARM64) je dostupný v Microsoft Store.",
         "store_source": "Zdrojový kód balíka Store",
         "store_page_label": "Microsoft Store · Slovenčina",
         "downloads_heading": "Vyberte vhodné stiahnutie",
-        "downloads_body": "Rozhranie Folimeld 0.5.0 podporuje 31 jazykov. Balíky na GitHube pre Windows, Linux a BSD sú náhľadové verzie. Na macOS sa inštaluje cez Homebrew.",
+        "downloads_body": "Rozhranie Folimeld 0.6.0 podporuje 62 jazykov. Balíky na GitHube pre Windows, Linux a BSD sú náhľadové verzie. Na macOS sa inštaluje cez Homebrew.",
         "samples": "Ukážkové PDF",
         "contact": "Kontakt",
         "win_lede": "Pre Windows 11 (x64 a ARM64) je dostupná edícia Microsoft Store aj samostatné náhľady na GitHube.",
@@ -777,7 +777,7 @@ def render_home(lang: str, c: dict[str, str]) -> str:
   </header>
   <section class="callout"><h2>{html.escape(c['store_heading'])}</h2><p>{html.escape(c['store_body'])}</p>
     <a class="button" href="https://apps.microsoft.com/detail/9P5X2JFZRJC3">Microsoft Store</a>
-    <p><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.10.0">{html.escape(c['store_source'])}</a></p>
+    <p><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.11.0">{html.escape(c['store_source'])}</a></p>
     <p><a href="microsoft-store/{fname}">{html.escape(c['store_page_label'])}</a></p>
   </section>
   <section><h2>{html.escape(c['downloads_heading'])}</h2><p>{html.escape(c['downloads_body'])}</p><ul>
@@ -827,7 +827,7 @@ def render_windows(lang: str, c: dict[str, str]) -> str:
     <p class="lede">{html.escape(c['win_lede'])}</p>
   </header>
   <section><h2>Microsoft Store</h2>
-    <p><a href="../microsoft-store/{fname}">Folimeld 1.0.10.0 · Windows 11 x64 / ARM64</a></p>
+    <p><a href="../microsoft-store/{fname}">Folimeld 1.0.11.0 · Windows 11 x64 / ARM64</a></p>
   </section>
   <section><h2>{html.escape(c['downloads'])}</h2>
     <ul>
@@ -840,7 +840,7 @@ def render_windows(lang: str, c: dict[str, str]) -> str:
     </ul>
   </section>
   <section><h2>{html.escape(c['source_checksums'])}</h2>
-    <p><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.10.0">GitHub Release</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/Folimeld-1.0.10.0-windows-source.zip">Folimeld-1.0.10.0-windows-source.zip</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/source-association.json">source-association.json</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
+    <p><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.11.0">GitHub Release</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/Folimeld-1.0.11.0-windows-source.zip">Folimeld-1.0.11.0-windows-source.zip</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/source-association.json">source-association.json</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
   </section>
   <section><h2>{html.escape(c['guide_en'])}</h2>
     <p><a href="index.html" hreflang="en">{html.escape(c['guide_en'])}</a></p>
@@ -884,10 +884,10 @@ def render_microsoft_store(lang: str, c: dict[str, str]) -> str:
     <p class="lede">{html.escape(c['ms_lede'])}</p>
   </header>
   <section><h2>{html.escape(c['downloads'])}</h2>
-    <p>Folimeld 1.0.10.0 · Windows 11 x64 / ARM64</p><p><a href="https://apps.microsoft.com/detail/9P5X2JFZRJC3">Microsoft Store</a></p>
+    <p>Folimeld 1.0.11.0 · Windows 11 x64 / ARM64</p><p><a href="https://apps.microsoft.com/detail/9P5X2JFZRJC3">Microsoft Store</a></p>
   </section>
   <section><h2>{html.escape(c['source_checksums'])}</h2>
-    <p><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.10.0">GitHub Release</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/Folimeld-1.0.10.0-windows-source.zip">Folimeld-1.0.10.0-windows-source.zip</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/source-association.json">source-association.json</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.10.0/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
+    <p><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.11.0">GitHub Release</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/Folimeld-1.0.11.0-windows-source.zip">Folimeld-1.0.11.0-windows-source.zip</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/source-association.json">source-association.json</a> · <a href="https://github.com/tyamada/Folimeld/releases/download/windows-store-v1.0.11.0/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
   </section>
   <section><h2>{html.escape(c['guide_en'])}</h2>
     <p><a href="index.html" hreflang="en">{html.escape(c['guide_en'])}</a></p>
@@ -1057,6 +1057,11 @@ def sync_existing_page(path: Path, section: str, lang: str) -> None:
         text = text.replace("source + uv 0.5.0 preview.1 · ARM64", "source + uv 0.6.0 preview.1 · ARM64")
         text = text.replace("windows-uv-tool-arm64-v0.5.0-preview.1", "windows-uv-tool-arm64-v0.6.0-preview.1")
         text = text.replace("uv tool install 0.5.0 preview.1 · ARM64", "uv tool install 0.6.0 preview.1 · ARM64")
+        text = text.replace("ARM64 Desktop 0.4.0.0 preview.1", "ARM64 Desktop 0.6.0.0 preview.1")
+        text = text.replace("ARM64 source + uv 0.4.0 preview.1", "ARM64 source + uv 0.6.0 preview.1")
+        text = text.replace("x64 ソース＋uv 0.4.0 preview.1", "x64 ソース＋uv 0.6.0 preview.1")
+        text = text.replace("ARM64 ソース＋uv 0.4.0 preview.1", "ARM64 ソース＋uv 0.6.0 preview.1")
+        text = text.replace("ARM64 uv tool install 0.4.0 preview.1", "ARM64 uv tool install 0.6.0 preview.1")
 
     # 4. Update macOS / Linux / BSD preview links to 0.6.0
     if section == "macos":
@@ -1123,6 +1128,7 @@ def sync_existing_page(path: Path, section: str, lang: str) -> None:
         text = re.sub(r"\b(?:16|31)(?=\s*(?:languages|Sprachen|言語|種語言|种语言|개 언어|idiomas|langues|lingue|ngôn ngữ|bahasa|wika|भाषा))", "62", text)
         text = text.replace("31言語", "62言語").replace("31 種語言", "62 種語言").replace("31 种语言", "62 种语言").replace("31개", "62개")
         text = text.replace("31 bahasa", "62 bahasa").replace("31 भाषा", "62 भाषा")
+        text = text.replace("0.4.0", "0.6.0").replace("१६", "६२")
 
     path.write_text(text, encoding="utf-8", newline="\n")
 
