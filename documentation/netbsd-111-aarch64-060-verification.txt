@@ -1,0 +1,17 @@
+Folimeld 0.6.0 NetBSD 11.1 aarch64 verification
+Date: 2026-12-18
+Source commit: 86ba43b8c6a425e0f3014fd8825f62f11d2b9fb8
+Canonical source archive: Folimeld-source-ed30038c9b66e38c7f19ec586b77c1eb16b608d7f98127c7279c6e88e86bc186.zip
+
+Target: NetBSD 11.1 evbarm (aarch64)
+Artifact:
+- folimeld-0.6.0.tgz
+  SHA-256: 0a0b4ba732e415f4cfea1eb3546744e4f5f7163a5c5e95a7c5e659d29a08fc25
+
+Verification:
+- pkg_add folimeld-0.6.0.tgz succeeded
+- NETBSD_LOCALES: 62
+- NETBSD_VERSION=0.6.0, NETBSD_MUPDF=1.28.2, NETBSD_SPONSORS=True, SPONSORS_ACTION=True
+- NETBSD_VERIFY_OK
+
+Release tag: netbsd-aarch64-v0.6.0 (prerelease, latest=false)

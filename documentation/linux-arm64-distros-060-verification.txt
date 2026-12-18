@@ -1,0 +1,47 @@
+Folimeld 0.6.0 Linux ARM64 6-Distro Verification Log
+Date: 2026-12-18
+Source commit: 86ba43b8c6a425e0f3014fd8825f62f11d2b9fb8
+Canonical source archive: Folimeld-source-ed30038c9b66e38c7f19ec586b77c1eb16b608d7f98127c7279c6e88e86bc186.zip
+Bundled UI languages: 62 locales (with RTL layout and searchable language dialog)
+
+1. Kali Linux ARM64 (glibc 2.43, Python 3.14.7, PyInstaller 6.22.2)
+   - Artifact: folimeld_0.6.0_arm64.deb
+   - SHA-256: 19365369de049584df0d27a327a33b5b4b03530a5b5d3e5982b198cfe18e6a30
+   - Install: sudo dpkg -i folimeld_0.6.0_arm64.deb (upgraded from 0.5.0)
+   - Launch check: QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> RC=124 (KALI_VERIFY_OK)
+   - Release: kali-arm64-v0.6.0 (prerelease, latest=false)
+
+2. openSUSE Leap 16.1 ARM64 (glibc 2.40, Python 3.13.13, PyInstaller 6.22.2)
+   - Artifact: folimeld-0.6.0-1.lp161.aarch64.rpm
+   - SHA-256: 536a86a54115f633e51366e0f93a7563baa03a206ec91b6bcfa3fb8cc2aabbbc
+   - Install: sudo rpm -Uvh --force --nosignature folimeld-0.6.0-1.lp161.aarch64.rpm (upgraded from 0.5.0)
+   - Launch check: QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> RC=124 (LEAP_VERIFY_OK)
+   - Release: opensuse-leap161-arm64-v0.6.0 (prerelease, latest=false)
+
+3. openSUSE Tumbleweed ARM64 (snapshot 20261111, glibc 2.44, Python 3.13.18, PyInstaller 6.22.2)
+   - Artifact: folimeld-0.6.0-1.tw20261111.aarch64.rpm
+   - SHA-256: 7de35a8a645073ea073be85431897f631775b0c15c20b9a1267c352e2d0056b2
+   - Install: sudo rpm -Uvh --force --nosignature folimeld-0.6.0-1.tw20261111.aarch64.rpm (upgraded from 0.5.0)
+   - Launch check: QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> RC=124 (TW_VERIFY_OK)
+   - Release: opensuse-tumbleweed-arm64-v0.6.0 (prerelease, latest=false)
+
+4. Fedora 44 ARM64 (glibc 2.43, Python 3.14.3, PyInstaller 6.22.2)
+   - Artifact: folimeld-0.6.0-1.fc44.aarch64.rpm
+   - SHA-256: 3b39ad0d9506398c33f6aa29fc936dda706a3285beaf685d49e1635d33eebe83
+   - Install: sudo rpm -Uvh --force --nosignature folimeld-0.6.0-1.fc44.aarch64.rpm (upgraded from 0.5.0)
+   - Launch check: QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> RC=124 (FC44_VERIFY_OK)
+   - Release: fedora44-arm64-v0.6.0 (prerelease, latest=false)
+
+5. Fedora 45 ARM64 (glibc 2.44, Python 3.14.10, PyInstaller 6.22.2)
+   - Artifact: folimeld-0.6.0-1.fc45.aarch64.rpm
+   - SHA-256: 82a1e0ccc55ed8991452201cb367fab10de70f6f835d879b182f139c18db10a2
+   - Install: sudo rpm -Uvh --force --nosignature folimeld-0.6.0-1.fc45.aarch64.rpm (upgraded from 0.5.0)
+   - Launch check: QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> RC=124 (FC45_VERIFY_OK)
+   - Release: fedora45-arm64-v0.6.0 (prerelease, latest=false)
+
+6. AlmaLinux 9.8 ARM64 (glibc 2.34, Python 3.12.16, PyInstaller 6.22.2)
+   - Artifact: folimeld-0.6.0-1.alma9_8.aarch64.rpm
+   - SHA-256: ab9c29e9f48f3b34c86f92fdd936085facac3b8ac3b0a5d6f9e7f22542dedad6
+   - Install: sudo rpm -Uvh --force --nosignature folimeld-0.6.0-1.alma9_8.aarch64.rpm (upgraded from 0.5.0)
+   - Launch check: QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> RC=124 (ALMA_VERIFY_OK)
+   - Release: almalinux9-arm64-v0.6.0 (prerelease, latest=false)

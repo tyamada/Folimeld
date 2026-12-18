@@ -1,0 +1,18 @@
+Folimeld 0.6.0 macOS (Apple Silicon / Homebrew) verification
+Date: 2026-12-18
+Source commit: 86ba43b8c6a425e0f3014fd8825f62f11d2b9fb8
+Release tag: macos-source-v0.6.0 (latest=false)
+
+Artifact:
+- folimeld-0.6.0-source.tar.gz
+  SHA-256: 2bae70fa4a08195a3f1996a46a9f76df830c71153b000098785d936fab02769a
+- Homebrew tap: tyamada/homebrew-tap Formula/folimeld.rb (commit d832ce3)
+
+Verification:
+- brew install --build-from-source tyamada/tap/folimeld succeeded (Cellar/folimeld/0.6.0, Python 3.14.11)
+- brew test tyamada/tap/folimeld passed
+- pip check: No broken requirements found.
+- QT_QPA_PLATFORM=offscreen with folimeld_distribution=homebrew:
+  VERSION=0.6.0, LOCALES=62, MUPDF=1.28.2, SPONSORS_AVAILABLE=True, SPONSORS_ACTION=True
+  MACOS_HOMEBREW_060_VERIFY_OK
+- Clean brew uninstall folimeld and brew cleanup -s folimeld completed
