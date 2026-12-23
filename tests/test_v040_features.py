@@ -118,7 +118,7 @@ def test_normalize_pdf_path() -> None:
 
 
 def test_all_31_locales_complete_and_consistent() -> None:
-    assert len(LANGUAGES) == 62
+    assert len(LANGUAGES) == 75
     assert set(LANGUAGES.keys()) == set(STANDARD_BUTTON_LABELS.keys())
     locales_dir = Path(__file__).resolve().parent.parent / "locales"
     en_data = json.loads((locales_dir / "en.json").read_text(encoding="utf-8"))

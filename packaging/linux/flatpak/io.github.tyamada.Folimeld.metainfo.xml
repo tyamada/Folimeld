@@ -43,6 +43,11 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="0.7.0" date="2026-12-23">
+      <description>
+        <p>Expanded UI localization from 62 to 75 languages (adding Burmese, Khmer, Lao, Sinhala, Armenian, Mongolian, Uzbek, Kyrgyz, Basque, Galician, Belarusian, Russian, and Romansh) and expanded GitHub Pages to 75 languages (975 pages).</p>
+      </description>
+    </release>
     <release version="0.6.0" date="2026-12-18">
       <description>
         <p>Expanded UI localization from 31 to 62 languages (adding 27 LTR languages including European Portuguese pt-PT and 4 RTL languages: Arabic, Hebrew, Persian, Urdu), added automatic RTL layout direction support, and replaced the flat Language submenu with a searchable Language selector dialog.</p>

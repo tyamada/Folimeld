@@ -4,6 +4,11 @@
 
 ## 未リリース
 
+- **0.7.0 75言語UI対応・GitHub Pages 75言語化（975ページ）**（Android Utility `1.2.24` 72言語＋Android Viewer `2.1.64` 74言語の和集合と完全パリティ達成）:
+  - **UI翻訳を62言語から75言語へ拡充**（`locales/*.json`, `folimeld/i18n.py`）: 新規13言語（各191キー＋標準ダイアログボタンラベル）を追加。東南アジア・南アジア 4言語（`my` ビルマ語・`km` クメール語・`lo` ラオ語・`si` シンハラ語）、コーカサス・中央アジア・東アジア 4言語（`hy` アルメニア語・`mn` モンゴル語・`uz` ウズベク語・`ky` キルギス語）、欧州 5言語（`eu` バスク語・`gl` ガリシア語・`be` ベラルーシ語・`ru` ロシア語・`rm` ロマンシュ語）を網羅。
+  - **GitHub Pages（`docs/`）を 75言語・975ページへ拡充**（`tools/sync_pages_i18n.py`, `tools/pages_i18n_copy_ext.json`, `tests/test_pages_i18n.py`）: 全13セクション×75言語（975ページ）を整備し、全ページで 75言語＋`x-default` の `hreflang` と `<select>` 言語スイッチャーを同期。
+  - **i18n品質ゲートを更新**（`tests/test_i18n.py`, `tests/test_v040_features.py`）: 全75言語でのキー網羅性・フォーマットプレースホルダ一致・英語残存監査・検索付き言語選択ダイアログを CI で自動検証。
+
 - macOS Homebrew、Linux ARM64 全 10 種（DEB・strict Snap・Flatpak・Arch Linux ARM・Kali・openSUSE Leap 16.1・openSUSE Tumbleweed・Fedora 44・Fedora 45・AlmaLinux 9.8）、および BSD ARM64 3 種（FreeBSD 15.1 aarch64・OpenBSD 8.0 arm64・NetBSD 11.1 aarch64）のパッケージを **0.6.0**（62 言語 UI・RTL・言語検索ダイアログ対応）へ更新・公開:
   - **macOS Homebrew (`macos-source-v0.6.0`)**: `folimeld-0.6.0-source.tar.gz`（SHA-256: `2bae70fa4a08195a3f1996a46a9f76df830c71153b000098785d936fab02769a`）を公開し、`tyamada/homebrew-tap` の `Formula/folimeld.rb`（`d832ce3`）を 0.6.0 へ更新。`brew install --build-from-source`・`brew test`・`pip check`・全 62 言語読込・Sponsors メニュー有効化を検証（[検証記録](documentation/macos-homebrew-060-verification.txt)）。
   - **Ubuntu / Debian ARM64 DEB (`linux-deb-arm64-v0.6.0`)・strict Snap ARM64 (`linux-snap-arm64-v0.6.0`)**: `folimeld_0.6.0_arm64.deb`（SHA-256: `083db1275d67ec15ab2e0f5a24571b06a26bf00c76ef3f73454829c1dc6a1cd6`）および `folimeld_0.6.0_arm64.snap`（SHA-256: `1eb48d87af1ac647b2172177238e90b983ad753d7f2f12df53f374328da2a7cb`）をビルド・公開し、導入およびオフスクリーン起動を確認（[検証記録](documentation/linux-arm64-060-verification.txt)）。

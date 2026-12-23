@@ -1,4 +1,4 @@
-"""Validate all 806 localized GitHub Pages HTML files under docs/ (13 sections x 62 languages)."""
+"""Validate all 975 localized GitHub Pages HTML files under docs/ (13 sections x 75 languages)."""
 from __future__ import annotations
 
 import re
@@ -25,7 +25,7 @@ HREF_RE = re.compile(r'href="([^"]+)"')
 OPTION_RE = re.compile(r'<option\s+value="([^"]+)"\s+lang="([^"]+)"(\s+selected)?>')
 
 
-def test_all_806_pages_exist_and_have_valid_hreflang_rtl_and_select_nav() -> None:
+def test_all_975_pages_exist_and_have_valid_hreflang_rtl_and_select_nav() -> None:
     expected_langs = [lang for lang, _ in PAGE_LANGUAGES]
     expected_hreflangs = set(expected_langs) | {"x-default"}
     checked = 0
@@ -63,7 +63,7 @@ def test_all_806_pages_exist_and_have_valid_hreflang_rtl_and_select_nav() -> Non
 
             checked += 1
 
-    assert checked == len(SECTIONS) * len(PAGE_LANGUAGES) == 806
+    assert checked == len(SECTIONS) * len(PAGE_LANGUAGES) == 975
 
 
 def test_all_relative_links_in_docs_resolve() -> None:

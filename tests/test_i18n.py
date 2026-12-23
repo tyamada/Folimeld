@@ -117,6 +117,7 @@ class SystemLanguageTests(unittest.TestCase):
             "ca": {"button_display_text", "error", "no", "supporter_tier_bronze"},
             "pt_PT": {"supporter_tier_bronze"},
             "af": {"sample_episode"},
+            "rm": {"button_display_text"},
         }
         for code in LANGUAGES:
             if code == "en":
@@ -220,8 +221,8 @@ class SystemLanguageTests(unittest.TestCase):
         self.assertEqual(dialog.selected_language, "ar")
         dialog.close()
 
-    def test_supported_language_count_is_62(self):
-        self.assertEqual(len(LANGUAGES), 62)
+    def test_supported_language_count_is_75(self):
+        self.assertEqual(len(LANGUAGES), 75)
 
 
 if __name__ == "__main__":

@@ -26,6 +26,10 @@ LANGUAGES = {
     "ka": "ქართული", "kk": "Қазақша", "az": "Azərbaycan", "sw": "Kiswahili",
     "af": "Afrikaans", "zu": "isiZulu", "am": "አማርኛ",
     "ar": "العربية", "he": "עברית", "fa": "فارسی", "ur": "اردو",
+    "my": "မြန်မာ", "km": "ខ្មែរ", "lo": "ລາວ", "si": "සිංහල",
+    "hy": "Հայերեն", "mn": "Монгол", "uz": "Oʻzbek", "ky": "Кыргызча",
+    "eu": "Euskara", "gl": "Galego", "be": "Беларуская",
+    "ru": "Русский", "rm": "Rumantsch",
 }
 
 STANDARD_BUTTON_LABELS = {
@@ -91,6 +95,19 @@ STANDARD_BUTTON_LABELS = {
     "he": {"discard": "בטל שינויים", "cancel": "ביטול"},
     "fa": {"discard": "نادیده گرفتن", "cancel": "لغو"},
     "ur": {"discard": "مسترد کریں", "cancel": "منسوخ کریں"},
+    "my": {"discard": "မသိမ်းဆည်းပါ", "cancel": "ပယ်ဖျက်ပါ"},
+    "km": {"discard": "បោះបង់", "cancel": "បោះបង់"},
+    "lo": {"discard": "ບໍ່ບັນທຶກ", "cancel": "ຍົກເລີກ"},
+    "si": {"discard": "ඉවතලන්න", "cancel": "අවලංගු කරන්න"},
+    "hy": {"discard": "Չպահպանել", "cancel": "Չեղարկել"},
+    "mn": {"discard": "Хадгалахгүй", "cancel": "Цуцлах"},
+    "uz": {"discard": "Saqlamaslik", "cancel": "Bekor qilish"},
+    "ky": {"discard": "Сактабоо", "cancel": "Жокко чыгаруу"},
+    "eu": {"discard": "Baztertu", "cancel": "Utzi"},
+    "gl": {"discard": "Descartar", "cancel": "Cancelar"},
+    "be": {"discard": "Не захоўваць", "cancel": "Скасаваць"},
+    "ru": {"discard": "Не сохранять", "cancel": "Отмена"},
+    "rm": {"discard": "Betg memorisar", "cancel": "Interrumper"},
 }
 
 LANGUAGE_ENGLISH_NAMES = {
@@ -112,6 +129,10 @@ LANGUAGE_ENGLISH_NAMES = {
     "ka": "Georgian", "kk": "Kazakh", "az": "Azerbaijani", "sw": "Swahili",
     "af": "Afrikaans", "zu": "Zulu", "am": "Amharic",
     "ar": "Arabic", "he": "Hebrew", "fa": "Persian Farsi", "ur": "Urdu",
+    "my": "Burmese Myanmar", "km": "Khmer Cambodian", "lo": "Lao",
+    "si": "Sinhala Sinhalese", "hy": "Armenian", "mn": "Mongolian",
+    "uz": "Uzbek", "ky": "Kyrgyz", "eu": "Basque", "gl": "Galician",
+    "be": "Belarusian", "ru": "Russian", "rm": "Romansh",
 }
 
 RTL_LANGUAGES = frozenset({"ar", "he", "fa", "ur"})
