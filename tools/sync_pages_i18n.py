@@ -127,7 +127,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "ซอร์สโค้ดสำหรับแพ็กเกจ Store",
         "store_page_label": "Microsoft Store · ไทย",
         "downloads_heading": "ค้นหาดาวน์โหลดที่เหมาะสม",
-        "downloads_body": "ส่วนติดต่อผู้ใช้ของ Folimeld 0.6.0 รองรับ 75 ภาษา แพ็กเกจ GitHub สำหรับ Windows, Linux และ BSD เป็นเวอร์ชันพรีวิว ส่วน macOS ติดตั้งผ่าน Homebrew",
+        "downloads_body": "ส่วนติดต่อผู้ใช้ของ Folimeld 0.7.0 รองรับ 75 ภาษา แพ็กเกจ GitHub สำหรับ Windows, Linux และ BSD เป็นเวอร์ชันพรีวิว ส่วน macOS ติดตั้งผ่าน Homebrew",
         "samples": "ไฟล์ PDF ตัวอย่าง",
         "contact": "ติดต่อ",
         "win_lede": "สำหรับ Windows 11 (x64 และ ARM64) มีทั้งเวอร์ชัน Microsoft Store และเวอร์ชันพรีวิวแยกบน GitHub",
@@ -161,7 +161,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Store पैकेज का स्रोत कोड",
         "store_page_label": "Microsoft Store · हिन्दी",
         "downloads_heading": "उपयुक्त डाउनलोड चुनें",
-        "downloads_body": "Folimeld 0.6.0 का यूज़र इंटरफ़ेस 75 भाषाओं का समर्थन करता है। Windows, Linux और BSD के लिए GitHub पैकेज पूर्वावलोकन संस्करण हैं। macOS पर Homebrew के माध्यम से इंस्टॉल करें।",
+        "downloads_body": "Folimeld 0.7.0 का यूज़र इंटरफ़ेस 75 भाषाओं का समर्थन करता है। Windows, Linux और BSD के लिए GitHub पैकेज पूर्वावलोकन संस्करण हैं। macOS पर Homebrew के माध्यम से इंस्टॉल करें।",
         "samples": "नमूना PDF",
         "contact": "संपर्क",
         "win_lede": "Windows 11 (x64 और ARM64) के लिए Microsoft Store संस्करण और अलग GitHub पूर्वावलोकन उपलब्ध हैं।",
@@ -195,7 +195,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Kod źródłowy pakietu Store",
         "store_page_label": "Microsoft Store · Polski",
         "downloads_heading": "Wybierz odpowiednie pobranie",
-        "downloads_body": "Interfejs Folimeld 0.6.0 obsługuje 75 języków. Pakiety GitHub dla Windows, Linux i BSD są wersjami poglądowymi. W macOS instalacja odbywa się przez Homebrew.",
+        "downloads_body": "Interfejs Folimeld 0.7.0 obsługuje 75 języków. Pakiety GitHub dla Windows, Linux i BSD są wersjami poglądowymi. W macOS instalacja odbywa się przez Homebrew.",
         "samples": "Przykładowe PDF",
         "contact": "Kontakt",
         "win_lede": "Dla Windows 11 (x64 i ARM64) dostępna jest edycja Microsoft Store oraz osobne wersje poglądowe na GitHub.",
@@ -229,7 +229,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Broncode voor het Store-pakket",
         "store_page_label": "Microsoft Store · Nederlands",
         "downloads_heading": "Vind de juiste download",
-        "downloads_body": "De gebruikersinterface van Folimeld 0.6.0 ondersteunt 75 talen. GitHub-pakketten voor Windows, Linux en BSD zijn voorvertoningen. Op macOS installeert u via Homebrew.",
+        "downloads_body": "De gebruikersinterface van Folimeld 0.7.0 ondersteunt 75 talen. GitHub-pakketten voor Windows, Linux en BSD zijn voorvertoningen. Op macOS installeert u via Homebrew.",
         "samples": "Voorbeeld-PDF's",
         "contact": "Contact",
         "win_lede": "Voor Windows 11 (x64 en ARM64) zijn een Microsoft Store-editie en afzonderlijke GitHub-voorvertoningen beschikbaar.",
@@ -263,7 +263,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Källkod för Store-paketet",
         "store_page_label": "Microsoft Store · Svenska",
         "downloads_heading": "Hitta rätt nedladdning",
-        "downloads_body": "Gränssnittet i Folimeld 0.6.0 stöder 75 språk. GitHub-paketen för Windows, Linux och BSD är förhandsversioner. På macOS installeras appen via Homebrew.",
+        "downloads_body": "Gränssnittet i Folimeld 0.7.0 stöder 75 språk. GitHub-paketen för Windows, Linux och BSD är förhandsversioner. På macOS installeras appen via Homebrew.",
         "samples": "Exempel-PDF:er",
         "contact": "Kontakt",
         "win_lede": "För Windows 11 (x64 och ARM64) finns en Microsoft Store-utgåva och separata förhandsversioner på GitHub.",
@@ -297,7 +297,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Zdrojový kód pro balíček Store",
         "store_page_label": "Microsoft Store · Čeština",
         "downloads_heading": "Vyberte správné stažení",
-        "downloads_body": "Rozhraní Folimeld 0.6.0 podporuje 75 jazyků. Balíčky na GitHubu pro Windows, Linux a BSD jsou náhledové verze. Na macOS se instaluje přes Homebrew.",
+        "downloads_body": "Rozhraní Folimeld 0.7.0 podporuje 75 jazyků. Balíčky na GitHubu pro Windows, Linux a BSD jsou náhledové verze. Na macOS se instaluje přes Homebrew.",
         "samples": "Ukázkové PDF",
         "contact": "Kontakt",
         "win_lede": "Pro Windows 11 (x64 a ARM64) je k dispozici edice Microsoft Store i samostatné náhledy na GitHubu.",
@@ -331,7 +331,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "A Store-csomag forráskódja",
         "store_page_label": "Microsoft Store · Magyar",
         "downloads_heading": "Megfelelő letöltés keresése",
-        "downloads_body": "A Folimeld 0.6.0 kezelőfelülete 75 nyelvet támogat. A Windows, Linux és BSD GitHub-csomagok előnézeti kiadások. macOS alatt Homebrew segítségével telepíthető.",
+        "downloads_body": "A Folimeld 0.7.0 kezelőfelülete 75 nyelvet támogat. A Windows, Linux és BSD GitHub-csomagok előnézeti kiadások. macOS alatt Homebrew segítségével telepíthető.",
         "samples": "Minta PDF-ek",
         "contact": "Kapcsolat",
         "win_lede": "Windows 11-hez (x64 és ARM64) Microsoft Store-kiadás és külön GitHub-előnézetek érhetők el.",
@@ -365,7 +365,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Cod sursă pentru pachetul Store",
         "store_page_label": "Microsoft Store · Română",
         "downloads_heading": "Găsiți descărcarea potrivită",
-        "downloads_body": "Interfața Folimeld 0.6.0 acceptă 75 de limbi. Pachetele GitHub pentru Windows, Linux și BSD sunt versiuni de previzualizare. Pe macOS se instalează prin Homebrew.",
+        "downloads_body": "Interfața Folimeld 0.7.0 acceptă 75 de limbi. Pachetele GitHub pentru Windows, Linux și BSD sunt versiuni de previzualizare. Pe macOS se instalează prin Homebrew.",
         "samples": "PDF-uri de probă",
         "contact": "Contact",
         "win_lede": "Pentru Windows 11 (x64 și ARM64) sunt disponibile ediția Microsoft Store și versiuni separate de previzualizare pe GitHub.",
@@ -399,7 +399,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Πηγαίος κώδικας πακέτου Store",
         "store_page_label": "Microsoft Store · Ελληνικά",
         "downloads_heading": "Βρείτε την κατάλληλη λήψη",
-        "downloads_body": "Η διεπαφή του Folimeld 0.6.0 υποστηρίζει 75 γλώσσες. Τα πακέτα GitHub για Windows, Linux και BSD είναι προεπισκοπήσεις. Στο macOS η εγκατάσταση γίνεται μέσω Homebrew.",
+        "downloads_body": "Η διεπαφή του Folimeld 0.7.0 υποστηρίζει 75 γλώσσες. Τα πακέτα GitHub για Windows, Linux και BSD είναι προεπισκοπήσεις. Στο macOS η εγκατάσταση γίνεται μέσω Homebrew.",
         "samples": "Δείγματα PDF",
         "contact": "Επικοινωνία",
         "win_lede": "Για Windows 11 (x64 και ARM64) διατίθενται η έκδοση Microsoft Store και ξεχωριστές προεπισκοπήσεις στο GitHub.",
@@ -433,7 +433,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Kildekode til Store-pakken",
         "store_page_label": "Microsoft Store · Dansk",
         "downloads_heading": "Find den rette download",
-        "downloads_body": "Brugerfladen i Folimeld 0.6.0 understøtter 75 sprog. GitHub-pakkerne til Windows, Linux og BSD er forhåndsversioner. På macOS installeres via Homebrew.",
+        "downloads_body": "Brugerfladen i Folimeld 0.7.0 understøtter 75 sprog. GitHub-pakkerne til Windows, Linux og BSD er forhåndsversioner. På macOS installeres via Homebrew.",
         "samples": "Prøve-PDF'er",
         "contact": "Kontakt",
         "win_lede": "Til Windows 11 (x64 og ARM64) findes en Microsoft Store-udgave samt separate GitHub-forhåndsversioner.",
@@ -467,7 +467,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Kildekode for Store-pakken",
         "store_page_label": "Microsoft Store · Norsk bokmål",
         "downloads_heading": "Finn riktig nedlasting",
-        "downloads_body": "Brukergrensesnittet i Folimeld 0.6.0 støtter 75 språk. GitHub-pakkene for Windows, Linux og BSD er forhåndsversjoner. På macOS installeres appen via Homebrew.",
+        "downloads_body": "Brukergrensesnittet i Folimeld 0.7.0 støtter 75 språk. GitHub-pakkene for Windows, Linux og BSD er forhåndsversjoner. På macOS installeres appen via Homebrew.",
         "samples": "Prøve-PDF-er",
         "contact": "Kontakt",
         "win_lede": "For Windows 11 (x64 og ARM64) finnes en Microsoft Store-utgave og separate forhåndsversjoner på GitHub.",
@@ -501,7 +501,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Store-paketin lähdekoodi",
         "store_page_label": "Microsoft Store · Suomi",
         "downloads_heading": "Valitse sopiva lataus",
-        "downloads_body": "Folimeld 0.6.0:n käyttöliittymä tukee 75 kieltä. Windowsin, Linuxin ja BSD:n GitHub-paketit ovat esiversioita. macOS:ssä asennus tapahtuu Homebrew'n kautta.",
+        "downloads_body": "Folimeld 0.7.0:n käyttöliittymä tukee 75 kieltä. Windowsin, Linuxin ja BSD:n GitHub-paketit ovat esiversioita. macOS:ssä asennus tapahtuu Homebrew'n kautta.",
         "samples": "Näyte-PDF:t",
         "contact": "Yhteystiedot",
         "win_lede": "Windows 11:lle (x64 ja ARM64) on saatavilla Microsoft Store -versio sekä erillisiä GitHub-esiversioita.",
@@ -535,7 +535,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Store paketi kaynak kodu",
         "store_page_label": "Microsoft Store · Türkçe",
         "downloads_heading": "Uygun indirmeyi bulun",
-        "downloads_body": "Folimeld 0.6.0 arayüzü 75 dili destekler. Windows, Linux ve BSD için GitHub paketleri önizleme sürümleridir. macOS'ta Homebrew ile kurulur.",
+        "downloads_body": "Folimeld 0.7.0 arayüzü 75 dili destekler. Windows, Linux ve BSD için GitHub paketleri önizleme sürümleridir. macOS'ta Homebrew ile kurulur.",
         "samples": "Örnek PDF'ler",
         "contact": "İletişim",
         "win_lede": "Windows 11 (x64 ve ARM64) için Microsoft Store sürümü ve ayrı GitHub önizlemeleri mevcuttur.",
@@ -569,7 +569,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Вихідний код пакета Store",
         "store_page_label": "Microsoft Store · Українська",
         "downloads_heading": "Знайти потрібне завантаження",
-        "downloads_body": "Інтерфейс Folimeld 0.6.0 підтримує 75 мову. Пакети GitHub для Windows, Linux і BSD є попередніми версіями. На macOS встановлення виконується через Homebrew.",
+        "downloads_body": "Інтерфейс Folimeld 0.7.0 підтримує 75 мову. Пакети GitHub для Windows, Linux і BSD є попередніми версіями. На macOS встановлення виконується через Homebrew.",
         "samples": "Зразки PDF",
         "contact": "Контакт",
         "win_lede": "Для Windows 11 (x64 та ARM64) доступне видання Microsoft Store та окремі попередні версії на GitHub.",
@@ -603,7 +603,7 @@ NEW_LANG_COPY: dict[str, dict[str, str]] = {
         "store_source": "Zdrojový kód balíka Store",
         "store_page_label": "Microsoft Store · Slovenčina",
         "downloads_heading": "Vyberte vhodné stiahnutie",
-        "downloads_body": "Rozhranie Folimeld 0.6.0 podporuje 75 jazykov. Balíky na GitHube pre Windows, Linux a BSD sú náhľadové verzie. Na macOS sa inštaluje cez Homebrew.",
+        "downloads_body": "Rozhranie Folimeld 0.7.0 podporuje 75 jazykov. Balíky na GitHube pre Windows, Linux a BSD sú náhľadové verzie. Na macOS sa inštaluje cez Homebrew.",
         "samples": "Ukážkové PDF",
         "contact": "Kontakt",
         "win_lede": "Pre Windows 11 (x64 a ARM64) je dostupná edícia Microsoft Store aj samostatné náhľady na GitHube.",
@@ -1171,23 +1171,40 @@ def sync_existing_page(path: Path, section: str, lang: str) -> None:
         for old, new in linux_bsd_replacements:
             text = text.replace(old, new)
 
-    # 5. Update Microsoft Store 1.0.10.0 -> 1.0.11.0, app 0.5.0 -> 0.6.0, and 31 -> 62 language count
+    # 5. Update Microsoft Store 1.0.10.0 -> 1.0.11.0, app 0.5.0 -> 0.6.0, and 0.6.0 -> 0.7.0 on home & Ubuntu pages
     if section in ("", "windows", "microsoft-store"):
         text = text.replace("windows-store-v1.0.10.0", "windows-store-v1.0.11.0")
         text = text.replace("Folimeld-1.0.10.0-windows-source.zip", "Folimeld-1.0.11.0-windows-source.zip")
         text = text.replace("1.0.10.0", "1.0.11.0")
         text = text.replace("app 0.5.0", "app 0.6.0").replace("アプリ0.5.0", "アプリ0.6.0").replace("アプリ 0.5.0", "アプリ 0.6.0")
+    if section == "ubuntu":
+        text = text.replace("Version 0.6.0 was checked on Ubuntu 24.04.5", "Version 0.7.0 was checked on Ubuntu 24.04.5")
+        text = text.replace("0.6.0はUbuntu 24.04.5", "0.7.0はUbuntu 24.04.5")
     if section == "":
-        text = text.replace("Folimeld 0.5.0", "Folimeld 0.6.0")
-        text = text.replace("0.4.0 downloads", "0.6.0 downloads").replace("0.4.0のダウンロード", "0.6.0のダウンロード").replace("0.4.0 ダウンロード", "0.6.0 ダウンロード")
+        text = text.replace("Folimeld 0.5.0", "Folimeld 0.7.0").replace("Folimeld 0.6.0", "Folimeld 0.7.0")
+        text = text.replace("0.4.0 downloads", "0.7.0 downloads").replace("0.6.0 downloads", "0.7.0 downloads")
+        text = text.replace("0.4.0の配布", "0.7.0の配布").replace("0.6.0の配布", "0.7.0の配布")
+        text = text.replace("0.4.0のダウンロード", "0.7.0のダウンロード").replace("0.6.0のダウンロード", "0.7.0のダウンロード")
+        text = text.replace("0.4.0 ダウンロード", "0.7.0 ダウンロード").replace("0.6.0 ダウンロード", "0.7.0 ダウンロード")
+        text = text.replace("0.6.0 的應用程式介面", "0.7.0 的應用程式介面").replace("0.6.0 的介面", "0.7.0 的介面")
         text = text.replace("linux-flatpak-amd64-v0.4.0", "linux-flatpak-amd64-v0.7.0").replace("Linux amd64 Flatpak 0.4.0", "Linux amd64 Flatpak 0.7.0")
         text = text.replace("linux-flatpak-amd64-v0.6.0", "linux-flatpak-amd64-v0.7.0").replace("Linux amd64 Flatpak 0.6.0", "Linux amd64 Flatpak 0.7.0")
         text = text.replace("linux-arch-x86_64-v0.4.0", "linux-arch-x86_64-v0.7.0").replace("Arch Linux x86_64 0.4.0", "Arch Linux x86_64 0.7.0")
         text = text.replace("linux-arch-x86_64-v0.6.0", "linux-arch-x86_64-v0.7.0").replace("Arch Linux x86_64 0.6.0", "Arch Linux x86_64 0.7.0")
+        if "linux-flatpak-arm64-v0.7.0" not in text and 'linux-flatpak-amd64-v0.7.0">Linux amd64 Flatpak 0.7.0</a></li>' in text:
+            text = text.replace(
+                '<li><a href="https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.7.0">Linux amd64 Flatpak 0.7.0</a></li>',
+                '<li><a href="https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-amd64-v0.7.0">Linux amd64 Flatpak 0.7.0</a></li><li><a href="https://github.com/tyamada/Folimeld/releases/tag/linux-flatpak-arm64-v0.7.0">Linux arm64 Flatpak 0.7.0</a></li>',
+            )
+        if "linux-arch-aarch64-v0.7.0" not in text and 'linux-arch-x86_64-v0.7.0">Arch Linux x86_64 0.7.0</a></li>' in text:
+            text = text.replace(
+                '<li><a href="https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.7.0">Arch Linux x86_64 0.7.0</a></li>',
+                '<li><a href="https://github.com/tyamada/Folimeld/releases/tag/linux-arch-x86_64-v0.7.0">Arch Linux x86_64 0.7.0</a></li><li><a href="https://github.com/tyamada/Folimeld/releases/tag/linux-arch-aarch64-v0.7.0">Arch Linux ARM aarch64 0.7.0</a></li>',
+            )
         text = re.sub(r"\b(?:16|31|62)(?=\s*(?:languages|Sprachen|言語|種語言|种语言|개 언어|idiomas|langues|lingue|ngôn ngữ|bahasa|wika|भाषा))", "75", text)
         text = text.replace("62言語", "75言語").replace("62 種語言", "75 種語言").replace("62 种语言", "75 种语言").replace("62개", "75개")
         text = text.replace("62 bahasa", "75 bahasa").replace("62 भाषा", "75 भाषा")
-        text = text.replace("0.4.0", "0.6.0").replace("१६", "७५").replace("६२", "७५")
+        text = text.replace("0.4.0", "0.7.0").replace("१६", "७५").replace("६२", "७५")
 
     path.write_text(text, encoding="utf-8", newline="\n")
 

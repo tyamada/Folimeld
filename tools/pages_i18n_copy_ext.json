@@ -419,7 +419,7 @@
     "store_source": "Store প্যাকেজের সোর্স কোড",
     "store_page_label": "Microsoft Store · বাংলা",
     "downloads_heading": "সঠিক ডাউনলোডটি বেছে নিন",
-    "downloads_body": "Folimeld ইউজার ইন্টারফেস 62টি ভাষা সমর্থন করে। Windows, Linux এবং BSD-এর জন্য GitHub প্যাকেজগুলো প্রিভিউ সংস্করণ। macOS-এ Homebrew-এর মাধ্যমে ইনস্টল করুন।",
+    "downloads_body": "Folimeld ইউজার ইন্টারফেস 75টি ভাষা সমর্থন করে। Windows, Linux এবং BSD-এর জন্য GitHub প্যাকেজগুলো প্রিভিউ সংস্করণ। macOS-এ Homebrew-এর মাধ্যমে ইনস্টল করুন।",
     "samples": "নমুনা PDF",
     "contact": "যোগাযোগ",
     "win_lede": "Windows 11 (x64 এবং ARM64)-এর জন্য Microsoft Store সংস্করণ এবং আলাদা GitHub প্রিভিউ উপলব্ধ।",
