@@ -845,11 +845,11 @@ def render_windows(lang: str, c: dict[str, str]) -> str:
   <section><h2>{html.escape(c['downloads'])}</h2>
     <ul>
       <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.7.0.0-preview.1">Desktop 0.7.0.0 preview.1 · x64</a></li>
-      <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.6.0.0-preview.1">Desktop 0.6.0.0 preview.1 · ARM64</a></li>
+      <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.7.0.0-preview.1">Desktop 0.7.0.0 preview.1 · ARM64</a></li>
       <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.7.0-preview.1">source + uv 0.7.0 preview.1 · x64</a></li>
-      <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.6.0-preview.1">source + uv 0.6.0 preview.1 · ARM64</a></li>
+      <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.7.0-preview.1">source + uv 0.7.0 preview.1 · ARM64</a></li>
       <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.7.0-preview.1">uv tool install 0.7.0 preview.1 · x64</a></li>
-      <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.6.0-preview.1">uv tool install 0.6.0 preview.1 · ARM64</a></li>
+      <li><a href="https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.7.0-preview.1">uv tool install 0.7.0 preview.1 · ARM64</a></li>
     </ul>
   </section>
   <section><h2>{html.escape(c['source_checksums'])}</h2>
@@ -1065,17 +1065,17 @@ def sync_existing_page(path: Path, section: str, lang: str) -> None:
         text = text.replace("windows-uv-tool-v0.6.0-preview.1", "windows-uv-tool-v0.7.0-preview.1")
         text = text.replace("uv tool install 0.6.0 preview.1 · x64", "uv tool install 0.7.0 preview.1 · x64")
         text = text.replace("x64 uv tool install 0.6.0 preview.1", "x64 uv tool install 0.7.0 preview.1")
-        text = text.replace("windows-desktop-arm64-v0.5.0.0-preview.1", "windows-desktop-arm64-v0.6.0.0-preview.1")
-        text = text.replace("Desktop 0.5.0.0 preview.1 · ARM64", "Desktop 0.6.0.0 preview.1 · ARM64")
-        text = text.replace("windows-uv-arm64-v0.5.0-preview.1", "windows-uv-arm64-v0.6.0-preview.1")
-        text = text.replace("source + uv 0.5.0 preview.1 · ARM64", "source + uv 0.6.0 preview.1 · ARM64")
-        text = text.replace("windows-uv-tool-arm64-v0.5.0-preview.1", "windows-uv-tool-arm64-v0.6.0-preview.1")
-        text = text.replace("uv tool install 0.5.0 preview.1 · ARM64", "uv tool install 0.6.0 preview.1 · ARM64")
-        text = text.replace("ARM64 Desktop 0.4.0.0 preview.1", "ARM64 Desktop 0.6.0.0 preview.1")
-        text = text.replace("ARM64 source + uv 0.4.0 preview.1", "ARM64 source + uv 0.6.0 preview.1")
-        text = text.replace("x64 ソース＋uv 0.4.0 preview.1", "x64 ソース＋uv 0.6.0 preview.1")
-        text = text.replace("ARM64 ソース＋uv 0.4.0 preview.1", "ARM64 ソース＋uv 0.6.0 preview.1")
-        text = text.replace("ARM64 uv tool install 0.4.0 preview.1", "ARM64 uv tool install 0.6.0 preview.1")
+        text = text.replace("windows-desktop-arm64-v0.6.0.0-preview.1", "windows-desktop-arm64-v0.7.0.0-preview.1")
+        text = text.replace("Desktop 0.6.0.0 preview.1 · ARM64", "Desktop 0.7.0.0 preview.1 · ARM64")
+        text = text.replace("windows-uv-arm64-v0.6.0-preview.1", "windows-uv-arm64-v0.7.0-preview.1")
+        text = text.replace("source + uv 0.6.0 preview.1 · ARM64", "source + uv 0.7.0 preview.1 · ARM64")
+        text = text.replace("windows-uv-tool-arm64-v0.6.0-preview.1", "windows-uv-tool-arm64-v0.7.0-preview.1")
+        text = text.replace("uv tool install 0.6.0 preview.1 · ARM64", "uv tool install 0.7.0 preview.1 · ARM64")
+        text = text.replace("ARM64 Desktop 0.6.0.0 preview.1", "ARM64 Desktop 0.7.0.0 preview.1")
+        text = text.replace("ARM64 source + uv 0.6.0 preview.1", "ARM64 source + uv 0.7.0 preview.1")
+        text = text.replace("x64 ソース＋uv 0.4.0 preview.1", "x64 ソース＋uv 0.7.0 preview.1")
+        text = text.replace("ARM64 ソース＋uv 0.6.0 preview.1", "ARM64 ソース＋uv 0.7.0 preview.1")
+        text = text.replace("ARM64 uv tool install 0.6.0 preview.1", "ARM64 uv tool install 0.7.0 preview.1")
 
     # 4. Update macOS / Linux / BSD preview links to 0.6.0
     if section == "macos":
