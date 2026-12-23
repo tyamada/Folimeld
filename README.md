@@ -33,7 +33,7 @@ Choose File → Exit to close the app, with a save prompt for unsaved changes. O
 - Edit the PDF version, page layout, and binding direction
 - Set or remove a password required to open a PDF
 - Built-in diagnostics log viewer (view, copy, or open log folder from the Help menu) and official video guide links
-- Available in 62 UI languages (including Japanese, English, Chinese, Korean, European, South Asian, African, and 4 RTL languages — Arabic, Hebrew, Persian, and Urdu — with automatic RTL layout direction and a searchable Language selector dialog)
+- Available in 75 UI languages (including Japanese, English, Chinese, Korean, European, Southeast/South Asian, Central Asian/Caucasus, African, and 4 RTL languages — Arabic, Hebrew, Persian, and Urdu — with automatic RTL layout direction and a searchable Language selector dialog)
 - Available for Windows 11, macOS, Ubuntu, and Debian, with previews for openSUSE, Fedora, AlmaLinux, FreeBSD, NetBSD, and OpenBSD (see the table below for OS versions and CPUs)
 
 Each BSD preview has its own target OS version, CPU, and verification record. See the OS sections below for the tested scope and installation instructions.
@@ -53,9 +53,9 @@ Linux 0.3.3 packages, matching source ZIPs, checksums and build records are avai
 | OS | CPU | Distribution and version | Release |
 | --- | --- | --- | --- |
 | Windows 11 | x64 / ARM64 | Microsoft Store 1.0.11.0 | [Corresponding source for Store 1.0.11.0 (as described in the Release)](https://github.com/tyamada/Folimeld/releases/tag/windows-store-v1.0.11.0) |
-| Windows 11 | x64 | Desktop installer / 0.6.0.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.6.0.0-preview.1) |
-| Windows 11 | x64 | Source + uv / 0.6.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.6.0-preview.1) |
-| Windows 11 | x64 | uv tool install (Wheel) / 0.6.0 preview.1 (prerelease) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.6.0-preview.1) |
+| Windows 11 | x64 | Desktop installer / 0.7.0.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-v0.7.0.0-preview.1) |
+| Windows 11 | x64 | Source + uv / 0.7.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-v0.7.0-preview.1) |
+| Windows 11 | x64 | uv tool install (Wheel) / 0.7.0 preview.1 (prerelease) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-v0.7.0-preview.1) |
 | Windows 11 | arm64 | Desktop installer / 0.6.0.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-desktop-arm64-v0.6.0.0-preview.1) |
 | Windows 11 | arm64 | Source + uv / 0.6.0 (preview) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-arm64-v0.6.0-preview.1) |
 | Windows 11 | arm64 | uv tool install (Wheel) / 0.6.0 preview.1 (prerelease) | [Release](https://github.com/tyamada/Folimeld/releases/tag/windows-uv-tool-arm64-v0.6.0-preview.1) |
