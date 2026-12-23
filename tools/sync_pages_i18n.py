@@ -636,18 +636,18 @@ LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
         "title": "Ubuntu",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.7.0", "Ubuntu 24.04.5 · amd64 · DEB 0.7.0"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.6.0", "Ubuntu 24.04.5 · arm64 · DEB 0.6.0"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.7.0", "Ubuntu 24.04.5 · arm64 · DEB 0.7.0"),
             ("https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.7.0", "Ubuntu 24.04.5 · amd64 · strict Snap 0.7.0"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.6.0", "Ubuntu 24.04.5 · arm64 · strict Snap 0.6.0"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.7.0", "Ubuntu 24.04.5 · arm64 · strict Snap 0.7.0"),
         ],
         "cmd": "sudo apt install ./{pkg}.deb",
-        "extra": '<p>Release (strict Snap) → <a href="https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.7.0">amd64</a> · <a href="https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.6.0">arm64</a></p>',
+        "extra": '<p>Release (strict Snap) → <a href="https://github.com/tyamada/Folimeld/releases/tag/linux-snap-amd64-v0.7.0">amd64</a> · <a href="https://github.com/tyamada/Folimeld/releases/tag/linux-snap-arm64-v0.7.0">arm64</a></p>',
     },
     "debian": {
         "title": "Debian",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.7.0", "Debian 13.7 · amd64 · DEB 0.7.0"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.6.0", "Debian 13.7 · arm64 · DEB 0.6.0"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/linux-deb-arm64-v0.7.0", "Debian 13.7 · arm64 · DEB 0.7.0"),
         ],
         "cmd": "sudo apt install ./{pkg}.deb",
         "extra": "",
@@ -656,7 +656,7 @@ LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
         "title": "Kali Linux",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/linux-deb-amd64-v0.7.0", "Kali Rolling 2026.3 · amd64 · DEB 0.7.0"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.6.0", "Kali 2026.3 · arm64 · DEB 0.6.0"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/kali-arm64-v0.7.0", "Kali 2026.3 · arm64 · DEB 0.7.0"),
         ],
         "cmd": "sudo apt install ./{pkg}.deb",
         "extra": "",
@@ -665,9 +665,9 @@ LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
         "title": "openSUSE",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-amd64-v0.7.0", "openSUSE Tumbleweed 20261110 · amd64 · RPM 0.7.0-1"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-arm64-v0.6.0", "openSUSE Tumbleweed 20261111 · arm64 · RPM 0.6.0-1"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/opensuse-tumbleweed-arm64-v0.7.0", "openSUSE Tumbleweed 20261111 · arm64 · RPM 0.7.0-1"),
             ("https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-amd64-v0.7.0", "openSUSE Leap 16.1 · amd64 · RPM 0.7.0-1"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.6.0", "openSUSE Leap 16.1 · arm64 · RPM 0.6.0-1"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/opensuse-leap161-arm64-v0.7.0", "openSUSE Leap 16.1 · arm64 · RPM 0.7.0-1"),
         ],
         "cmd": "sudo zypper install ./{pkg}.rpm",
         "extra": "",
@@ -676,9 +676,9 @@ LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
         "title": "Fedora",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/fedora44-amd64-v0.7.0", "Fedora 44 · amd64 · RPM 0.7.0-1"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/fedora44-arm64-v0.6.0", "Fedora 44 · arm64 · RPM 0.6.0-1"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/fedora44-arm64-v0.7.0", "Fedora 44 · arm64 · RPM 0.7.0-1"),
             ("https://github.com/tyamada/Folimeld/releases/tag/fedora45-amd64-v0.7.0", "Fedora 45 · amd64 · RPM 0.7.0-1"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.6.0", "Fedora 45 · arm64 · RPM 0.6.0-1"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/fedora45-arm64-v0.7.0", "Fedora 45 · arm64 · RPM 0.7.0-1"),
         ],
         "cmd": "sudo dnf install ./{pkg}.rpm",
         "extra": "",
@@ -687,7 +687,7 @@ LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
         "title": "AlmaLinux",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/almalinux9-amd64-v0.7.0", "AlmaLinux 9.8 · amd64 · RPM 0.7.0-1"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.6.0", "AlmaLinux 9.8 · arm64 · RPM 0.6.0-1"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/almalinux9-arm64-v0.7.0", "AlmaLinux 9.8 · arm64 · RPM 0.7.0-1"),
         ],
         "cmd": "sudo dnf install ./{pkg}.rpm",
         "extra": "",
@@ -696,7 +696,7 @@ LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
         "title": "FreeBSD",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/freebsd-v0.7.0_1", "FreeBSD 15.1 · amd64 · pkg 0.7.0_1"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.6.0_1", "FreeBSD 15.1 · aarch64 · pkg 0.6.0_1"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/freebsd-aarch64-v0.7.0_1", "FreeBSD 15.1 · aarch64 · pkg 0.7.0_1"),
         ],
         "cmd": "sudo pkg add ./{pkg}.pkg",
         "extra": "",
@@ -705,7 +705,7 @@ LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
         "title": "NetBSD",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/netbsd-v0.7.0", "NetBSD 11.1 · amd64 · tgz 0.7.0"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.6.0", "NetBSD 11.1 · aarch64 · tgz 0.6.0"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/netbsd-aarch64-v0.7.0", "NetBSD 11.1 · aarch64 · tgz 0.7.0"),
         ],
         "cmd": "/usr/pkg/sbin/pkg_add ./{pkg}.tgz",
         "extra": "",
@@ -714,10 +714,10 @@ LINUX_BSD_SPECS: dict[str, dict[str, object]] = {
         "title": "OpenBSD",
         "releases": [
             ("https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.7.0", "OpenBSD 8.0 · amd64 · tgz · signify 0.7.0"),
-            ("https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.6.0", "OpenBSD 8.0 · arm64 · tgz · signify 0.6.0"),
+            ("https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.7.0", "OpenBSD 8.0 · arm64 · tgz · signify 0.7.0"),
         ],
         "cmd": "signify -V -p folimeld-80-pkg.pub -m SHA256SUMS.txt -x SHA256SUMS.txt.sig",
-        "extra": '<p>Release (signify / pkg_add) → <a href="https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.7.0">amd64</a> · <a href="https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.6.0">arm64</a></p>',
+        "extra": '<p>Release (signify / pkg_add) → <a href="https://github.com/tyamada/Folimeld/releases/tag/openbsd-v0.7.0">amd64</a> · <a href="https://github.com/tyamada/Folimeld/releases/tag/openbsd-aarch64-v0.7.0">arm64</a></p>',
         "openbsd": True,
     },
 }
@@ -947,11 +947,11 @@ def render_macos(lang: str, c: dict[str, str]) -> str:
     <p class="lede">{html.escape(c['macos_lede'])}</p>
   </header>
   <section><h2>{html.escape(c['downloads'])}</h2>
-    <p>Folimeld 0.6.0 · Homebrew</p><pre><code>brew install --build-from-source tyamada/tap/folimeld
+    <p>Folimeld 0.7.0 · Homebrew</p><pre><code>brew install --build-from-source tyamada/tap/folimeld
 folimeld</code></pre>
   </section>
   <section><h2>{html.escape(c['source_checksums'])}</h2>
-    <p><a href="https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.6.0">GitHub Release · SHA-256</a></p>
+    <p><a href="https://github.com/tyamada/Folimeld/releases/tag/macos-source-v0.7.0">GitHub Release · SHA-256</a></p>
   </section>
   <section><h2>{html.escape(c['guide_en'])}</h2>
     <p><a href="index.html" hreflang="en">{html.escape(c['guide_en'])}</a></p>
@@ -1077,72 +1077,96 @@ def sync_existing_page(path: Path, section: str, lang: str) -> None:
         text = text.replace("ARM64 ソース＋uv 0.6.0 preview.1", "ARM64 ソース＋uv 0.7.0 preview.1")
         text = text.replace("ARM64 uv tool install 0.6.0 preview.1", "ARM64 uv tool install 0.7.0 preview.1")
 
-    # 4. Update macOS / Linux / BSD preview links to 0.6.0
+    # 4. Update macOS / Linux / BSD preview links to 0.7.0
     if section == "macos":
-        text = text.replace("macos-source-v0.5.0", "macos-source-v0.6.0")
-        text = text.replace("Folimeld 0.5.0 · Homebrew", "Folimeld 0.6.0 · Homebrew")
-        text = text.replace("<td>Apple Silicon (arm64)</td><td>0.5.0</td>", "<td>Apple Silicon (arm64)</td><td>0.6.0</td>")
+        text = text.replace("macos-source-v0.5.0", "macos-source-v0.7.0")
+        text = text.replace("macos-source-v0.6.0", "macos-source-v0.7.0")
+        text = text.replace("Folimeld 0.5.0 · Homebrew", "Folimeld 0.7.0 · Homebrew")
+        text = text.replace("Folimeld 0.6.0 · Homebrew", "Folimeld 0.7.0 · Homebrew")
+        text = text.replace("<td>Apple Silicon (arm64)</td><td>0.5.0</td>", "<td>Apple Silicon (arm64)</td><td>0.7.0</td>")
+        text = text.replace("<td>Apple Silicon (arm64)</td><td>0.6.0</td>", "<td>Apple Silicon (arm64)</td><td>0.7.0</td>")
     if section in LINUX_BSD_SPECS:
         linux_bsd_replacements = [
             ("linux-deb-amd64-v0.5.0", "linux-deb-amd64-v0.7.0"),
             ("linux-deb-amd64-v0.6.0", "linux-deb-amd64-v0.7.0"),
             ("amd64 · DEB 0.5.0", "amd64 · DEB 0.7.0"),
             ("amd64 · DEB 0.6.0", "amd64 · DEB 0.7.0"),
-            ("linux-deb-arm64-v0.5.0", "linux-deb-arm64-v0.6.0"),
-            ("arm64 · DEB 0.5.0", "arm64 · DEB 0.6.0"),
+            ("linux-deb-arm64-v0.5.0", "linux-deb-arm64-v0.7.0"),
+            ("linux-deb-arm64-v0.6.0", "linux-deb-arm64-v0.7.0"),
+            ("arm64 · DEB 0.5.0", "arm64 · DEB 0.7.0"),
+            ("arm64 · DEB 0.6.0", "arm64 · DEB 0.7.0"),
             ("linux-snap-amd64-v0.5.0", "linux-snap-amd64-v0.7.0"),
             ("linux-snap-amd64-v0.6.0", "linux-snap-amd64-v0.7.0"),
             ("amd64 · strict Snap 0.5.0", "amd64 · strict Snap 0.7.0"),
             ("amd64 · strict Snap 0.6.0", "amd64 · strict Snap 0.7.0"),
-            ("linux-snap-arm64-v0.5.0", "linux-snap-arm64-v0.6.0"),
-            ("arm64 · strict Snap 0.5.0", "arm64 · strict Snap 0.6.0"),
-            ("kali-arm64-v0.5.0", "kali-arm64-v0.6.0"),
+            ("linux-snap-arm64-v0.5.0", "linux-snap-arm64-v0.7.0"),
+            ("linux-snap-arm64-v0.6.0", "linux-snap-arm64-v0.7.0"),
+            ("arm64 · strict Snap 0.5.0", "arm64 · strict Snap 0.7.0"),
+            ("arm64 · strict Snap 0.6.0", "arm64 · strict Snap 0.7.0"),
+            ("kali-arm64-v0.5.0", "kali-arm64-v0.7.0"),
+            ("kali-arm64-v0.6.0", "kali-arm64-v0.7.0"),
             ("opensuse-tumbleweed-amd64-v0.5.0", "opensuse-tumbleweed-amd64-v0.7.0"),
             ("opensuse-tumbleweed-amd64-v0.6.0", "opensuse-tumbleweed-amd64-v0.7.0"),
-            ("opensuse-tumbleweed-arm64-v0.5.0", "opensuse-tumbleweed-arm64-v0.6.0"),
+            ("opensuse-tumbleweed-arm64-v0.5.0", "opensuse-tumbleweed-arm64-v0.7.0"),
+            ("opensuse-tumbleweed-arm64-v0.6.0", "opensuse-tumbleweed-arm64-v0.7.0"),
             ("opensuse-leap161-amd64-v0.5.0", "opensuse-leap161-amd64-v0.7.0"),
             ("opensuse-leap161-amd64-v0.6.0", "opensuse-leap161-amd64-v0.7.0"),
-            ("opensuse-leap161-arm64-v0.5.0", "opensuse-leap161-arm64-v0.6.0"),
+            ("opensuse-leap161-arm64-v0.5.0", "opensuse-leap161-arm64-v0.7.0"),
+            ("opensuse-leap161-arm64-v0.6.0", "opensuse-leap161-arm64-v0.7.0"),
             ("fedora44-amd64-v0.5.0", "fedora44-amd64-v0.7.0"),
             ("fedora44-amd64-v0.6.0", "fedora44-amd64-v0.7.0"),
-            ("fedora44-arm64-v0.5.0", "fedora44-arm64-v0.6.0"),
+            ("fedora44-arm64-v0.5.0", "fedora44-arm64-v0.7.0"),
+            ("fedora44-arm64-v0.6.0", "fedora44-arm64-v0.7.0"),
             ("fedora45-amd64-v0.5.0", "fedora45-amd64-v0.7.0"),
             ("fedora45-amd64-v0.6.0", "fedora45-amd64-v0.7.0"),
-            ("fedora45-arm64-v0.5.0", "fedora45-arm64-v0.6.0"),
+            ("fedora45-arm64-v0.5.0", "fedora45-arm64-v0.7.0"),
+            ("fedora45-arm64-v0.6.0", "fedora45-arm64-v0.7.0"),
             ("almalinux9-amd64-v0.5.0", "almalinux9-amd64-v0.7.0"),
             ("almalinux9-amd64-v0.6.0", "almalinux9-amd64-v0.7.0"),
-            ("almalinux9-arm64-v0.5.0", "almalinux9-arm64-v0.6.0"),
+            ("almalinux9-arm64-v0.5.0", "almalinux9-arm64-v0.7.0"),
+            ("almalinux9-arm64-v0.6.0", "almalinux9-arm64-v0.7.0"),
             ("amd64 · RPM 0.5.0-1", "amd64 · RPM 0.7.0-1"),
             ("amd64 · RPM 0.6.0-1", "amd64 · RPM 0.7.0-1"),
-            ("arm64 · RPM 0.5.0-1", "arm64 · RPM 0.6.0-1"),
+            ("arm64 · RPM 0.5.0-1", "arm64 · RPM 0.7.0-1"),
+            ("arm64 · RPM 0.6.0-1", "arm64 · RPM 0.7.0-1"),
             ("freebsd-v0.5.0_1", "freebsd-v0.7.0_1"),
             ("freebsd-v0.6.0_1", "freebsd-v0.7.0_1"),
             ("amd64 · pkg 0.5.0_1", "amd64 · pkg 0.7.0_1"),
             ("amd64 · pkg 0.6.0_1", "amd64 · pkg 0.7.0_1"),
-            ("freebsd-aarch64-v0.5.0_1", "freebsd-aarch64-v0.6.0_1"),
-            ("aarch64 · pkg 0.5.0_1", "aarch64 · pkg 0.6.0_1"),
+            ("freebsd-aarch64-v0.5.0_1", "freebsd-aarch64-v0.7.0_1"),
+            ("freebsd-aarch64-v0.6.0_1", "freebsd-aarch64-v0.7.0_1"),
+            ("aarch64 · pkg 0.5.0_1", "aarch64 · pkg 0.7.0_1"),
+            ("aarch64 · pkg 0.6.0_1", "aarch64 · pkg 0.7.0_1"),
             ("netbsd-v0.5.0", "netbsd-v0.7.0"),
             ("netbsd-v0.6.0", "netbsd-v0.7.0"),
             ("amd64 · tgz 0.5.0", "amd64 · tgz 0.7.0"),
             ("amd64 · tgz 0.6.0", "amd64 · tgz 0.7.0"),
-            ("netbsd-aarch64-v0.5.0", "netbsd-aarch64-v0.6.0"),
-            ("aarch64 · tgz 0.5.0", "aarch64 · tgz 0.6.0"),
+            ("netbsd-aarch64-v0.5.0", "netbsd-aarch64-v0.7.0"),
+            ("netbsd-aarch64-v0.6.0", "netbsd-aarch64-v0.7.0"),
+            ("aarch64 · tgz 0.5.0", "aarch64 · tgz 0.7.0"),
+            ("aarch64 · tgz 0.6.0", "aarch64 · tgz 0.7.0"),
             ("openbsd-v0.5.0", "openbsd-v0.7.0"),
             ("openbsd-v0.6.0", "openbsd-v0.7.0"),
             ("amd64 · tgz · signify 0.5.0", "amd64 · tgz · signify 0.7.0"),
             ("amd64 · tgz · signify 0.6.0", "amd64 · tgz · signify 0.7.0"),
-            ("openbsd-aarch64-v0.5.0", "openbsd-aarch64-v0.6.0"),
-            ("arm64 · tgz · signify 0.5.0", "arm64 · tgz · signify 0.6.0"),
+            ("openbsd-aarch64-v0.5.0", "openbsd-aarch64-v0.7.0"),
+            ("openbsd-aarch64-v0.6.0", "openbsd-aarch64-v0.7.0"),
+            ("arm64 · tgz · signify 0.5.0", "arm64 · tgz · signify 0.7.0"),
+            ("arm64 · tgz · signify 0.6.0", "arm64 · tgz · signify 0.7.0"),
             ("<td>amd64</td><td>0.5.0</td>", "<td>amd64</td><td>0.7.0</td>"),
             ("<td>amd64</td><td>0.6.0</td>", "<td>amd64</td><td>0.7.0</td>"),
             ("<td>amd64</td><td>0.5.0-1</td>", "<td>amd64</td><td>0.7.0-1</td>"),
             ("<td>amd64</td><td>0.6.0-1</td>", "<td>amd64</td><td>0.7.0-1</td>"),
             ("<td>amd64</td><td>0.5.0_1</td>", "<td>amd64</td><td>0.7.0_1</td>"),
             ("<td>amd64</td><td>0.6.0_1</td>", "<td>amd64</td><td>0.7.0_1</td>"),
-            ("<td>arm64</td><td>0.5.0</td>", "<td>arm64</td><td>0.6.0</td>"),
-            ("<td>arm64</td><td>0.5.0-1</td>", "<td>arm64</td><td>0.6.0-1</td>"),
-            ("<td>aarch64</td><td>0.5.0</td>", "<td>aarch64</td><td>0.6.0</td>"),
-            ("<td>aarch64</td><td>0.5.0_1</td>", "<td>aarch64</td><td>0.6.0_1</td>"),
+            ("<td>arm64</td><td>0.5.0</td>", "<td>arm64</td><td>0.7.0</td>"),
+            ("<td>arm64</td><td>0.6.0</td>", "<td>arm64</td><td>0.7.0</td>"),
+            ("<td>arm64</td><td>0.5.0-1</td>", "<td>arm64</td><td>0.7.0-1</td>"),
+            ("<td>arm64</td><td>0.6.0-1</td>", "<td>arm64</td><td>0.7.0-1</td>"),
+            ("<td>aarch64</td><td>0.5.0</td>", "<td>aarch64</td><td>0.7.0</td>"),
+            ("<td>aarch64</td><td>0.6.0</td>", "<td>aarch64</td><td>0.7.0</td>"),
+            ("<td>aarch64</td><td>0.5.0_1</td>", "<td>aarch64</td><td>0.7.0_1</td>"),
+            ("<td>aarch64</td><td>0.6.0_1</td>", "<td>aarch64</td><td>0.7.0_1</td>"),
         ]
         for old, new in linux_bsd_replacements:
             text = text.replace(old, new)

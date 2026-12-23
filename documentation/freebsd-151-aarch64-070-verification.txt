@@ -1,0 +1,17 @@
+Folimeld 0.7.0 FreeBSD 15.1 aarch64 verification
+Date: 2026-12-23
+Source commit: e4f955bbdaa82996368df1f0a67ad7979b64dfbe
+Canonical source archive: Folimeld-source-ce9f0f2cb8c5af96b2d847f6fa94ff8ecb32f80a1ed12c5e4856fe29b48afba6.zip
+
+Target: FreeBSD 15.1-RELEASE arm64 (aarch64)
+Artifact:
+- folimeld-0.7.0_1.pkg
+  SHA-256: 0154de373bad33ccf820bba3cec2cd6fa74df5d3eabb6fe75edb97df08aebe59
+
+Verification:
+- pkg add -f folimeld-0.7.0_1.pkg succeeded
+- FREEBSD_LOCALES: 75
+- FREEBSD_VERSION=0.7.0, FREEBSD_MUPDF=1.28.2, FREEBSD_SPONSORS=True, SPONSORS_ACTION=True
+- FREEBSD_VERIFY_OK
+
+Release tag: freebsd-aarch64-v0.7.0_1 (prerelease, latest=false)

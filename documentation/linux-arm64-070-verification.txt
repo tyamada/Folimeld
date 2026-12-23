@@ -1,0 +1,19 @@
+Folimeld 0.7.0 Linux ARM64 (Ubuntu/Debian DEB & strict Snap) verification
+Date: 2026-12-23
+Source commit: e4f955bbdaa82996368df1f0a67ad7979b64dfbe
+Canonical source archive: Folimeld-source-ce9f0f2cb8c5af96b2d847f6fa94ff8ecb32f80a1ed12c5e4856fe29b48afba6.zip
+Bundled UI languages: 75 locales
+
+Build host: Ubuntu 24.04.5 LTS ARM64 VM (glibc 2.39, Python 3.12.3, PyInstaller 6.22.2)
+
+1. Ubuntu / Debian ARM64 DEB
+   - Artifact: folimeld_0.7.0_arm64.deb
+   - SHA-256: 8d248c0b31ccbc59174e7fae729f1b3ae400dc9e5eca1aa8a2d6d4ec8e29305f
+   - Verification: sudo dpkg -i succeeded (upgraded from 0.6.0); QT_QPA_PLATFORM=offscreen /usr/bin/folimeld -> RC=124 (DEB_LAUNCH_OK)
+   - Release tag: linux-deb-arm64-v0.7.0 (prerelease, latest=false)
+
+2. Ubuntu 24.04.5 strict Snap ARM64
+   - Artifact: folimeld_0.7.0_arm64.snap (core24, strict confinement, includes network plug)
+   - SHA-256: c4fa9a8537a9396e8a29e775f91807966e9c0b7435bd04658f8b527d148129fe
+   - Verification: QT_QPA_PLATFORM=offscreen snap payload binary -> RC=124 (SNAP_BINARY_LAUNCH_OK)
+   - Release tag: linux-snap-arm64-v0.7.0 (prerelease, latest=false)

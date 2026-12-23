@@ -1,0 +1,19 @@
+Folimeld 0.7.0 Arch Linux ARM (aarch64) verification
+Date: 2026-12-23
+Source commit: e4f955bbdaa82996368df1f0a67ad7979b64dfbe
+Canonical source archive: Folimeld-source-ce9f0f2cb8c5af96b2d847f6fa94ff8ecb32f80a1ed12c5e4856fe29b48afba6.zip
+
+Build environment: Arch Linux ARM aarch64 rootfs inside systemd-nspawn on Ubuntu 24.04.5 ARM64 VM
+Built with: FOLIMELD_ARCH_VERSION=0.7.0 ./build_arch.sh
+
+Artifact:
+- folimeld-0.7.0-1-any.pkg.tar.xz
+  SHA-256: b5cca4af589450fbbc1f5e6f363634b39584f40aa820e5d787c5b08ea7434c77
+
+Verification:
+- pacman -U --noconfirm folimeld-0.7.0-1-any.pkg.tar.xz succeeded (Installed Size: 14.23 MiB)
+- ARCH_LOCALES: 75
+- ARCH_VERSION=0.7.0, ARCH_SPONSORS=True, PYSIDE6_OK=True
+- ARCH_VERIFY_OK
+
+Release tag: linux-arch-aarch64-v0.7.0 (prerelease, latest=false)

@@ -1,0 +1,21 @@
+Folimeld 0.7.0 Linux ARM64 Flatpak verification
+Date: 2026-12-23
+Source commit: e4f955bbdaa82996368df1f0a67ad7979b64dfbe
+Canonical source archive: Folimeld-source-ce9f0f2cb8c5af96b2d847f6fa94ff8ecb32f80a1ed12c5e4856fe29b48afba6.zip
+
+Build host: Ubuntu 24.04.5 LTS ARM64 VM (QEMU/HVF on macOS Apple Silicon)
+Runtime: org.freedesktop.Platform//25.08 (Python 3.13, aarch64)
+App ID: io.github.tyamada.Folimeld
+
+Artifact:
+- folimeld_0.7.0_arm64.flatpak
+  SHA-256: 67796f259d7719283ffb4ad7f714248af82963c8c1b8552e7e8d3ee44ca59c3b
+
+Verification inside Flatpak sandbox (QT_QPA_PLATFORM=offscreen):
+- FLATPAK_LOCALES: 75
+- FLATPAK_VERSION=0.7.0, FLATPAK_MUPDF=1.28.2, FLATPAK_SPONSORS=True, SPONSORS_ACTION=True
+- Encrypted PDF creation/authentication (AES-256), page rotation, and PNG-to-PDF conversion passed
+- FLATPAK_VERIFY_OK
+- Permissions: ipc, network, fallback-x11, wayland, x11, dri, xdg-documents, xdg-download
+
+Release tag: linux-flatpak-arm64-v0.7.0 (prerelease, latest=false)
